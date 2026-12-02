@@ -16,7 +16,7 @@ EVIDENCE_LABELS: dict[str, str] = {
     "trial": "Essai clinique (non randomisé ou randomisation non précisée)",
     "observational": "Observationnel",
     "preclinical": "Hypothèse physiopathologique / préclinique",
-    "expert": "Avis d'expert / éditorial / revue narrative",
+    "expert": "Éditorial / lettre / revue narrative (avis d'expert)",
     "communique": "Communiqué / AMM",
     "registry": "Essai enregistré (ClinicalTrials.gov)",
     "unspecified": "Type non précisé",

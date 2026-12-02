@@ -1,35 +1,40 @@
 ---
 import EvidenceMix from "./EvidenceMix.astro";
-import { type Item, byId, fmtDateTime } from "../lib/data";
+import { type Item, byId, fmtDateTime, label, EVIDENCE_SHORT } from "../lib/data";
 interface Props { digest: any; items: Item[]; heading?: string }
 const { digest, items, heading = "Résumé de la semaine" } = Astro.props;
-const lines = digest?.lines ?? [];
+const lines = (digest?.lines ?? []).filter((l: any) => l.kind !== "stats");
+const weekLabel = digest?.week ? `Semaine ${digest.week.split("-W")[1]} de ${digest.week.split("-W")[0]}` : "";
 ---
 <section class="digest" aria-labelledby="digest-title">
-  <h1 id="digest-title">{heading}{digest?.week && <small class="muted"> — semaine {digest.week.replace("-W", ", n° ")}</small>}</h1>
+  <div class="digest-head">
+    <h1 id="digest-title">{heading}</h1>
+    <span class="week">{weekLabel}{digest?.generated_at && <>, générée le {fmtDateTime(digest.generated_at)}</>}</span>
+  </div>
+  <EvidenceMix items={items} />
   {lines.length === 0 ? (
-    <p class="muted">Pas encore de résumé : il sera produit à la première mise à jour automatique (mercredi, 6h30).</p>
+    <p class="muted">Pas encore de résumé : il sera produit à la prochaine mise à jour (mercredi, 6h30).</p>
   ) : (
-    <>
-      <EvidenceMix items={items} />
-      {lines.filter((l: any) => l.kind === "stats").map((l: any) => <p class="stats">{l.text}</p>)}
-      <ol>
-        {lines.filter((l: any) => l.kind !== "stats").map((l: any) => (
-          <li>
-            {l.text}
-            {l.item_ids?.map((id: string) => {
-              const it = byId.get(id);
-              return it ? <> <a href={it.url} rel="noopener" aria-label={`Source : ${it.title}`}>[source]</a></> : null;
-            })}
+    <ul class="dl">
+      {lines.map((l: any) => {
+        const it = l.item_ids?.length ? byId.get(l.item_ids[0]) : undefined;
+        if (!it) return <li class="note-line">{l.text}</li>;
+        const meta = [it.journal_ta || it.journal || it.source_name, ...(it.pathologies ?? []).slice(0, 2).map(label)].filter(Boolean);
+        return (
+          <li style={`--ev: var(--ev-${it.evidence})`}>
+            <span class="chip">{EVIDENCE_SHORT[it.evidence] ?? it.evidence_label}</span>
+            <span>
+              <a class="t" href={it.url} rel="noopener">{it.title}</a>
+              <span class="m">{meta.map((m, k) => k === 0 ? <i>{m}</i> : <>, {m}</>)}</span>
+            </span>
           </li>
-        ))}
-      </ol>
-      <p class="note">
-        {digest.mode === "redige"
-          ? "Synthèse rédigée automatiquement à partir des seuls items vérifiés ci-dessous ; chaque ligne renvoie à sa source et a passé le contrôle d'ancrage."
-          : "Synthèse structurée, sans rédaction automatique : sélection des items vérifiés par type de preuve et par revue."}
-        {digest.generated_at && <> Générée le {fmtDateTime(digest.generated_at)}.</>}
-      </p>
-    </>
+        );
+      })}
+    </ul>
   )}
+  <p class="note">
+    {digest?.mode === "redige"
+      ? "Synthèse rédigée automatiquement à partir des seuls items vérifiés ; chaque ligne renvoie à sa source."
+      : "Sélection automatique parmi les items vérifiés : recommandations, méta-analyses et RCT d'abord, puis articles des revues majeures. Cas cliniques exclus."}
+  </p>
 </section>

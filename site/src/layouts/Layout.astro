@@ -7,13 +7,13 @@ const { title, active = "", description = "Veille scientifique personnelle en pn
 
 const tabs = [
   { href: "/", key: "nouveautes", label: "Nouveautés" },
-  { href: "/pathologies/", key: "pathologies", label: "Pathologies fréquentes" },
+  { href: "/pathologies/", key: "pathologies", label: "Pathologies" },
   { href: "/recommandations/", key: "recommandations", label: "Recommandations" },
   { href: "/publications/", key: "publications", label: "Publications" },
   { href: "/congres/", key: "congres", label: "Congrès" },
   { href: "/societes/", key: "societes", label: "Sociétés savantes" },
   { href: "/maladies-rares/", key: "rares", label: "Maladies rares" },
-  { href: "/methodologie/", key: "methodologie", label: "Sources et méthodologie" },
+  { href: "/methodologie/", key: "methodologie", label: "Méthodologie" },
 ];
 const lastRun = status?.last_run;
 const visibleAlerts = alerts.slice(0, 5);
@@ -38,29 +38,30 @@ const visibleAlerts = alerts.slice(0, 5);
   <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
     <header class="masthead">
-      <div class="wrap">
-        <div class="masthead-top">
-          <a class="brand" href="/">Veille Pneumologie</a>
-          <div class="tools">
-            <a class="btn" href="/recherche/">Rechercher</a>
-            <a class="btn" href="/favoris/">Favoris</a>
-            <button class="btn" type="button" id="reading-toggle" aria-pressed="false">Mode lecture</button>
-            <button class="btn" type="button" id="theme-toggle" aria-label="Basculer le thème clair / sombre">Thème</button>
-          </div>
-        </div>
+      <div class="wrap bar">
+        <a class="brand" href="/">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="var(--ink)"/><rect x="7" y="7" width="4" height="18" rx="1" fill="var(--ev-guideline)"/><rect x="14" y="11" width="4" height="14" rx="1" fill="var(--ev-meta)"/><rect x="21" y="15" width="4" height="10" rx="1" fill="var(--ev-rct)"/></svg>
+          Veille Pneumologie
+        </a>
         <p class="updated">
           {lastRun
-            ? <>Dernière mise à jour : {fmtDateTime(lastRun.finished)}{lastRun.status !== "succes" && <> (exécution {lastRun.status === "partiel" ? "partielle" : "en échec"} — voir <a href="/methodologie/#sources">sources</a>)</>}</>
-            : <>Aucune mise à jour automatique n'a encore été exécutée.</>}
+            ? <>Mise à jour : {fmtDateTime(lastRun.finished)}{lastRun.status !== "succes" && <> — <a class="warn" href="/methodologie/#sources">exécution {lastRun.status === "partiel" ? "partielle" : "en échec"}</a></>}</>
+            : <>Aucune mise à jour automatique exécutée.</>}
         </p>
-        <nav class="tabs" aria-label="Rubriques">
-          <ul>
-            {tabs.map((t) => (
-              <li><a href={t.href} aria-current={active === t.key ? "page" : undefined}>{t.label}</a></li>
-            ))}
-          </ul>
-        </nav>
+        <div class="tools">
+          <a class="btn" href="/recherche/">Rechercher</a>
+          <a class="btn" href="/favoris/">Favoris</a>
+          <button class="btn" type="button" id="reading-toggle" aria-pressed="false">Lecture</button>
+          <button class="btn" type="button" id="theme-toggle" aria-label="Basculer le thème clair / sombre">Thème</button>
+        </div>
       </div>
+      <nav class="tabs wrap" aria-label="Rubriques">
+        <ul>
+          {tabs.map((t) => (
+            <li><a href={t.href} aria-current={active === t.key ? "page" : undefined}>{t.label}</a></li>
+          ))}
+        </ul>
+      </nav>
     </header>
 
     <div class="wrap">

@@ -9,13 +9,6 @@
    "kind": "stats"
   },
   {
-   "text": "Page officielle modifiée : HAS — Liste des PNDS",
-   "item_ids": [
-    "has_pnds"
-   ],
-   "kind": "alerte"
-  },
-  {
    "text": "[Méta-analyse / revue systématique] BMC Pulm Med — Risk prediction models for immune-related adverse events in patients with non-small cell lung cancer: a systematic review and meta-analysis. (Pneumopathies médicamenteuses)",
    "item_ids": [
     "pmid:43114298"

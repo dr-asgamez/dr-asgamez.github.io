@@ -118,7 +118,7 @@ export const EVIDENCE_SHORT: Record<string, string> = {
   trial: "Essai non randomisé",
   observational: "Observationnel",
   preclinical: "Préclinique / hypothèse",
-  expert: "Avis d'expert / revue",
+  expert: "Éditorial / lettre / revue",
   communique: "Communiqué / AMM",
   registry: "Essai enregistré",
   unspecified: "Non précisé",
@@ -140,3 +140,23 @@ export const failingSources = Object.entries(status.sources ?? {})
 export const journalsList = [...new Set(items.filter((i) => i.source === "pubmed").map((i) => i.journal_ta || i.journal || ""))]
   .filter(Boolean)
   .sort();
+
+// Revues majeures (miroir de config/settings.yaml > digest.major_journals)
+export const MAJOR_JOURNALS = new Set(["N Engl J Med", "Lancet", "JAMA", "BMJ", "Lancet Respir Med", "Am J Respir Crit Care Med", "Eur Respir J", "Chest", "Thorax", "Nat Med"]);
+
+// Tri éditorial : niveau de preuve, puis revue majeure, puis date
+export function sortEditorial(list: Item[]): Item[] {
+  const rank = (i: Item) => {
+    const r = evidenceRank(i.evidence);
+    // « non précisé » d'une revue majeure passe avant l'observationnel d'une revue mineure
+    return i.evidence === "unspecified" && MAJOR_JOURNALS.has(i.journal_ta ?? "") ? 3.5 : r;
+  };
+  return [...list].sort((a, b) =>
+    rank(a) - rank(b) ||
+    Number(MAJOR_JOURNALS.has(b.journal_ta ?? "")) - Number(MAJOR_JOURNALS.has(a.journal_ta ?? "")) ||
+    (b.pub_date ?? "").localeCompare(a.pub_date ?? ""));
+}
+
+export function topicHref(slug: string): string {
+  return pathologies[slug]?.group === "rare" ? `/maladies-rares/${slug}/` : `/pathologies/${slug}/`;
+}

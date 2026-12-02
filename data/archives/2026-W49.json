@@ -432,13 +432,6 @@
     "kind": "stats"
    },
    {
-    "text": "Page officielle modifiée : HAS — Liste des PNDS",
-    "item_ids": [
-     "has_pnds"
-    ],
-    "kind": "alerte"
-   },
-   {
     "text": "[Méta-analyse / revue systématique] BMC Pulm Med — Risk prediction models for immune-related adverse events in patients with non-small cell lung cancer: a systematic review and meta-analysis. (Pneumopathies médicamenteuses)",
     "item_ids": [
      "pmid:43114298"
@@ -876,7 +869,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/S0140-6736(26)02407-4"
   },
   {
@@ -1053,7 +1046,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1002/resp.70348"
   },
   {
@@ -1235,7 +1228,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1183/23120541.00175-2026"
   },
   {
@@ -2440,7 +2433,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.jaci.2026.11.011"
   },
   {
@@ -2619,7 +2612,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1183/13993003.00378-2026"
   },
   {
@@ -3078,7 +3071,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.jaci.2026.10.014"
   },
   {
@@ -3669,7 +3662,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1183/23120541.00673-2026"
   },
   {
@@ -3755,7 +3748,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/S2213-2600(26)00323-1"
   },
   {
@@ -4980,7 +4973,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.smrv.2026.102413"
   },
   {
@@ -5262,7 +5255,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.smrv.2026.102412"
   },
   {
@@ -5356,7 +5349,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.sleep.2026.109379"
   },
   {
@@ -5642,7 +5635,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.smrv.2026.102393"
   },
   {
@@ -5822,7 +5815,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1056/NEJMc2612930"
   },
   {
@@ -6241,7 +6234,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.jtho.2026.106271"
   },
   {
@@ -6930,7 +6923,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1186/s12931-026-03848-3"
   },
   {
@@ -7009,7 +7002,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1183/23120541.01457-2026"
   },
   {
@@ -7538,7 +7531,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1183/23120541.00549-2026"
   },
   {
@@ -7798,7 +7791,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1002/pul2.70473"
   },
   {
@@ -7978,7 +7971,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1056/NEJMe2612033"
   },
   {
@@ -9220,7 +9213,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1097/BOR.0000000000001213"
   },
   {
@@ -9675,7 +9668,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1515/hmbci-2026-0083"
   },
   {
@@ -10481,7 +10474,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1002/1545-5017.70856"
   },
   {
@@ -10859,7 +10852,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/jcm15228863"
   },
   {
@@ -11136,7 +11129,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/medicina62112118"
   },
   {
@@ -12085,7 +12078,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1007/s10067-026-08541-w"
   },
   {
@@ -12388,7 +12381,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.55563/clinexprheumatol/d7u2n6"
   },
   {
@@ -12877,7 +12870,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3389/fmed.2026.2026245"
   },
   {
@@ -13363,7 +13356,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": null
   },
   {
@@ -13538,7 +13531,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1186/s12931-026-03925-7"
   },
   {
@@ -13818,7 +13811,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3389/fneur.2026.2000365"
   },
   {
@@ -13916,7 +13909,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/biomedicines14112498"
   },
   {
@@ -14300,7 +14293,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/ijms272210501"
   },
   {
@@ -15846,7 +15839,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1183/23120541.00790-2026"
   },
   {
@@ -16389,7 +16382,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.lfs.2026.124817"
   },
   {
@@ -16665,7 +16658,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.hlc.2026.06.031"
   },
   {
@@ -16761,7 +16754,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1007/s12013-026-02214-w"
   },
   {
@@ -16938,7 +16931,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.yexmp.2026.105109"
   },
   {
@@ -17525,7 +17518,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/jcdd13110612"
   },
   {
@@ -17804,7 +17797,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/diagnostics16223802"
   },
   {
@@ -17901,7 +17894,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/jcm15228934"
   },
   {
@@ -18455,7 +18448,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/biomedicines14112553"
   },
   {
@@ -18546,7 +18539,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/jcdd13110562"
   },
   {
@@ -18849,7 +18842,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1186/s13148-026-02237-3"
   },
   {
@@ -18942,7 +18935,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1136/bmjmed-2025-001786"
   },
   {
@@ -19674,7 +19667,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1002/ppul.71948"
   },
   {
@@ -20804,7 +20797,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1002/tox.70216"
   },
   {
@@ -20883,7 +20876,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1007/s40265-026-02434-7"
   },
   {
@@ -21481,7 +21474,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.rmed.2026.109319"
   },
   {
@@ -22470,7 +22463,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/ijms272210294"
   },
   {
@@ -22572,7 +22565,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/nu18223805"
   },
   {
@@ -23629,7 +23622,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/pathophysiology33040080"
   },
   {
@@ -23815,7 +23808,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/ph19111682"
   },
   {
@@ -24116,7 +24109,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3314/mmj.26.015"
   },
   {
@@ -24297,7 +24290,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/antiox15111417"
   },
   {
@@ -25216,7 +25209,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1016/j.gim.2026.102693"
   },
   {
@@ -26040,7 +26033,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.1007/s40261-026-01601-8"
   },
   {
@@ -26765,7 +26758,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.3390/diagnostics16223794"
   },
   {
@@ -27037,7 +27030,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.55563/clinexprheumatol/6qfr6i"
   },
   {
@@ -27209,7 +27202,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": "10.55563/clinexprheumatol/bhuf7a"
   },
   {
@@ -35564,7 +35557,7 @@
      }
     }
    },
-   "evidence_label": "Avis d'expert / éditorial / revue narrative",
+   "evidence_label": "Éditorial / lettre / revue narrative (avis d'expert)",
    "doi_display": null
   }
  ]
