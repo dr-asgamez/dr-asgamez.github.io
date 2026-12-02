@@ -6,7 +6,11 @@
    "url": "https://splf.fr/",
    "country": "France",
    "feeds": [],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:42+00:00"
+   },
    "feed_names": []
   },
   {
@@ -15,7 +19,11 @@
    "url": "https://www.ersnet.org/",
    "country": "Europe",
    "feeds": [],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:43+00:00"
+   },
    "feed_names": []
   },
   {
@@ -24,7 +32,11 @@
    "url": "https://www.thoracic.org/",
    "country": "États-Unis",
    "feeds": [],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:43+00:00"
+   },
    "feed_names": []
   },
   {
@@ -35,7 +47,11 @@
    "feeds": [
     "gina_news"
    ],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:43+00:00"
+   },
    "feed_names": [
     "GINA — News"
    ]
@@ -48,7 +64,11 @@
    "feeds": [
     "gold_news"
    ],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:45+00:00"
+   },
    "feed_names": [
     "GOLD — News"
    ]
@@ -59,7 +79,11 @@
    "url": "https://www.chestnet.org/",
    "country": "États-Unis",
    "feeds": [],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:45+00:00"
+   },
    "feed_names": []
   },
   {
@@ -68,7 +92,11 @@
    "url": "https://www.escardio.org/",
    "country": "Europe",
    "feeds": [],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:45+00:00"
+   },
    "feed_names": []
   },
   {
@@ -77,7 +105,11 @@
    "url": "https://eaaci.org/",
    "country": "Europe",
    "feeds": [],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:46+00:00"
+   },
    "feed_names": []
   },
   {
@@ -86,7 +118,11 @@
    "url": "https://www.sfrms-sommeil.org/",
    "country": "France",
    "feeds": [],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:48+00:00"
+   },
    "feed_names": []
   },
   {
@@ -95,7 +131,11 @@
    "url": "https://esrs.eu/",
    "country": "Europe",
    "feeds": [],
-   "link": null,
+   "link": {
+    "status": "erreur",
+    "code": 403,
+    "checked": "2026-12-02T13:22:48+00:00"
+   },
    "feed_names": []
   },
   {
@@ -104,7 +144,11 @@
    "url": "https://sfar.org/",
    "country": "France",
    "feeds": [],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:49+00:00"
+   },
    "feed_names": []
   },
   {
@@ -118,7 +162,11 @@
     "has_acces_precoces",
     "has_avis_dm"
    ],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:49+00:00"
+   },
    "feed_names": [
     "HAS — Recommandations et guides",
     "HAS — Avis sur les médicaments",
@@ -135,7 +183,11 @@
     "ansm_securite_pneumo",
     "ansm_securite_medicaments"
    ],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:50+00:00"
+   },
    "feed_names": [
     "ANSM — Informations de sécurité (pneumologie)",
     "ANSM — Informations de sécurité (médicaments)"
@@ -151,7 +203,11 @@
     "ema_new_medicines",
     "ema_orphan"
    ],
-   "link": null,
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:51+00:00"
+   },
    "feed_names": [
     "EMA — News and press releases",
     "EMA — New medicines and opinions (human)",
@@ -165,42 +221,67 @@
    "name": "RespiFIL — Filière de santé maladies respiratoires rares",
    "url": "https://respifil.fr/",
    "country": "France",
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:52+00:00"
+   }
   },
   {
    "id": "muco-cftr",
    "name": "Filière Muco-CFTR",
    "url": "https://muco-cftr.fr/",
    "country": "France",
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:52+00:00"
+   }
   },
   {
    "id": "ern-lung",
    "name": "ERN-LUNG — European Reference Network on rare respiratory diseases",
    "url": "https://ern-lung.eu/",
    "country": "Europe",
-   "link": null
+   "link": {
+    "status": "erreur",
+    "code": null,
+    "message": "GET https://ern-lung.eu/ — ConnectTimeout: timed out",
+    "checked": "2026-12-02T13:24:30+00:00"
+   }
   },
   {
    "id": "orphanet",
    "name": "Orphanet",
    "url": "https://www.orpha.net/",
    "country": "International",
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:24:30+00:00"
+   }
   },
   {
    "id": "ctgov",
    "name": "ClinicalTrials.gov",
    "url": "https://clinicaltrials.gov/",
    "country": "International",
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:24:31+00:00"
+   }
   },
   {
    "id": "has-pnds",
    "name": "HAS — Protocoles nationaux de diagnostic et de soins (PNDS)",
    "url": "https://www.has-sante.fr/jcms/c_1340879/fr/protocoles-nationaux-de-diagnostic-et-de-soins-pnds",
    "country": "France",
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:24:32+00:00"
+   }
   }
  ],
  "to_complete": [

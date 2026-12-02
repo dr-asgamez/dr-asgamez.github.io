@@ -16,8 +16,19 @@
    "watch_url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
    "notes": "Le rapport GOLD est actualisé chaque année, habituellement en novembre. Au 18/11/2026, aucune version 2027 n'a été identifiée lors de la vérification : la page GOLD est surveillée chaque semaine et toute modification déclenchera une alerte « à revoir ».",
    "pathology_label": "BPCO",
-   "link": null,
-   "watch": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:28+00:00"
+   },
+   "watch": {
+    "name": "GOLD 2026 — Global Strategy for the Prevention, Diagnosis and Management of COPD — 2026 Report",
+    "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
+    "last_checked": "2026-12-02T13:22:25+00:00",
+    "status": "ok",
+    "first_seen": "2026-12-02T13:22:27+00:00",
+    "hash": "41c011888d7956554dd73aa15fd02a22c04cd4a833ada482ae182a190a0caee2"
+   }
   },
   {
    "id": "gina-2026",
@@ -35,8 +46,19 @@
    "watch_url": "https://ginasthma.org/reports/",
    "notes": "Documents associés 2026 : Summary Guide (juillet 2026) et Difficult-to-Treat & Severe Asthma Guide. Résumé exécutif publié dans l'AJRCCM (selon l'annonce GINA). Actualisation annuelle, habituellement en mai.",
    "pathology_label": "Asthme (dont asthme sévère et biothérapies)",
-   "link": null,
-   "watch": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:29+00:00"
+   },
+   "watch": {
+    "name": "GINA 2026 — Global Strategy for Asthma Management and Prevention — 2026 update",
+    "url": "https://ginasthma.org/reports/",
+    "last_checked": "2026-12-02T13:22:27+00:00",
+    "status": "ok",
+    "first_seen": "2026-12-02T13:22:27+00:00",
+    "hash": "99cac2e521e774b27acce59a4ee6312f4249f0682d1d6f37621ed9bf104e8ddb"
+   }
   }
  ],
  "divergences": [],

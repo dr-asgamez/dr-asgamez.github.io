@@ -1,5 +1,101 @@
 {
- "week": null,
- "lines": [],
- "mode": null
+ "week": "2026-W49",
+ "generated_at": "2026-12-02T13:24:32+00:00",
+ "mode": "structure",
+ "lines": [
+  {
+   "text": "288 nouvelle(s) publication(s) vérifiée(s) — dont 1 RCT, 3 méta-analyse(s)/revue(s) systématique(s), 0 recommandation(s) ; 126 essai(s) enregistré(s) nouveau(x) ou mis à jour ; 1 actualité(s) institutionnelle(s).",
+   "item_ids": [],
+   "kind": "stats"
+  },
+  {
+   "text": "[Méta-analyse / revue systématique] BMC Pulm Med — Risk prediction models for immune-related adverse events in patients with non-small cell lung cancer: a systematic review and meta-analysis. (Pneumopathies médicamenteuses)",
+   "item_ids": [
+    "pmid:43114298"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Méta-analyse / revue systématique] BMC Pulm Med — Comparative efficacy and durability of DPP-1 Inhibitors, macrolides, and inhaled antibiotics for exacerbation prevention in bronchiectasis: a network meta-analysis. (Mucoviscidose)",
+   "item_ids": [
+    "pmid:43079386"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Méta-analyse / revue systématique] Front Immunol — Prognostic role of nailfold videocapillaroscopy in predicting progression in systemic sclerosis-associated interstitial lung disease: a systematic review and narrative synthesis. (PID des maladies systémiques)",
+   "item_ids": [
+    "pmid:43105210"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[RCT] Respir Res — Higher versus lower PEEP during non-invasive ventilation to stabilize preterm infants within their SpO2 target: a prospective real-life randomized cross-over trial. (Insuffisance respiratoire / ventilation / oxygénothérapie)",
+   "item_ids": [
+    "pmid:43120546"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Observationnel] Int Heart J — Acute Right Heart Failure Triggered by Thyroid Storm Associated with Epoprostenol Therapy in Pulmonary Arterial Hypertension. (HTAP / HTP-TEC)",
+   "item_ids": [
+    "pmid:43107715"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Observationnel] Wiad Lek — Fatal progressive destructive lesion of the nose: A diagnostic challenge and historical overview of the disease known as «Lethal Midline Granuloma». (Vascularites à ANCA)",
+   "item_ids": [
+    "pmid:43116619"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Observationnel] JTO Clin Res Rep — Osimertinib After Amivantamab-Lazertinib-Associated Pneumonitis in EGFR-Mutant NSCLC: A Two-Case Report. (Pneumopathies médicamenteuses)",
+   "item_ids": [
+    "pmid:43105508"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Observationnel] Respir Res — Development and validation of an interpretable machine learning model for predicting ICU prognosis in critically ill patients with invasive pulmonary aspergillosis: a multicenter study. (PID / fibroses pulmonaires)",
+   "item_ids": [
+    "pmid:43073914"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Observationnel] BMC Neurol — Status epilepticus revealing neurosarcoidosis in a patient with remote post-traumatic epilepsy: a case report. (Sarcoïdose)",
+   "item_ids": [
+    "pmid:43104356"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Observationnel] Respir Res — A multimodal model for predicting progressive pulmonary fibrosis in fibrotic hypersensitivity pneumonitis using clinical features, pulmonary function, and deep learning-based CT analysis. (PID / fibroses pulmonaires, Pneumopathies / infections / bronchiectasies)",
+   "item_ids": [
+    "pmid:43114330"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Observationnel] BMC Pulm Med — Cabergoline-associated non-necrotizing granulomatous pleuritis: a case report and literature review. (Sarcoïdose)",
+   "item_ids": [
+    "pmid:43114223"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Observationnel] BMC Pulm Med — Sarcoidosis with intraabdominal involvement mimicking lymphoma: a diagnostic pitfall of premature closure. (Sarcoïdose)",
+   "item_ids": [
+    "pmid:43120428"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "Congrès à venir : CPLF 2027 — Congrès de Pneumologie de Langue Française, Lille, 2027-01-29 → 2027-01-31 (dates à confirmer)",
+   "item_ids": [],
+   "kind": "congres"
+  }
+ ]
 }

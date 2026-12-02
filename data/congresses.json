@@ -15,7 +15,11 @@
    "notes": "Date de fin non relevée sur une source officielle.",
    "abstract_deadline": null,
    "highlights": [],
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:31+00:00"
+   }
   },
   {
    "id": "cplf-2027",
@@ -32,7 +36,11 @@
    "notes": "Dates à confirmer sur le site officiel SPLF / CPLF.",
    "abstract_deadline": null,
    "highlights": [],
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:38+00:00"
+   }
   },
   {
    "id": "ats-2027",
@@ -49,7 +57,11 @@
    "notes": "Dates à confirmer sur le site officiel ATS.",
    "abstract_deadline": null,
    "highlights": [],
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:38+00:00"
+   }
   },
   {
    "id": "eaaci-2027",
@@ -65,7 +77,11 @@
    "verified_source": "https://eaaci.org/eaaci-congress-2027/",
    "abstract_deadline": null,
    "highlights": [],
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:39+00:00"
+   }
   },
   {
    "id": "esc-2027",
@@ -81,7 +97,11 @@
    "verified_source": "https://www.escardio.org/events/congresses/esc-congress",
    "abstract_deadline": null,
    "highlights": [],
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:40+00:00"
+   }
   },
   {
    "id": "ers-2027",
@@ -98,7 +118,11 @@
    "abstract_deadline": null,
    "notes": "Date limite des abstracts : non relevée sur la page officielle (à compléter).",
    "highlights": [],
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:41+00:00"
+   }
   },
   {
    "id": "chest-2027",
@@ -114,7 +138,11 @@
    "verified_source": "https://www.chestnet.org/Learning-and-Events/Events/CHEST-Annual-Meeting",
    "abstract_deadline": null,
    "highlights": [],
-   "link": null
+   "link": {
+    "status": "ok",
+    "code": 200,
+    "checked": "2026-12-02T13:22:42+00:00"
+   }
   }
  ],
  "to_complete": [
