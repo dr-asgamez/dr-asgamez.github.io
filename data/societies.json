@@ -9,7 +9,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:42+00:00"
+    "checked": "2026-12-02T13:28:05+00:00"
    },
    "feed_names": []
   },
@@ -22,7 +22,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:43+00:00"
+    "checked": "2026-12-02T13:28:05+00:00"
    },
    "feed_names": []
   },
@@ -35,7 +35,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:43+00:00"
+    "checked": "2026-12-02T13:28:05+00:00"
    },
    "feed_names": []
   },
@@ -50,7 +50,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:43+00:00"
+    "checked": "2026-12-02T13:28:05+00:00"
    },
    "feed_names": [
     "GINA — News"
@@ -67,7 +67,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:45+00:00"
+    "checked": "2026-12-02T13:28:07+00:00"
    },
    "feed_names": [
     "GOLD — News"
@@ -82,7 +82,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:45+00:00"
+    "checked": "2026-12-02T13:28:07+00:00"
    },
    "feed_names": []
   },
@@ -95,7 +95,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:45+00:00"
+    "checked": "2026-12-02T13:28:07+00:00"
    },
    "feed_names": []
   },
@@ -108,7 +108,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:46+00:00"
+    "checked": "2026-12-02T13:28:07+00:00"
    },
    "feed_names": []
   },
@@ -121,7 +121,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:48+00:00"
+    "checked": "2026-12-02T13:28:09+00:00"
    },
    "feed_names": []
   },
@@ -134,7 +134,7 @@
    "link": {
     "status": "erreur",
     "code": 403,
-    "checked": "2026-12-02T13:22:48+00:00"
+    "checked": "2026-12-02T13:28:09+00:00"
    },
    "feed_names": []
   },
@@ -147,7 +147,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:49+00:00"
+    "checked": "2026-12-02T13:28:10+00:00"
    },
    "feed_names": []
   },
@@ -165,7 +165,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:49+00:00"
+    "checked": "2026-12-02T13:28:10+00:00"
    },
    "feed_names": [
     "HAS — Recommandations et guides",
@@ -186,7 +186,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:50+00:00"
+    "checked": "2026-12-02T13:28:11+00:00"
    },
    "feed_names": [
     "ANSM — Informations de sécurité (pneumologie)",
@@ -206,7 +206,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:51+00:00"
+    "checked": "2026-12-02T13:28:11+00:00"
    },
    "feed_names": [
     "EMA — News and press releases",
@@ -224,7 +224,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:52+00:00"
+    "checked": "2026-12-02T13:28:12+00:00"
    }
   },
   {
@@ -235,7 +235,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:52+00:00"
+    "checked": "2026-12-02T13:28:14+00:00"
    }
   },
   {
@@ -247,7 +247,7 @@
     "status": "erreur",
     "code": null,
     "message": "GET https://ern-lung.eu/ — ConnectTimeout: timed out",
-    "checked": "2026-12-02T13:24:30+00:00"
+    "checked": "2026-12-02T13:29:52+00:00"
    }
   },
   {
@@ -258,7 +258,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:24:30+00:00"
+    "checked": "2026-12-02T13:29:53+00:00"
    }
   },
   {
@@ -269,7 +269,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:24:31+00:00"
+    "checked": "2026-12-02T13:29:53+00:00"
    }
   },
   {
@@ -280,7 +280,7 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:24:32+00:00"
+    "checked": "2026-12-02T13:29:53+00:00"
    }
   }
  ],

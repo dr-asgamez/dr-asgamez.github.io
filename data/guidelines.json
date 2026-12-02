@@ -19,12 +19,12 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:28+00:00"
+    "checked": "2026-12-02T13:27:59+00:00"
    },
    "watch": {
     "name": "GOLD 2026 — Global Strategy for the Prevention, Diagnosis and Management of COPD — 2026 Report",
     "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
-    "last_checked": "2026-12-02T13:22:25+00:00",
+    "last_checked": "2026-12-02T13:27:56+00:00",
     "status": "ok",
     "first_seen": "2026-12-02T13:22:27+00:00",
     "hash": "41c011888d7956554dd73aa15fd02a22c04cd4a833ada482ae182a190a0caee2"
@@ -49,12 +49,12 @@
    "link": {
     "status": "ok",
     "code": 200,
-    "checked": "2026-12-02T13:22:29+00:00"
+    "checked": "2026-12-02T13:27:59+00:00"
    },
    "watch": {
     "name": "GINA 2026 — Global Strategy for Asthma Management and Prevention — 2026 update",
     "url": "https://ginasthma.org/reports/",
-    "last_checked": "2026-12-02T13:22:27+00:00",
+    "last_checked": "2026-12-02T13:27:57+00:00",
     "status": "ok",
     "first_seen": "2026-12-02T13:22:27+00:00",
     "hash": "99cac2e521e774b27acce59a4ee6312f4249f0682d1d6f37621ed9bf104e8ddb"

@@ -1,12 +1,19 @@
 {
  "week": "2026-W49",
- "generated_at": "2026-12-02T13:24:32+00:00",
+ "generated_at": "2026-12-02T13:29:53+00:00",
  "mode": "structure",
  "lines": [
   {
    "text": "288 nouvelle(s) publication(s) vérifiée(s) — dont 1 RCT, 3 méta-analyse(s)/revue(s) systématique(s), 0 recommandation(s) ; 126 essai(s) enregistré(s) nouveau(x) ou mis à jour ; 1 actualité(s) institutionnelle(s).",
    "item_ids": [],
    "kind": "stats"
+  },
+  {
+   "text": "Page officielle modifiée : HAS — Liste des PNDS",
+   "item_ids": [
+    "has_pnds"
+   ],
+   "kind": "alerte"
   },
   {
    "text": "[Méta-analyse / revue systématique] BMC Pulm Med — Risk prediction models for immune-related adverse events in patients with non-small cell lung cancer: a systematic review and meta-analysis. (Pneumopathies médicamenteuses)",
@@ -37,58 +44,51 @@
    "kind": "publication"
   },
   {
-   "text": "[Observationnel] Int Heart J — Acute Right Heart Failure Triggered by Thyroid Storm Associated with Epoprostenol Therapy in Pulmonary Arterial Hypertension. (HTAP / HTP-TEC)",
+   "text": "[Type non précisé] Am J Respir Crit Care Med — Analysis of asthma outcomes across the lifespan uncovers link between airway type 2 inflammation and tissue-resident lymphocytes in older patients. (Asthme (dont asthme sévère et biothérapies))",
    "item_ids": [
-    "pmid:43107715"
+    "pmid:43116575"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Observationnel] Wiad Lek — Fatal progressive destructive lesion of the nose: A diagnostic challenge and historical overview of the disease known as «Lethal Midline Granuloma». (Vascularites à ANCA)",
+   "text": "[Avis d'expert / éditorial / revue narrative] Lancet Respir Med — Lung ultrasonography has moved beyond an emerging technology in rheumatoid arthritis-associated interstitial lung disease screening. (PID / fibroses pulmonaires, PID des maladies systémiques)",
    "item_ids": [
-    "pmid:43116619"
+    "pmid:43118948"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Observationnel] JTO Clin Res Rep — Osimertinib After Amivantamab-Lazertinib-Associated Pneumonitis in EGFR-Mutant NSCLC: A Two-Case Report. (Pneumopathies médicamenteuses)",
+   "text": "[Type non précisé] Lancet — Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial. (PID / fibroses pulmonaires, Cancers bronchiques (volet pneumologique))",
    "item_ids": [
-    "pmid:43105508"
+    "pmid:43112883"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Observationnel] Respir Res — Development and validation of an interpretable machine learning model for predicting ICU prognosis in critically ill patients with invasive pulmonary aspergillosis: a multicenter study. (PID / fibroses pulmonaires)",
+   "text": "[Type non précisé] JAMA — Nicotine E-Cigarettes for Cessation of Cigarette Smoking-Reply. (Tabagisme / sevrage)",
    "item_ids": [
-    "pmid:43073914"
+    "pmid:43111804"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Observationnel] BMC Neurol — Status epilepticus revealing neurosarcoidosis in a patient with remote post-traumatic epilepsy: a case report. (Sarcoïdose)",
+   "text": "[Type non précisé] JAMA — Nicotine E-Cigarettes for Cessation of Cigarette Smoking. (Tabagisme / sevrage)",
    "item_ids": [
-    "pmid:43104356"
+    "pmid:43111800"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Observationnel] Respir Res — A multimodal model for predicting progressive pulmonary fibrosis in fibrotic hypersensitivity pneumonitis using clinical features, pulmonary function, and deep learning-based CT analysis. (PID / fibroses pulmonaires, Pneumopathies / infections / bronchiectasies)",
+   "text": "[Type non précisé] Chest — Development, external validation, and pilot implementation of an admission-based model for predicting in-hospital cardiovascular events during acute exacerbations of COPD (ACRONOS): a multicentre observational study. (BPCO)",
    "item_ids": [
-    "pmid:43114330"
+    "pmid:43110255"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Observationnel] BMC Pulm Med — Cabergoline-associated non-necrotizing granulomatous pleuritis: a case report and literature review. (Sarcoïdose)",
+   "text": "[Avis d'expert / éditorial / revue narrative] Lancet — COPD as a life-course disorder: possibilities and practicalities. (BPCO)",
    "item_ids": [
-    "pmid:43114223"
-   ],
-   "kind": "publication"
-  },
-  {
-   "text": "[Observationnel] BMC Pulm Med — Sarcoidosis with intraabdominal involvement mimicking lymphoma: a diagnostic pitfall of premature closure. (Sarcoïdose)",
-   "item_ids": [
-    "pmid:43120428"
+    "pmid:43098140"
    ],
    "kind": "publication"
   },
