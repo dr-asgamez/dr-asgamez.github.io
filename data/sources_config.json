@@ -1,0 +1,178 @@
+{
+ "feeds": [
+  {
+   "id": "ansm_securite_pneumo",
+   "name": "ANSM — Informations de sécurité (pneumologie)",
+   "org": "ANSM",
+   "url": "https://ansm.sante.fr/rss/informations_securite?domainesMedicaux=pneumologie",
+   "url_origin": "motif officiel",
+   "category": "alerte",
+   "evidence": "communique",
+   "filter_keywords": false
+  },
+  {
+   "id": "ansm_securite_medicaments",
+   "name": "ANSM — Informations de sécurité (médicaments)",
+   "org": "ANSM",
+   "url": "https://ansm.sante.fr/rss/informations_securite?produitsSante=medicaments",
+   "url_origin": "page officielle",
+   "category": "alerte",
+   "evidence": "communique",
+   "filter_keywords": true
+  },
+  {
+   "id": "has_recos",
+   "name": "HAS — Recommandations et guides",
+   "org": "HAS",
+   "url": "https://has-sante.fr/feed/Rss2.jsp?id=p_3081452",
+   "url_origin": "page officielle",
+   "category": "recommandation",
+   "evidence": "guideline",
+   "filter_keywords": true
+  },
+  {
+   "id": "has_avis_medicaments",
+   "name": "HAS — Avis sur les médicaments",
+   "org": "HAS",
+   "url": "https://has-sante.fr/feed/Rss2.jsp?id=p_3081449",
+   "url_origin": "page officielle",
+   "category": "autorisation",
+   "evidence": "communique",
+   "filter_keywords": true
+  },
+  {
+   "id": "has_acces_precoces",
+   "name": "HAS — Décisions sur les accès précoces",
+   "org": "HAS",
+   "url": "https://has-sante.fr/feed/Rss2.jsp?id=p_3298842",
+   "url_origin": "page officielle",
+   "category": "autorisation",
+   "evidence": "communique",
+   "filter_keywords": true
+  },
+  {
+   "id": "has_avis_dm",
+   "name": "HAS — Avis sur les dispositifs médicaux",
+   "org": "HAS",
+   "url": "https://has-sante.fr/feed/Rss2.jsp?id=p_3081446",
+   "url_origin": "page officielle",
+   "category": "autorisation",
+   "evidence": "communique",
+   "filter_keywords": true
+  },
+  {
+   "id": "ema_news",
+   "name": "EMA — News and press releases",
+   "org": "EMA",
+   "url": "https://www.ema.europa.eu/en/news.xml",
+   "url_origin": "liste tierce",
+   "category": "autorisation",
+   "evidence": "communique",
+   "filter_keywords": true
+  },
+  {
+   "id": "ema_new_medicines",
+   "name": "EMA — New medicines and opinions (human)",
+   "org": "EMA",
+   "url": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
+   "url_origin": "liste tierce",
+   "category": "autorisation",
+   "evidence": "communique",
+   "filter_keywords": true
+  },
+  {
+   "id": "ema_orphan",
+   "name": "EMA — Orphan designations",
+   "org": "EMA",
+   "url": "https://www.ema.europa.eu/en/orphan.xml",
+   "url_origin": "liste tierce",
+   "category": "autorisation",
+   "evidence": "communique",
+   "filter_keywords": true
+  },
+  {
+   "id": "gina_news",
+   "name": "GINA — News",
+   "org": "GINA",
+   "url": "https://ginasthma.org/feed/",
+   "url_origin": "à tester",
+   "category": "actualite",
+   "evidence": "expert",
+   "filter_keywords": false
+  },
+  {
+   "id": "gold_news",
+   "name": "GOLD — News",
+   "org": "GOLD",
+   "url": "https://goldcopd.org/feed/",
+   "url_origin": "à tester",
+   "category": "actualite",
+   "evidence": "expert",
+   "filter_keywords": false
+  }
+ ],
+ "page_watch": [
+  {
+   "id": "has_pnds",
+   "name": "HAS — Liste des PNDS",
+   "url": "https://www.has-sante.fr/jcms/c_1340879/fr/protocoles-nationaux-de-diagnostic-et-de-soins-pnds",
+   "url_origin": "à tester"
+  }
+ ],
+ "clinicaltrials": {
+  "enabled": true,
+  "name": "ClinicalTrials.gov (API v2)",
+  "url": "https://clinicaltrials.gov/api/v2/studies",
+  "statuses": [
+   "RECRUITING",
+   "NOT_YET_RECRUITING",
+   "ACTIVE_NOT_RECRUITING"
+  ],
+  "location": "",
+  "max_per_condition": 25
+ },
+ "journals": {
+  "core": [
+   "N Engl J Med",
+   "Lancet",
+   "JAMA",
+   "BMJ",
+   "JAMA Intern Med",
+   "Nat Med",
+   "Lancet Respir Med",
+   "Am J Respir Crit Care Med",
+   "Eur Respir J",
+   "Eur Respir Rev",
+   "ERJ Open Res",
+   "Chest",
+   "Thorax",
+   "Ann Am Thorac Soc",
+   "Respir Res",
+   "Respirology",
+   "Rev Mal Respir"
+  ],
+  "sleep": [
+   "Sleep",
+   "J Clin Sleep Med",
+   "Sleep Med Rev",
+   "Sleep Med"
+  ],
+  "allergy": [
+   "J Allergy Clin Immunol",
+   "J Allergy Clin Immunol Pract",
+   "Allergy"
+  ],
+  "oncology": [
+   "J Thorac Oncol",
+   "Lancet Oncol"
+  ],
+  "vascular": [
+   "Eur Heart J",
+   "Pulm Circ"
+  ],
+  "rare": [
+   "Orphanet J Rare Dis",
+   "J Cyst Fibros"
+  ]
+ }
+}

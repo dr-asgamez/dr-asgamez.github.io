@@ -1,0 +1,23 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import { pathologies, frequentSlugs, items, guidelinesDoc } from "../../lib/data";
+---
+<Layout title="Pathologies fréquentes" active="pathologies">
+  <h1>Pathologies fréquentes</h1>
+  <p class="muted">Pour chaque thématique : recommandations en vigueur, publications clés récentes et essais enregistrés.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Thématique</th><th>Publications</th><th>Essais</th><th>Recommandations renseignées</th></tr></thead>
+      <tbody>
+        {frequentSlugs.map((s) => (
+          <tr>
+            <td><a href={`/pathologies/${s}/`}>{pathologies[s].label}</a></td>
+            <td>{items.filter((i) => i.source === "pubmed" && i.pathologies.includes(s)).length}</td>
+            <td>{items.filter((i) => i.source === "clinicaltrials" && i.pathologies.includes(s)).length}</td>
+            <td>{guidelinesDoc.guidelines.filter((g: any) => g.pathology === s).length}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</Layout>

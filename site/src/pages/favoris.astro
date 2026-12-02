@@ -1,0 +1,16 @@
+---
+import Layout from "../layouts/Layout.astro";
+import FilterBar from "../components/FilterBar.astro";
+import ClientList from "../components/ClientList.astro";
+---
+<Layout title="Favoris" active="">
+  <h1>Favoris</h1>
+  <p class="muted">Les favoris sont enregistrés dans ce navigateur uniquement. Pour les retrouver sur un autre appareil, exportez-les puis importez le fichier.</p>
+  <p>
+    <button class="btn" type="button" id="fav-export">Exporter mes favoris (fichier)</button>
+    <label class="btn" for="fav-import">Importer des favoris</label>
+    <input id="fav-import" type="file" accept="application/json" hidden />
+  </p>
+  <FilterBar target="fav-list" showJournal={false} />
+  <ClientList id="fav-list" mode="favorites" />
+</Layout>

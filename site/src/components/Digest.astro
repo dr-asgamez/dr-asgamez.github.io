@@ -1,0 +1,35 @@
+---
+import EvidenceMix from "./EvidenceMix.astro";
+import { type Item, byId, fmtDateTime } from "../lib/data";
+interface Props { digest: any; items: Item[]; heading?: string }
+const { digest, items, heading = "Résumé de la semaine" } = Astro.props;
+const lines = digest?.lines ?? [];
+---
+<section class="digest" aria-labelledby="digest-title">
+  <h1 id="digest-title">{heading}{digest?.week && <small class="muted"> — semaine {digest.week.replace("-W", ", n° ")}</small>}</h1>
+  {lines.length === 0 ? (
+    <p class="muted">Pas encore de résumé : il sera produit à la première mise à jour automatique (mercredi, 6h30).</p>
+  ) : (
+    <>
+      <EvidenceMix items={items} />
+      {lines.filter((l: any) => l.kind === "stats").map((l: any) => <p class="stats">{l.text}</p>)}
+      <ol>
+        {lines.filter((l: any) => l.kind !== "stats").map((l: any) => (
+          <li>
+            {l.text}
+            {l.item_ids?.map((id: string) => {
+              const it = byId.get(id);
+              return it ? <> <a href={it.url} rel="noopener" aria-label={`Source : ${it.title}`}>[source]</a></> : null;
+            })}
+          </li>
+        ))}
+      </ol>
+      <p class="note">
+        {digest.mode === "redige"
+          ? "Synthèse rédigée automatiquement à partir des seuls items vérifiés ci-dessous ; chaque ligne renvoie à sa source et a passé le contrôle d'ancrage."
+          : "Synthèse structurée, sans rédaction automatique : sélection des items vérifiés par type de preuve et par revue."}
+        {digest.generated_at && <> Générée le {fmtDateTime(digest.generated_at)}.</>}
+      </p>
+    </>
+  )}
+</section>

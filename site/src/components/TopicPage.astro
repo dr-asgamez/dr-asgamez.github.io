@@ -1,0 +1,54 @@
+---
+// Contenu commun d'une page thématique (pathologie fréquente ou maladie rare).
+import ItemCard from "./ItemCard.astro";
+import GuidelineTable from "./GuidelineTable.astro";
+import { items, pathologies, guidelinesDoc, sortByEvidence } from "../lib/data";
+interface Props { slug: string }
+const { slug } = Astro.props;
+const p = pathologies[slug];
+const pubs = items.filter((i) => i.source === "pubmed" && i.pathologies.includes(slug));
+const key = sortByEvidence(pubs.filter((i) => ["guideline", "meta", "rct"].includes(i.evidence))).slice(0, 15);
+const others = pubs.filter((i) => !key.includes(i)).slice(0, 30);
+const trials = items.filter((i) => i.source === "clinicaltrials" && i.pathologies.includes(slug));
+const inst = items.filter((i) => i.source === "feed" && i.pathologies.includes(slug));
+const gl = guidelinesDoc.guidelines.filter((g: any) => g.pathology === slug);
+const todo = guidelinesDoc.to_complete.filter((g: any) => g.pathology === slug);
+const div = guidelinesDoc.divergences.filter((d: any) => d.pathology === slug);
+---
+<h1>{p?.label ?? slug}</h1>
+<p class="note"><button class="btn" type="button" data-export-static="bibtex">Exporter les références de la page (BibTeX)</button> <button class="btn" type="button" data-export-static="ris">Exporter (RIS)</button></p>
+
+<h2>Recommandations en vigueur</h2>
+<GuidelineTable guidelines={gl} />
+{todo.length > 0 && (
+  <p class="note">À renseigner (non encore vérifiées, aucun contenu affiché) : {todo.map((t: any) => `${t.org} — ${t.hint}`).join(" ; ")}.</p>
+)}
+{div.length > 0 && (
+  <>
+    <h3>Divergences documentées</h3>
+    <ul>{div.map((d: any) => <li><strong>{d.topic}</strong> : {d.description} <a href={d.source}>source</a></li>)}</ul>
+  </>
+)}
+
+<h2>Publications clés récentes</h2>
+<p class="note">Recommandations, méta-analyses et RCT, des 12 derniers mois au plus.</p>
+{key.length ? <ul class="items">{key.map((i) => <ItemCard item={i} showThemes={false} />)}</ul> : <p class="empty">Aucune publication de ce niveau de preuve dans les données actuelles.</p>}
+
+{others.length > 0 && (
+  <>
+    <h2>Autres publications récentes</h2>
+    <ul class="items">{others.map((i) => <ItemCard item={i} showThemes={false} />)}</ul>
+    <p class="note"><a href={`/publications/?patho=${slug}`}>Voir toutes les publications de cette thématique</a></p>
+  </>
+)}
+
+<h2>Essais enregistrés récents</h2>
+<p class="note">Essais nouveaux ou mis à jour sur ClinicalTrials.gov (recrutement en cours, à venir ou actif).</p>
+{trials.length ? <ul class="items">{trials.slice(0, 25).map((i) => <ItemCard item={i} showThemes={false} />)}</ul> : <p class="empty">Aucun essai nouveau ou mis à jour dans les données actuelles.</p>}
+
+{inst.length > 0 && (
+  <>
+    <h2>Actualités institutionnelles</h2>
+    <ul class="items">{inst.slice(0, 20).map((i) => <ItemCard item={i} showThemes={false} />)}</ul>
+  </>
+)}

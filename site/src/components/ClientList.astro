@@ -1,0 +1,14 @@
+---
+// Liste rendue dans le navigateur à partir de /items-min.json (filtrage, pagination, export).
+import { pathologies } from "../lib/data";
+interface Props { id: string; mode?: "all" | "favorites"; source?: string }
+const { id, mode = "all", source = "" } = Astro.props;
+const labels = Object.fromEntries(Object.entries(pathologies).map(([s, p]) => [s, { l: p.label, r: p.group === "rare" }]));
+---
+<script type="application/json" id="patho-labels" set:html={JSON.stringify(labels)} />
+<div data-pagefind-ignore>
+  <ul class="items" id={id} data-client-list data-mode={mode} data-source={source}>
+    <li class="empty">Chargement…</li>
+  </ul>
+  <p><button class="btn" type="button" data-more={id} hidden>Afficher 50 items de plus</button></p>
+</div>

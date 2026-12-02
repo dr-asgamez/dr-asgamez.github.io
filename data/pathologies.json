@@ -1,0 +1,285 @@
+{
+ "bpco": {
+  "label": "BPCO",
+  "group": "frequent",
+  "journal_sets": [
+   "core"
+  ],
+  "trials": [
+   "COPD"
+  ],
+  "pubmed": "\"Pulmonary Disease, Chronic Obstructive\"[MeSH] OR COPD[tiab] OR \"chronic obstructive pulmonary\"[tiab]"
+ },
+ "asthme": {
+  "label": "Asthme (dont asthme sévère et biothérapies)",
+  "group": "frequent",
+  "journal_sets": [
+   "core",
+   "allergy"
+  ],
+  "trials": [
+   "Severe Asthma"
+  ],
+  "pubmed": "\"Asthma\"[MeSH] OR asthma*[tiab]"
+ },
+ "pid": {
+  "label": "PID / fibroses pulmonaires",
+  "group": "frequent",
+  "journal_sets": [
+   "core"
+  ],
+  "trials": [
+   "Idiopathic Pulmonary Fibrosis",
+   "Progressive Pulmonary Fibrosis"
+  ],
+  "pubmed": "\"Lung Diseases, Interstitial\"[MeSH] OR \"interstitial lung disease*\"[tiab] OR \"Idiopathic Pulmonary Fibrosis\"[MeSH] OR \"pulmonary fibrosis\"[tiab] OR \"progressive pulmonary fibrosis\"[tiab]"
+ },
+ "sommeil": {
+  "label": "SAOS / médecine du sommeil",
+  "group": "frequent",
+  "journal_sets": [
+   "core",
+   "sleep"
+  ],
+  "trials": [
+   "Obstructive Sleep Apnea"
+  ],
+  "pubmed": "\"Sleep Apnea Syndromes\"[MeSH] OR \"sleep apnea\"[tiab] OR \"sleep apnoea\"[tiab] OR polysomnograph*[tiab] OR \"positive airway pressure\"[tiab] OR CPAP[tiab] OR \"Sleep Wake Disorders\"[MeSH]"
+ },
+ "ventilation": {
+  "label": "Insuffisance respiratoire / ventilation / oxygénothérapie",
+  "group": "frequent",
+  "journal_sets": [
+   "core"
+  ],
+  "trials": [],
+  "pubmed": "\"Respiratory Insufficiency\"[MeSH] OR \"respiratory failure\"[tiab] OR \"Noninvasive Ventilation\"[MeSH] OR \"noninvasive ventilation\"[tiab] OR \"non-invasive ventilation\"[tiab] OR \"Oxygen Inhalation Therapy\"[MeSH] OR \"long-term oxygen\"[tiab] OR \"high-flow nasal\"[tiab]"
+ },
+ "cancer": {
+  "label": "Cancers bronchiques (volet pneumologique)",
+  "group": "frequent",
+  "journal_sets": [
+   "core",
+   "oncology"
+  ],
+  "trials": [],
+  "pubmed": "\"Lung Neoplasms\"[MeSH] OR \"lung cancer\"[tiab] OR \"pulmonary nodule*\"[tiab] OR \"lung nodule*\"[tiab] OR \"lung cancer screening\"[tiab]"
+ },
+ "infections": {
+  "label": "Pneumopathies / infections / bronchiectasies",
+  "group": "frequent",
+  "journal_sets": [
+   "core"
+  ],
+  "trials": [
+   "Bronchiectasis"
+  ],
+  "pubmed": "\"Pneumonia\"[MeSH] OR pneumonia[tiab] OR \"Tuberculosis, Pulmonary\"[MeSH] OR \"Bronchiectasis\"[MeSH] OR bronchiectasis[tiab] OR \"nontuberculous mycobacteri*\"[tiab] OR \"Respiratory Syncytial Virus Infections\"[MeSH]"
+ },
+ "vasculaire": {
+  "label": "Maladie thromboembolique / EP / HTP",
+  "group": "frequent",
+  "journal_sets": [
+   "core",
+   "vascular"
+  ],
+  "trials": [],
+  "pubmed": "\"Pulmonary Embolism\"[MeSH] OR \"pulmonary embolism\"[tiab] OR \"Venous Thromboembolism\"[MeSH] OR \"venous thromboembolism\"[tiab] OR \"Hypertension, Pulmonary\"[MeSH] OR \"pulmonary hypertension\"[tiab]"
+ },
+ "tabac": {
+  "label": "Tabagisme / sevrage",
+  "group": "frequent",
+  "journal_sets": [
+   "core"
+  ],
+  "trials": [],
+  "pubmed": "\"Tobacco Use Cessation\"[MeSH] OR \"smoking cessation\"[tiab] OR \"Tobacco Use Disorder\"[MeSH] OR \"electronic cigarette*\"[tiab] OR \"e-cigarette*\"[tiab] OR varenicline[tiab] OR cytisin*[tiab]"
+ },
+ "efr": {
+  "label": "Explorations fonctionnelles respiratoires",
+  "group": "frequent",
+  "journal_sets": [
+   "core"
+  ],
+  "trials": [],
+  "pubmed": "\"Respiratory Function Tests\"[MeSH] OR spirometr*[tiab] OR \"pulmonary function test*\"[tiab] OR \"lung function test*\"[tiab] OR \"diffusing capacity\"[tiab] OR oscillometry[tiab]"
+ },
+ "plevre": {
+  "label": "Pathologies pleurales",
+  "group": "frequent",
+  "journal_sets": [
+   "core"
+  ],
+  "trials": [],
+  "pubmed": "\"Pleural Diseases\"[MeSH] OR \"pleural effusion\"[tiab] OR pneumothorax[tiab] OR \"Pneumothorax\"[MeSH] OR mesothelioma[tiab]"
+ },
+ "allergie": {
+  "label": "Allergies respiratoires",
+  "group": "frequent",
+  "journal_sets": [
+   "core",
+   "allergy"
+  ],
+  "trials": [],
+  "pubmed": "\"Respiratory Hypersensitivity\"[MeSH] OR \"Rhinitis, Allergic\"[MeSH] OR \"allergic rhinitis\"[tiab] OR \"allergen immunotherapy\"[tiab] OR \"Desensitization, Immunologic\"[MeSH]"
+ },
+ "sarcoidose": {
+  "label": "Sarcoïdose",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "Sarcoidosis"
+  ],
+  "pubmed": "\"Sarcoidosis, Pulmonary\"[MeSH] OR \"Sarcoidosis\"[MeSH] OR sarcoidosis[tiab]"
+ },
+ "pid_systemiques": {
+  "label": "PID des maladies systémiques",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "Systemic Sclerosis Interstitial Lung Disease"
+  ],
+  "pubmed": "\"connective tissue disease-associated interstitial lung disease\"[tiab] OR \"CTD-ILD\"[tiab] OR (\"Scleroderma, Systemic\"[MeSH] AND \"Lung Diseases, Interstitial\"[MeSH]) OR \"myositis-associated interstitial\"[tiab] OR \"rheumatoid arthritis-associated interstitial\"[tiab]"
+ },
+ "php": {
+  "label": "Pneumopathie d'hypersensibilité",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "Hypersensitivity Pneumonitis"
+  ],
+  "pubmed": "\"Alveolitis, Extrinsic Allergic\"[MeSH] OR \"hypersensitivity pneumonitis\"[tiab]"
+ },
+ "pap": {
+  "label": "Protéinose alvéolaire",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "Pulmonary Alveolar Proteinosis"
+  ],
+  "pubmed": "\"Pulmonary Alveolar Proteinosis\"[MeSH] OR \"alveolar proteinosis\"[tiab]"
+ },
+ "lam": {
+  "label": "Lymphangioléiomyomatose (LAM)",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "Lymphangioleiomyomatosis"
+  ],
+  "pubmed": "\"Lymphangioleiomyomatosis\"[MeSH] OR lymphangioleiomyomatosis[tiab]"
+ },
+ "hcl": {
+  "label": "Histiocytose langerhansienne pulmonaire",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "Langerhans Cell Histiocytosis"
+  ],
+  "pubmed": "\"Histiocytosis, Langerhans-Cell\"[MeSH] OR \"Langerhans cell histiocytosis\"[tiab]"
+ },
+ "fibroses_familiales": {
+  "label": "Fibroses pulmonaires familiales / télomères",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [],
+  "pubmed": "(\"Pulmonary Fibrosis\"[MeSH] OR \"pulmonary fibrosis\"[tiab]) AND (familial[tiab] OR telomer*[tiab] OR \"Telomere\"[MeSH] OR SFTPC[tiab] OR MUC5B[tiab])"
+ },
+ "pneumopathies_med": {
+  "label": "Pneumopathies médicamenteuses",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [],
+  "pubmed": "(\"drug-induced\"[tiab] OR \"drug induced\"[tiab] OR \"checkpoint inhibitor pneumonitis\"[tiab] OR \"immune-related pneumonitis\"[tiab]) AND (pneumonitis[tiab] OR \"interstitial lung disease\"[tiab] OR \"Lung Diseases, Interstitial\"[MeSH])"
+ },
+ "htap": {
+  "label": "HTAP / HTP-TEC",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "Pulmonary Arterial Hypertension",
+   "Chronic Thromboembolic Pulmonary Hypertension"
+  ],
+  "pubmed": "\"Pulmonary Arterial Hypertension\"[MeSH] OR \"pulmonary arterial hypertension\"[tiab] OR \"chronic thromboembolic pulmonary hypertension\"[tiab] OR CTEPH[tiab]"
+ },
+ "muco": {
+  "label": "Mucoviscidose",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "Cystic Fibrosis"
+  ],
+  "pubmed": "\"Cystic Fibrosis\"[MeSH] OR \"cystic fibrosis\"[tiab]"
+ },
+ "dcp": {
+  "label": "Dyskinésie ciliaire primitive",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "Primary Ciliary Dyskinesia"
+  ],
+  "pubmed": "\"Ciliary Motility Disorders\"[MeSH] OR \"primary ciliary dyskinesia\"[tiab] OR \"Kartagener Syndrome\"[MeSH]"
+ },
+ "aat": {
+  "label": "Déficit en alpha-1 antitrypsine",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "Alpha 1-Antitrypsin Deficiency"
+  ],
+  "pubmed": "\"alpha 1-Antitrypsin Deficiency\"[MeSH] OR \"alpha-1 antitrypsin\"[tiab] OR \"alpha1-antitrypsin\"[tiab] OR AATD[tiab]"
+ },
+ "kystiques": {
+  "label": "Maladies kystiques pulmonaires",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [],
+  "pubmed": "\"cystic lung disease*\"[tiab] OR \"Birt-Hogg-Dube Syndrome\"[MeSH] OR \"Birt-Hogg-Dube\"[tiab] OR \"lymphoid interstitial pneumonia\"[tiab]"
+ },
+ "hemorragie": {
+  "label": "Hémorragies intra-alvéolaires",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [],
+  "pubmed": "\"diffuse alveolar hemorrhage\"[tiab] OR \"diffuse alveolar haemorrhage\"[tiab] OR \"alveolar hemorrhage\"[tiab] OR \"alveolar haemorrhage\"[tiab]"
+ },
+ "vascularites": {
+  "label": "Vascularites à ANCA",
+  "group": "rare",
+  "journal_sets": [
+   "any"
+  ],
+  "trials": [
+   "ANCA Associated Vasculitis",
+   "Eosinophilic Granulomatosis with Polyangiitis"
+  ],
+  "pubmed": "\"Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis\"[MeSH] OR \"ANCA-associated vasculitis\"[tiab] OR \"granulomatosis with polyangiitis\"[tiab] OR \"eosinophilic granulomatosis with polyangiitis\"[tiab]"
+ }
+}

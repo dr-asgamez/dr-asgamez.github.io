@@ -1,0 +1,63 @@
+# Paramètres généraux du site et du pipeline.
+# Toute modification est prise en compte à la prochaine exécution.
+
+site:
+  title: "Veille Pneumologie"
+  subtitle: "Veille scientifique personnelle — pneumologie, sommeil, maladies rares pulmonaires"
+  timezone: "Europe/Paris"
+  # Adresse transmise aux API NCBI/Crossref (recommandée, facultative). Laissée vide car le dépôt est public :
+  # la renseigner de préférence via le secret GitHub NCBI_EMAIL.
+  contact_email: ""
+
+schedule:
+  # 0 = lundi … 2 = mercredi
+  weekday: 2
+  target_hour: 6          # 6h30 heure de Paris
+  # Fenêtre d'acceptation (heures pleines) pour absorber les retards de GitHub Actions :
+  # l'exécution planifiée n'est acceptée que si l'heure locale est dans [6h00 ; 7h59].
+  tolerance_hours: 1
+
+collection:
+  # Fenêtre de collecte (jours) : 8 jours pour chevaucher légèrement la semaine précédente
+  # (le dédoublonnage évite les doublons).
+  window_days: 8
+  # Nombre maximal de références par requête PubMed et par exécution.
+  max_items_per_query: 60
+  # Durée de conservation des items dans le flux courant (semaines). Les archives hebdomadaires sont conservées sans limite.
+  retention_weeks: 26
+  # Langues acceptées (filtre PubMed [la]).
+  languages: ["english", "french"]
+
+verification:
+  # Similarité minimale du titre entre la donnée collectée et la donnée re-interrogée (0–1).
+  title_similarity_min: 0.95
+  # Similarité minimale pour Crossref (les titres Crossref diffèrent parfois typographiquement).
+  crossref_title_similarity_min: 0.90
+  # Les items des N dernières semaines sont re-vérifiés à chaque exécution (date de dernière vérification).
+  reverify_weeks: 26
+
+llm:
+  # Les résumés automatiques ne sont produits QUE si le secret ANTHROPIC_API_KEY est défini.
+  # Sans clé : affichage de l'abstract d'origine, résumé hebdomadaire structuré sans texte rédigé.
+  model: "claude-sonnet-5-5"
+  max_items_per_run: 150
+  max_tokens: 400
+
+alerts:
+  # Durée d'affichage du bandeau d'alerte (jours).
+  days_visible: 14
+
+digest:
+  max_lines: 15
+  # Revues considérées comme majeures pour la sélection du résumé de la semaine (abréviations NLM).
+  major_journals:
+    - "N Engl J Med"
+    - "Lancet"
+    - "JAMA"
+    - "BMJ"
+    - "Lancet Respir Med"
+    - "Am J Respir Crit Care Med"
+    - "Eur Respir J"
+    - "Chest"
+    - "Thorax"
+    - "Nat Med"

@@ -1,0 +1,25 @@
+---
+import Layout from "../layouts/Layout.astro";
+import ItemCard from "../components/ItemCard.astro";
+import { societiesDoc, items, fmtDate } from "../lib/data";
+const feedItems = (ids: string[]) =>
+  items.filter((i) => i.source === "feed" && ids.includes(i.feed_id ?? "")).slice(0, 5);
+---
+<Layout title="Sociétés savantes" active="societes">
+  <h1>Sociétés savantes et institutions</h1>
+  <p class="muted">Liens officiels, contrôlés chaque semaine. Les dernières actualités sont récupérées automatiquement lorsque l'organisme publie un flux exploitable.</p>
+  {societiesDoc.societies.map((s: any) => {
+    const latest = feedItems(s.feeds ?? []);
+    return (
+      <section>
+        <h2 id={s.id}><a href={s.url} rel="noopener">{s.name}</a></h2>
+        <p class="note">{s.country}.
+          {s.link ? <> Lien {s.link.status === "ok" ? "accessible" : <strong class="st st-erreur">inaccessible</strong>} au contrôle du {fmtDate(s.link.checked)}.</> : <> Lien non encore contrôlé.</>}
+          {s.feed_names?.length ? <> Flux suivis : {s.feed_names.join(" ; ")}.</> : <> Pas de flux automatique configuré : consulter le site.</>}
+        </p>
+        {latest.length > 0 && <ul class="items">{latest.map((i) => <ItemCard item={i} />)}</ul>}
+      </section>
+    );
+  })}
+  {societiesDoc.to_complete?.length > 0 && <p class="note">À renseigner : {societiesDoc.to_complete.map((t: any) => `${t.name} (${t.hint})`).join(" ; ")}.</p>}
+</Layout>

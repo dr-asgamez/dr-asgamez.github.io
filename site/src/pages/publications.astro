@@ -1,0 +1,12 @@
+---
+import Layout from "../layouts/Layout.astro";
+import FilterBar from "../components/FilterBar.astro";
+import ClientList from "../components/ClientList.astro";
+import { journalsList } from "../lib/data";
+---
+<Layout title="Publications" active="publications">
+  <h1>Publications</h1>
+  <p class="muted">Flux PubMed des revues suivies (26 dernières semaines), vérifié référence par référence. Les abstracts sont affichés dans la semaine de parution de chaque item. Requêtes modifiables dans <code>config/pathologies.yaml</code> et <code>config/journals.yaml</code> (voir <a href="/methodologie/#requetes">requêtes utilisées</a>).</p>
+  <FilterBar journals={journalsList} target="pub-list" />
+  <ClientList id="pub-list" source="pubmed" />
+</Layout>

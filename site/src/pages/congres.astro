@@ -1,0 +1,50 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { congressesDoc, fmtDate, todayParis } from "../lib/data";
+const today = todayParis();
+const all = [...congressesDoc.congresses].sort((a: any, b: any) => (a.start ?? "").localeCompare(b.start ?? ""));
+const upcoming = all.filter((c: any) => (c.end ?? c.start ?? "") >= today);
+const past = all.filter((c: any) => (c.end ?? c.start ?? "") < today).reverse();
+---
+<Layout title="Congrès" active="congres">
+  <h1>Congrès</h1>
+  <p class="muted">Calendrier tenu à la main. Les dates marquées « à confirmer » proviennent d'une source non officielle et doivent être vérifiées sur le site de l'organisateur. Les dates limites d'abstracts ne sont indiquées que si l'organisateur les a publiées.</p>
+
+  <h2>À venir</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Congrès</th><th>Dates</th><th>Lieu</th><th>Date limite abstracts</th><th>Fiabilité</th></tr></thead>
+    <tbody>
+      {upcoming.map((c: any) => (
+        <tr>
+          <td><a href={c.url} rel="noopener">{c.name}</a>{c.notes && <><br /><small>{c.notes}</small></>}</td>
+          <td>{fmtDate(c.start)}{c.end ? <> → {fmtDate(c.end)}</> : <><br /><small>fin non précisée</small></>}</td>
+          <td>{c.city}, {c.country}</td>
+          <td>{c.abstract_deadline ? fmtDate(c.abstract_deadline) : <small>non publiée / non relevée</small>}</td>
+          <td>{c.confirmed
+            ? <span class="st st-ok">Source officielle</span>
+            : <span class="st st-partiel">À confirmer</span>}
+            <br /><small>{c.verified_source} ({fmtDate(c.verified_on)})</small>
+            {c.link && c.link.status !== "ok" && <><br /><small class="st st-erreur">Lien inaccessible au dernier contrôle</small></>}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table></div>
+
+  <h2>Points marquants des congrès passés</h2>
+  {past.length === 0 ? <p class="empty">Aucun congrès passé dans le calendrier.</p> : past.map((c: any) => (
+    <section>
+      <h3>{c.name} <small class="muted">({fmtDate(c.start)}, {c.city})</small></h3>
+      {c.highlights?.length
+        ? <ul>{c.highlights.map((h: any) => <li>{h.text} <a href={h.source}>source</a></li>)}</ul>
+        : <p class="empty">Pas encore de points marquants : ils ne sont ajoutés qu'à partir de sources publiées (communiqué officiel, abstract indexé, article).</p>}
+    </section>
+  ))}
+
+  {congressesDoc.to_complete?.length > 0 && (
+    <>
+      <h2>Congrès suivis, prochaine édition à renseigner</h2>
+      <ul>{congressesDoc.to_complete.map((c: any) => <li><a href={c.url}>{c.name}</a> ({c.org})</li>)}</ul>
+    </>
+  )}
+</Layout>

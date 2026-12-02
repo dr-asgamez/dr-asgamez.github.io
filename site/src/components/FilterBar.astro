@@ -1,0 +1,52 @@
+---
+import { pathologies, EVIDENCE_ORDER, EVIDENCE_SHORT } from "../lib/data";
+
+interface Props { journals?: string[]; showPatho?: boolean; showJournal?: boolean; target: string }
+const { journals = [], showPatho = true, showJournal = true, target } = Astro.props;
+---
+<form class="filters" data-filter-for={target} role="search" aria-label="Filtrer la liste" onsubmit="return false">
+  <label>Recherche dans la liste
+    <input type="search" name="q" placeholder="titre, auteur, revue" />
+  </label>
+  {showPatho && (
+    <label>Thématique
+      <select name="patho">
+        <option value="">Toutes</option>
+        <optgroup label="Pathologies fréquentes">
+          {Object.entries(pathologies).filter(([, p]) => p.group === "frequent").map(([s, p]) => <option value={s}>{p.label}</option>)}
+        </optgroup>
+        <optgroup label="Maladies rares">
+          {Object.entries(pathologies).filter(([, p]) => p.group === "rare").map(([s, p]) => <option value={s}>{p.label}</option>)}
+        </optgroup>
+      </select>
+    </label>
+  )}
+  <label>Type de preuve
+    <select name="evidence">
+      <option value="">Tous</option>
+      {EVIDENCE_ORDER.map((e) => <option value={e}>{EVIDENCE_SHORT[e]}</option>)}
+    </select>
+  </label>
+  {showJournal && journals.length > 0 && (
+    <label>Revue
+      <select name="journal">
+        <option value="">Toutes</option>
+        {journals.map((j) => <option value={j}>{j}</option>)}
+      </select>
+    </label>
+  )}
+  <label>Période (publication)
+    <select name="days">
+      <option value="">Toute la période</option>
+      <option value="7">7 derniers jours</option>
+      <option value="30">30 derniers jours</option>
+      <option value="90">3 derniers mois</option>
+      <option value="365">12 derniers mois</option>
+    </select>
+  </label>
+  <span class="count" aria-live="polite"></span>
+  <span class="exports">
+    <button class="btn" type="button" data-export="bibtex">Exporter BibTeX</button>
+    <button class="btn" type="button" data-export="ris">Exporter RIS</button>
+  </span>
+</form>

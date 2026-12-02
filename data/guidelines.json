@@ -1,0 +1,159 @@
+{
+ "guidelines": [
+  {
+   "id": "gold-2026",
+   "pathology": "bpco",
+   "org": "GOLD",
+   "title": "Global Strategy for the Prevention, Diagnosis and Management of COPD — 2026 Report",
+   "year": 2026,
+   "version": "v1.3 (8 décembre 2025)",
+   "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
+   "status": "en_vigueur",
+   "published": "2025-11",
+   "evidence_system": "Niveaux de preuve A–D propres au rapport GOLD",
+   "verified_on": "2026-11-18",
+   "verified_source": "https://goldcopd.org/2026-gold-report-and-pocket-guide/ ; document des changements clés (10 nov. 2025)",
+   "watch_url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
+   "notes": "Le rapport GOLD est actualisé chaque année, habituellement en novembre. Au 18/11/2026, aucune version 2027 n'a été identifiée lors de la vérification : la page GOLD est surveillée chaque semaine et toute modification déclenchera une alerte « à revoir ».",
+   "pathology_label": "BPCO",
+   "link": null,
+   "watch": null
+  },
+  {
+   "id": "gina-2026",
+   "pathology": "asthme",
+   "org": "GINA",
+   "title": "Global Strategy for Asthma Management and Prevention — 2026 update",
+   "year": 2026,
+   "version": "Strategy Report 2026 (publié le 5 mai 2026)",
+   "url": "https://ginasthma.org/2026-gina-strategy-report/",
+   "status": "en_vigueur",
+   "published": "2026-05-05",
+   "evidence_system": "Niveaux de preuve A–D (GINA)",
+   "verified_on": "2026-11-18",
+   "verified_source": "https://ginasthma.org/2026-gina-strategy-report/ ; GINA Summary Guide 2026 (juillet 2026)",
+   "watch_url": "https://ginasthma.org/reports/",
+   "notes": "Documents associés 2026 : Summary Guide (juillet 2026) et Difficult-to-Treat & Severe Asthma Guide. Résumé exécutif publié dans l'AJRCCM (selon l'annonce GINA). Actualisation annuelle, habituellement en mai.",
+   "pathology_label": "Asthme (dont asthme sévère et biothérapies)",
+   "link": null,
+   "watch": null
+  }
+ ],
+ "divergences": [],
+ "to_complete": [
+  {
+   "pathology": "bpco",
+   "org": "SPLF",
+   "hint": "Recommandations SPLF BPCO (vérifier la dernière actualisation)",
+   "pathology_label": "BPCO"
+  },
+  {
+   "pathology": "bpco",
+   "org": "HAS",
+   "hint": "Guide du parcours de soins BPCO",
+   "pathology_label": "BPCO"
+  },
+  {
+   "pathology": "asthme",
+   "org": "SPLF",
+   "hint": "Recommandations SPLF asthme / asthme sévère",
+   "pathology_label": "Asthme (dont asthme sévère et biothérapies)"
+  },
+  {
+   "pathology": "asthme",
+   "org": "ERS/ATS",
+   "hint": "Recommandations asthme sévère (biothérapies)",
+   "pathology_label": "Asthme (dont asthme sévère et biothérapies)"
+  },
+  {
+   "pathology": "pid",
+   "org": "ATS/ERS/JRS/ALAT",
+   "hint": "FPI et fibrose pulmonaire progressive",
+   "pathology_label": "PID / fibroses pulmonaires"
+  },
+  {
+   "pathology": "pid",
+   "org": "HAS / RespiFIL",
+   "hint": "PNDS fibrose pulmonaire idiopathique",
+   "pathology_label": "PID / fibroses pulmonaires"
+  },
+  {
+   "pathology": "sommeil",
+   "org": "SPLF / SFRMS",
+   "hint": "Recommandations SAOS de l'adulte",
+   "pathology_label": "SAOS / médecine du sommeil"
+  },
+  {
+   "pathology": "sommeil",
+   "org": "HAS",
+   "hint": "Évaluation / prise en charge du SAHOS",
+   "pathology_label": "SAOS / médecine du sommeil"
+  },
+  {
+   "pathology": "ventilation",
+   "org": "SPLF / HAS",
+   "hint": "Oxygénothérapie et VNI au long cours",
+   "pathology_label": "Insuffisance respiratoire / ventilation / oxygénothérapie"
+  },
+  {
+   "pathology": "vasculaire",
+   "org": "ESC/ERS",
+   "hint": "Recommandations hypertension pulmonaire",
+   "pathology_label": "Maladie thromboembolique / EP / HTP"
+  },
+  {
+   "pathology": "vasculaire",
+   "org": "ESC",
+   "hint": "Embolie pulmonaire aiguë",
+   "pathology_label": "Maladie thromboembolique / EP / HTP"
+  },
+  {
+   "pathology": "tabac",
+   "org": "HAS",
+   "hint": "Arrêt de la consommation de tabac",
+   "pathology_label": "Tabagisme / sevrage"
+  },
+  {
+   "pathology": "efr",
+   "org": "ERS/ATS",
+   "hint": "Standards d'interprétation des EFR",
+   "pathology_label": "Explorations fonctionnelles respiratoires"
+  },
+  {
+   "pathology": "plevre",
+   "org": "ERS/EACTS / BTS",
+   "hint": "Pneumothorax et épanchements pleuraux",
+   "pathology_label": "Pathologies pleurales"
+  },
+  {
+   "pathology": "infections",
+   "org": "ERS",
+   "hint": "Bronchiectasies de l'adulte",
+   "pathology_label": "Pneumopathies / infections / bronchiectasies"
+  },
+  {
+   "pathology": "sarcoidose",
+   "org": "ERS / HAS",
+   "hint": "Recommandations / PNDS sarcoïdose",
+   "pathology_label": "Sarcoïdose"
+  },
+  {
+   "pathology": "aat",
+   "org": "HAS / ERS",
+   "hint": "Déficit en alpha-1 antitrypsine",
+   "pathology_label": "Déficit en alpha-1 antitrypsine"
+  },
+  {
+   "pathology": "muco",
+   "org": "HAS / ECFS",
+   "hint": "PNDS mucoviscidose",
+   "pathology_label": "Mucoviscidose"
+  },
+  {
+   "pathology": "htap",
+   "org": "HAS / ESC/ERS",
+   "hint": "PNDS HTAP",
+   "pathology_label": "HTAP / HTP-TEC"
+  }
+ ]
+}

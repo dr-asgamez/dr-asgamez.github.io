@@ -1,0 +1,63 @@
+<?xml version="1.0" ?>
+<!-- Données SYNTHÉTIQUES pour les tests unitaires : PMID, DOI et titres fictifs. -->
+<PubmedArticleSet>
+  <PubmedArticle>
+    <MedlineCitation Status="MEDLINE">
+      <PMID Version="1">99000001</PMID>
+      <Article>
+        <Journal>
+          <JournalIssue>
+            <PubDate><Year>2026</Year><Month>Nov</Month></PubDate>
+          </JournalIssue>
+          <Title>European respiratory journal</Title>
+          <ISOAbbreviation>Eur Respir J</ISOAbbreviation>
+        </Journal>
+        <ArticleTitle>TEST synthetic trial of <i>inhaled</i> therapy in COPD.</ArticleTitle>
+        <Abstract>
+          <AbstractText Label="BACKGROUND">Synthetic background sentence.</AbstractText>
+          <AbstractText Label="RESULTS">Exacerbations fell by 23% (HR 0.77; 95% CI 0.65-0.91) in 1,234 patients.</AbstractText>
+        </Abstract>
+        <AuthorList>
+          <Author><LastName>Martin-Dupont</LastName><Initials>JP</Initials></Author>
+          <Author><LastName>Smith</LastName><Initials>A</Initials></Author>
+        </AuthorList>
+        <PublicationTypeList>
+          <PublicationType>Journal Article</PublicationType>
+          <PublicationType>Randomized Controlled Trial</PublicationType>
+        </PublicationTypeList>
+        <ArticleDate DateType="Electronic"><Year>2026</Year><Month>10</Month><Day>28</Day></ArticleDate>
+      </Article>
+      <MedlineJournalInfo><MedlineTA>Eur Respir J</MedlineTA></MedlineJournalInfo>
+      <MeshHeadingList>
+        <MeshHeading><DescriptorName>Humans</DescriptorName></MeshHeading>
+        <MeshHeading><DescriptorName>Pulmonary Disease, Chronic Obstructive</DescriptorName></MeshHeading>
+      </MeshHeadingList>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">99000001</ArticleId>
+        <ArticleId IdType="doi">10.0000/test.0001</ArticleId>
+      </ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+  <PubmedArticle>
+    <MedlineCitation Status="PubMed-not-MEDLINE">
+      <PMID Version="1">99000002</PMID>
+      <Article>
+        <Journal>
+          <JournalIssue><PubDate><MedlineDate>2026 Sep-Oct</MedlineDate></PubDate></JournalIssue>
+          <Title>Thorax</Title>
+          <ISOAbbreviation>Thorax</ISOAbbreviation>
+        </Journal>
+        <ArticleTitle>TEST editorial without abstract.</ArticleTitle>
+        <AuthorList>
+          <Author><CollectiveName>TEST Collaborative Group</CollectiveName></Author>
+        </AuthorList>
+        <PublicationTypeList>
+          <PublicationType>Editorial</PublicationType>
+        </PublicationTypeList>
+      </Article>
+      <MedlineJournalInfo><MedlineTA>Thorax</MedlineTA></MedlineJournalInfo>
+    </MedlineCitation>
+  </PubmedArticle>
+</PubmedArticleSet>

@@ -1,0 +1,40 @@
+---
+import { fmtDate } from "../lib/data";
+interface Props { guidelines: any[]; showPathology?: boolean }
+const { guidelines, showPathology = false } = Astro.props;
+const STATUS: Record<string, string> = {
+  en_vigueur: "En vigueur", actualisee: "Actualisée", remplacee: "Remplacée", a_verifier: "À vérifier",
+};
+---
+{guidelines.length === 0 ? (
+  <p class="empty">Aucune recommandation vérifiée n'est encore renseignée pour cette thématique.</p>
+) : (
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          {showPathology && <th>Thématique</th>}
+          <th>Organisme</th><th>Recommandation</th><th>Année / version</th><th>Statut</th><th>Gradation</th><th>Vérification</th>
+        </tr>
+      </thead>
+      <tbody>
+        {guidelines.map((g) => (
+          <tr>
+            {showPathology && <td>{g.pathology_label}</td>}
+            <td>{g.org}</td>
+            <td><a href={g.url} rel="noopener">{g.title}</a>{g.notes && <><br /><small>{g.notes}</small></>}</td>
+            <td>{g.year}<br /><small>{g.version}</small></td>
+            <td><span class={`st st-${g.status}`}>{STATUS[g.status] ?? g.status}</span>
+              {g.watch?.last_changed && <><br /><small class="st st-partiel">Page modifiée le {fmtDate(g.watch.last_changed)} — à revoir</small></>}
+            </td>
+            <td><small>{g.evidence_system ?? "non précisé"}</small></td>
+            <td><small>Vérifiée manuellement le {fmtDate(g.verified_on)}
+              {g.link && <><br />Lien : <span class={`st st-${g.link.status}`}>{g.link.status === "ok" ? "accessible" : "inaccessible"}</span> ({fmtDate(g.link.checked)})</>}
+              {g.watch?.last_checked && <><br />Page surveillée, contrôle du {fmtDate(g.watch.last_checked)}</>}
+            </small></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+)}

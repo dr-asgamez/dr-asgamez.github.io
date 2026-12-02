@@ -1,0 +1,42 @@
+# Revues suivies, par ensemble. Les noms sont les abréviations NLM (champ [ta] de PubMed).
+# Pour ajouter une revue : vérifier son abréviation exacte dans le NLM Catalog
+# (https://www.ncbi.nlm.nih.gov/nlmcatalog/) puis l'ajouter à l'ensemble voulu.
+
+sets:
+  # Revues générales et respiratoires de référence
+  core:
+    - "N Engl J Med"
+    - "Lancet"
+    - "JAMA"
+    - "BMJ"
+    - "JAMA Intern Med"
+    - "Nat Med"
+    - "Lancet Respir Med"
+    - "Am J Respir Crit Care Med"
+    - "Eur Respir J"
+    - "Eur Respir Rev"
+    - "ERJ Open Res"
+    - "Chest"
+    - "Thorax"
+    - "Ann Am Thorac Soc"
+    - "Respir Res"
+    - "Respirology"
+    - "Rev Mal Respir"
+  sleep:
+    - "Sleep"
+    - "J Clin Sleep Med"
+    - "Sleep Med Rev"
+    - "Sleep Med"
+  allergy:
+    - "J Allergy Clin Immunol"
+    - "J Allergy Clin Immunol Pract"
+    - "Allergy"
+  oncology:
+    - "J Thorac Oncol"
+    - "Lancet Oncol"
+  vascular:
+    - "Eur Heart J"
+    - "Pulm Circ"
+  rare:
+    - "Orphanet J Rare Dis"
+    - "J Cyst Fibros"

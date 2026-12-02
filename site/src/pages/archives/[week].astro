@@ -1,0 +1,20 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Digest from "../../components/Digest.astro";
+import ItemCard from "../../components/ItemCard.astro";
+import { archivesIndex, archive, sortByEvidence } from "../../lib/data";
+
+export function getStaticPaths() {
+  return archivesIndex.map((w) => ({ params: { week: w.week } }));
+}
+const { week } = Astro.params;
+const a = archive(week!) ?? { items: [], digest: null };
+const items = sortByEvidence(a.items ?? []);
+---
+<Layout title={`Semaine ${week}`} active="nouveautes">
+  <p><a href="/#archives">Toutes les semaines</a></p>
+  <Digest digest={a.digest} items={items} heading="Résumé de la semaine (archive)" />
+  <h2>Items de la semaine ({items.length})</h2>
+  <p class="note"><button class="btn" type="button" data-export-static="bibtex">Exporter les références de la page (BibTeX)</button> <button class="btn" type="button" data-export-static="ris">Exporter (RIS)</button></p>
+  <ul class="items">{items.map((i) => <ItemCard item={i} />)}</ul>
+</Layout>

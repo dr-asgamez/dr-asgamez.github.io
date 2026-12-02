@@ -1,0 +1,20 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+<Layout title="Recherche" active="">
+  <h1>Recherche plein texte</h1>
+  <p class="muted">Recherche dans tout le site : titres, abstracts, résumés, recommandations, congrès.</p>
+  <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+  <div id="search"></div>
+  <noscript><p class="empty">La recherche nécessite JavaScript.</p></noscript>
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener("DOMContentLoaded", () => {
+      if (window.PagefindUI) {
+        new PagefindUI({ element: "#search", showSubResults: true, translations: { placeholder: "Rechercher (ex. tezepelumab, nintedanib, PPC)" } });
+      } else {
+        document.getElementById("search").innerHTML = '<p class="empty">Index de recherche indisponible (il est généré lors du build).</p>';
+      }
+    });
+  </script>
+</Layout>

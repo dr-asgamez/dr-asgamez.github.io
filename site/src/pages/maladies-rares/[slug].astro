@@ -1,0 +1,14 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import TopicPage from "../../components/TopicPage.astro";
+import { rareSlugs, label } from "../../lib/data";
+
+export function getStaticPaths() {
+  return rareSlugs.map((slug) => ({ params: { slug } }));
+}
+const { slug } = Astro.params;
+---
+<Layout title={label(slug!)} active="rares">
+  <p><a href="/maladies-rares/">Toutes les maladies rares</a></p>
+  <TopicPage slug={slug!} />
+</Layout>

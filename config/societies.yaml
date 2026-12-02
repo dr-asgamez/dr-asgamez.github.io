@@ -1,0 +1,30 @@
+# Annuaire des sociétés savantes et institutions. FICHIER MODIFIABLE.
+# "feeds" : identifiants de flux (sources.yaml) dont les dernières actualités sont affichées.
+# Les liens sont testés chaque semaine (statut affiché sur le site).
+
+societies:
+  - { id: splf, name: "SPLF — Société de Pneumologie de Langue Française", url: "https://splf.fr/", country: "France", feeds: [] }
+  - { id: ers, name: "ERS — European Respiratory Society", url: "https://www.ersnet.org/", country: "Europe", feeds: [] }
+  - { id: ats, name: "ATS — American Thoracic Society", url: "https://www.thoracic.org/", country: "États-Unis", feeds: [] }
+  - { id: gina, name: "GINA — Global Initiative for Asthma", url: "https://ginasthma.org/", country: "International", feeds: [gina_news] }
+  - { id: gold, name: "GOLD — Global Initiative for Chronic Obstructive Lung Disease", url: "https://goldcopd.org/", country: "International", feeds: [gold_news] }
+  - { id: chest, name: "CHEST — American College of Chest Physicians", url: "https://www.chestnet.org/", country: "États-Unis", feeds: [] }
+  - { id: esc, name: "ESC — European Society of Cardiology", url: "https://www.escardio.org/", country: "Europe", feeds: [] }
+  - { id: eaaci, name: "EAACI — European Academy of Allergy and Clinical Immunology", url: "https://eaaci.org/", country: "Europe", feeds: [] }
+  - { id: sfrms, name: "SFRMS — Société Française de Recherche et Médecine du Sommeil", url: "https://www.sfrms-sommeil.org/", country: "France", feeds: [] }
+  - { id: esrs, name: "ESRS — European Sleep Research Society", url: "https://esrs.eu/", country: "Europe", feeds: [] }
+  - { id: sfar, name: "SFAR — Société Française d'Anesthésie et de Réanimation", url: "https://sfar.org/", country: "France", feeds: [] }
+  - { id: has, name: "HAS — Haute Autorité de Santé", url: "https://www.has-sante.fr/", country: "France", feeds: [has_recos, has_avis_medicaments, has_acces_precoces, has_avis_dm] }
+  - { id: ansm, name: "ANSM — Agence nationale de sécurité du médicament", url: "https://ansm.sante.fr/", country: "France", feeds: [ansm_securite_pneumo, ansm_securite_medicaments] }
+  - { id: ema, name: "EMA — European Medicines Agency", url: "https://www.ema.europa.eu/", country: "Europe", feeds: [ema_news, ema_new_medicines, ema_orphan] }
+
+rare_networks:
+  - { id: respifil, name: "RespiFIL — Filière de santé maladies respiratoires rares", url: "https://respifil.fr/", country: "France" }
+  - { id: muco-cftr, name: "Filière Muco-CFTR", url: "https://muco-cftr.fr/", country: "France" }
+  - { id: ern-lung, name: "ERN-LUNG — European Reference Network on rare respiratory diseases", url: "https://ern-lung.eu/", country: "Europe" }
+  - { id: orphanet, name: "Orphanet", url: "https://www.orpha.net/", country: "International" }
+  - { id: ctgov, name: "ClinicalTrials.gov", url: "https://clinicaltrials.gov/", country: "International" }
+  - { id: has-pnds, name: "HAS — Protocoles nationaux de diagnostic et de soins (PNDS)", url: "https://www.has-sante.fr/jcms/c_1340879/fr/protocoles-nationaux-de-diagnostic-et-de-soins-pnds", country: "France" }
+
+to_complete:
+  - { name: "PulmoRare", hint: "Adresse officielle à renseigner" }

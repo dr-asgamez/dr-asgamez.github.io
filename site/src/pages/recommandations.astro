@@ -1,0 +1,32 @@
+---
+import Layout from "../layouts/Layout.astro";
+import GuidelineTable from "../components/GuidelineTable.astro";
+import { guidelinesDoc, label } from "../lib/data";
+const g = guidelinesDoc;
+---
+<Layout title="Recommandations" active="recommandations">
+  <h1>Recommandations</h1>
+  <p class="muted">Tableau tenu à la main : chaque entrée a été relevée sur la page officielle de l'organisme (date de vérification indiquée). Les pages officielles sont surveillées chaque semaine ; toute modification déclenche une alerte « à revoir ». Les recommandations publiées dans des revues apparaissent en plus, automatiquement, dans les publications (type « Recommandation officielle »).</p>
+
+  <h2>Recommandations vérifiées</h2>
+  <GuidelineTable guidelines={g.guidelines} showPathology />
+
+  <h2>Divergences entre recommandations</h2>
+  {g.divergences.length === 0 ? (
+    <p class="empty">Aucune divergence documentée n'est saisie pour l'instant. Les divergences ne sont jamais générées automatiquement : elles sont ajoutées uniquement avec une source explicite.</p>
+  ) : (
+    <div class="table-wrap"><table>
+      <thead><tr><th>Thématique</th><th>Entre</th><th>Sujet</th><th>Description</th><th>Source</th></tr></thead>
+      <tbody>{g.divergences.map((d: any) => (
+        <tr><td>{label(d.pathology)}</td><td>{(d.between ?? []).join(" / ")}</td><td>{d.topic}</td><td>{d.description}</td><td><a href={d.source}>lien</a></td></tr>
+      ))}</tbody>
+    </table></div>
+  )}
+
+  <h2>À renseigner</h2>
+  <p class="note">Recommandations suivies mais pas encore vérifiées sur leur source officielle : aucun contenu n'est affiché tant qu'elles ne le sont pas.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Thématique</th><th>Organisme</th><th>Recommandation attendue</th></tr></thead>
+    <tbody>{g.to_complete.map((t: any) => <tr><td>{t.pathology_label}</td><td>{t.org}</td><td>{t.hint}</td></tr>)}</tbody>
+  </table></div>
+</Layout>

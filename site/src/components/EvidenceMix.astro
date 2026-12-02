@@ -1,0 +1,17 @@
+---
+import { type Item, EVIDENCE_ORDER, EVIDENCE_SHORT } from "../lib/data";
+interface Props { items: Item[] }
+const { items } = Astro.props;
+const counts = EVIDENCE_ORDER.map((e) => ({ e, n: items.filter((i) => i.evidence === e).length })).filter((c) => c.n > 0);
+const total = counts.reduce((s, c) => s + c.n, 0);
+---
+{total > 0 && (
+  <figure style="margin:0">
+    <div class="mix" role="img" aria-label={`Répartition par type de preuve : ${counts.map((c) => `${EVIDENCE_SHORT[c.e]} ${c.n}`).join(", ")}`}>
+      {counts.map((c) => <span style={`width:${(100 * c.n) / total}%;background:var(--ev-${c.e})`}></span>)}
+    </div>
+    <ul class="mix-legend">
+      {counts.map((c) => <li><i style={`background:var(--ev-${c.e})`}></i>{EVIDENCE_SHORT[c.e]} {c.n}</li>)}
+    </ul>
+  </figure>
+)}

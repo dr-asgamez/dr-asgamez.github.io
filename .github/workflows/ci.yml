@@ -1,0 +1,46 @@
+name: Tests
+
+on:
+  push:
+    paths: ["pipeline/**", "config/**", "site/**", ".github/workflows/ci.yml"]
+  workflow_dispatch: {}
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - run: pip install -r pipeline/requirements.txt
+
+      - name: Tests unitaires (vérification des références, garde horaire, anti-hallucination)
+        working-directory: pipeline
+        run: python -m pytest -q
+
+      - name: Tests d'intégration sur les vraies API (PubMed, Crossref, ClinicalTrials.gov)
+        working-directory: pipeline
+        env:
+          VEILLE_NETWORK_TESTS: "1"
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+        run: python -m pytest -q -m network tests/test_network.py
+
+      - name: Validation de la configuration
+        working-directory: pipeline
+        run: python -m veille.run --offline
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Compilation du site
+        working-directory: site
+        run: |
+          npm ci
+          npm run build

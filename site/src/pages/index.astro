@@ -1,0 +1,52 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Digest from "../components/Digest.astro";
+import ItemCard from "../components/ItemCard.astro";
+import { digest, archive, archivesIndex, label, sortByEvidence, frequentSlugs, rareSlugs, type Item } from "../lib/data";
+
+const current = digest?.week ? archive(digest.week) : null;
+const weekItems: Item[] = current?.items ?? [];
+
+// Regroupement par thématique (un item peut apparaître sous plusieurs thématiques)
+const order = [...frequentSlugs, ...rareSlugs];
+const groups = order
+  .map((slug) => ({ slug, items: sortByEvidence(weekItems.filter((i) => i.pathologies?.includes(slug))) }))
+  .filter((g) => g.items.length > 0);
+const general = sortByEvidence(weekItems.filter((i) => !i.pathologies?.length));
+const past = archivesIndex.filter((w) => w.week !== digest?.week);
+---
+<Layout title="Nouveautés" active="nouveautes">
+  <Digest digest={digest} items={weekItems} />
+
+  <h2>Dernières actualités par thématique</h2>
+  {weekItems.length > 0 && <Fragment set:html={`<p class="note"><button class="btn" type="button" data-export-static="bibtex">Exporter les références de la page (BibTeX)</button> <button class="btn" type="button" data-export-static="ris">Exporter (RIS)</button></p>`} />}
+  {weekItems.length === 0 ? (
+    <p class="empty">Aucun item vérifié cette semaine pour l'instant.</p>
+  ) : (
+    <>
+      <ul class="toc">
+        {groups.map((g) => <li><a href={`#t-${g.slug}`}>{label(g.slug)}</a> <small>({g.items.length})</small></li>)}
+        {general.length > 0 && <li><a href="#t-general">Actualités institutionnelles générales</a> <small>({general.length})</small></li>}
+      </ul>
+      {groups.map((g) => (
+        <section>
+          <h3 id={`t-${g.slug}`}>{label(g.slug)}</h3>
+          <ul class="items">{g.items.map((i) => <ItemCard item={i} showThemes={false} />)}</ul>
+        </section>
+      ))}
+      {general.length > 0 && (
+        <section>
+          <h3 id="t-general">Actualités institutionnelles générales</h3>
+          <ul class="items">{general.map((i) => <ItemCard item={i} />)}</ul>
+        </section>
+      )}
+    </>
+  )}
+
+  <h2 id="archives">Semaines précédentes</h2>
+  {past.length === 0 ? <p class="muted">Pas encore d'archives.</p> : (
+    <ul class="toc">
+      {past.map((w) => <li><a href={`/archives/${w.week}/`}>Semaine {w.week.replace("-W", ", n° ")}</a> <small>({w.count} items)</small></li>)}
+    </ul>
+  )}
+</Layout>

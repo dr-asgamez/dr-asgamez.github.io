@@ -1,0 +1,141 @@
+{
+ "window_days": 8,
+ "date_field": "Entrez date [edat]",
+ "queries": [
+  {
+   "pathology": "bpco",
+   "label": "BPCO",
+   "query": "(\"Pulmonary Disease, Chronic Obstructive\"[MeSH] OR COPD[tiab] OR \"chronic obstructive pulmonary\"[tiab]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "asthme",
+   "label": "Asthme (dont asthme sévère et biothérapies)",
+   "query": "(\"Asthma\"[MeSH] OR asthma*[tiab]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta] OR \"J Allergy Clin Immunol\"[ta] OR \"J Allergy Clin Immunol Pract\"[ta] OR \"Allergy\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "pid",
+   "label": "PID / fibroses pulmonaires",
+   "query": "(\"Lung Diseases, Interstitial\"[MeSH] OR \"interstitial lung disease*\"[tiab] OR \"Idiopathic Pulmonary Fibrosis\"[MeSH] OR \"pulmonary fibrosis\"[tiab] OR \"progressive pulmonary fibrosis\"[tiab]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "sommeil",
+   "label": "SAOS / médecine du sommeil",
+   "query": "(\"Sleep Apnea Syndromes\"[MeSH] OR \"sleep apnea\"[tiab] OR \"sleep apnoea\"[tiab] OR polysomnograph*[tiab] OR \"positive airway pressure\"[tiab] OR CPAP[tiab] OR \"Sleep Wake Disorders\"[MeSH]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta] OR \"Sleep\"[ta] OR \"J Clin Sleep Med\"[ta] OR \"Sleep Med Rev\"[ta] OR \"Sleep Med\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "ventilation",
+   "label": "Insuffisance respiratoire / ventilation / oxygénothérapie",
+   "query": "(\"Respiratory Insufficiency\"[MeSH] OR \"respiratory failure\"[tiab] OR \"Noninvasive Ventilation\"[MeSH] OR \"noninvasive ventilation\"[tiab] OR \"non-invasive ventilation\"[tiab] OR \"Oxygen Inhalation Therapy\"[MeSH] OR \"long-term oxygen\"[tiab] OR \"high-flow nasal\"[tiab]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "cancer",
+   "label": "Cancers bronchiques (volet pneumologique)",
+   "query": "(\"Lung Neoplasms\"[MeSH] OR \"lung cancer\"[tiab] OR \"pulmonary nodule*\"[tiab] OR \"lung nodule*\"[tiab] OR \"lung cancer screening\"[tiab]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta] OR \"J Thorac Oncol\"[ta] OR \"Lancet Oncol\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "infections",
+   "label": "Pneumopathies / infections / bronchiectasies",
+   "query": "(\"Pneumonia\"[MeSH] OR pneumonia[tiab] OR \"Tuberculosis, Pulmonary\"[MeSH] OR \"Bronchiectasis\"[MeSH] OR bronchiectasis[tiab] OR \"nontuberculous mycobacteri*\"[tiab] OR \"Respiratory Syncytial Virus Infections\"[MeSH]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "vasculaire",
+   "label": "Maladie thromboembolique / EP / HTP",
+   "query": "(\"Pulmonary Embolism\"[MeSH] OR \"pulmonary embolism\"[tiab] OR \"Venous Thromboembolism\"[MeSH] OR \"venous thromboembolism\"[tiab] OR \"Hypertension, Pulmonary\"[MeSH] OR \"pulmonary hypertension\"[tiab]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta] OR \"Eur Heart J\"[ta] OR \"Pulm Circ\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "tabac",
+   "label": "Tabagisme / sevrage",
+   "query": "(\"Tobacco Use Cessation\"[MeSH] OR \"smoking cessation\"[tiab] OR \"Tobacco Use Disorder\"[MeSH] OR \"electronic cigarette*\"[tiab] OR \"e-cigarette*\"[tiab] OR varenicline[tiab] OR cytisin*[tiab]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "efr",
+   "label": "Explorations fonctionnelles respiratoires",
+   "query": "(\"Respiratory Function Tests\"[MeSH] OR spirometr*[tiab] OR \"pulmonary function test*\"[tiab] OR \"lung function test*\"[tiab] OR \"diffusing capacity\"[tiab] OR oscillometry[tiab]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "plevre",
+   "label": "Pathologies pleurales",
+   "query": "(\"Pleural Diseases\"[MeSH] OR \"pleural effusion\"[tiab] OR pneumothorax[tiab] OR \"Pneumothorax\"[MeSH] OR mesothelioma[tiab]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "allergie",
+   "label": "Allergies respiratoires",
+   "query": "(\"Respiratory Hypersensitivity\"[MeSH] OR \"Rhinitis, Allergic\"[MeSH] OR \"allergic rhinitis\"[tiab] OR \"allergen immunotherapy\"[tiab] OR \"Desensitization, Immunologic\"[MeSH]) AND (\"N Engl J Med\"[ta] OR \"Lancet\"[ta] OR \"JAMA\"[ta] OR \"BMJ\"[ta] OR \"JAMA Intern Med\"[ta] OR \"Nat Med\"[ta] OR \"Lancet Respir Med\"[ta] OR \"Am J Respir Crit Care Med\"[ta] OR \"Eur Respir J\"[ta] OR \"Eur Respir Rev\"[ta] OR \"ERJ Open Res\"[ta] OR \"Chest\"[ta] OR \"Thorax\"[ta] OR \"Ann Am Thorac Soc\"[ta] OR \"Respir Res\"[ta] OR \"Respirology\"[ta] OR \"Rev Mal Respir\"[ta] OR \"J Allergy Clin Immunol\"[ta] OR \"J Allergy Clin Immunol Pract\"[ta] OR \"Allergy\"[ta]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "sarcoidose",
+   "label": "Sarcoïdose",
+   "query": "(\"Sarcoidosis, Pulmonary\"[MeSH] OR \"Sarcoidosis\"[MeSH] OR sarcoidosis[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "pid_systemiques",
+   "label": "PID des maladies systémiques",
+   "query": "(\"connective tissue disease-associated interstitial lung disease\"[tiab] OR \"CTD-ILD\"[tiab] OR (\"Scleroderma, Systemic\"[MeSH] AND \"Lung Diseases, Interstitial\"[MeSH]) OR \"myositis-associated interstitial\"[tiab] OR \"rheumatoid arthritis-associated interstitial\"[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "php",
+   "label": "Pneumopathie d'hypersensibilité",
+   "query": "(\"Alveolitis, Extrinsic Allergic\"[MeSH] OR \"hypersensitivity pneumonitis\"[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "pap",
+   "label": "Protéinose alvéolaire",
+   "query": "(\"Pulmonary Alveolar Proteinosis\"[MeSH] OR \"alveolar proteinosis\"[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "lam",
+   "label": "Lymphangioléiomyomatose (LAM)",
+   "query": "(\"Lymphangioleiomyomatosis\"[MeSH] OR lymphangioleiomyomatosis[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "hcl",
+   "label": "Histiocytose langerhansienne pulmonaire",
+   "query": "(\"Histiocytosis, Langerhans-Cell\"[MeSH] OR \"Langerhans cell histiocytosis\"[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "fibroses_familiales",
+   "label": "Fibroses pulmonaires familiales / télomères",
+   "query": "((\"Pulmonary Fibrosis\"[MeSH] OR \"pulmonary fibrosis\"[tiab]) AND (familial[tiab] OR telomer*[tiab] OR \"Telomere\"[MeSH] OR SFTPC[tiab] OR MUC5B[tiab])) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "pneumopathies_med",
+   "label": "Pneumopathies médicamenteuses",
+   "query": "((\"drug-induced\"[tiab] OR \"drug induced\"[tiab] OR \"checkpoint inhibitor pneumonitis\"[tiab] OR \"immune-related pneumonitis\"[tiab]) AND (pneumonitis[tiab] OR \"interstitial lung disease\"[tiab] OR \"Lung Diseases, Interstitial\"[MeSH])) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "htap",
+   "label": "HTAP / HTP-TEC",
+   "query": "(\"Pulmonary Arterial Hypertension\"[MeSH] OR \"pulmonary arterial hypertension\"[tiab] OR \"chronic thromboembolic pulmonary hypertension\"[tiab] OR CTEPH[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "muco",
+   "label": "Mucoviscidose",
+   "query": "(\"Cystic Fibrosis\"[MeSH] OR \"cystic fibrosis\"[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "dcp",
+   "label": "Dyskinésie ciliaire primitive",
+   "query": "(\"Ciliary Motility Disorders\"[MeSH] OR \"primary ciliary dyskinesia\"[tiab] OR \"Kartagener Syndrome\"[MeSH]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "aat",
+   "label": "Déficit en alpha-1 antitrypsine",
+   "query": "(\"alpha 1-Antitrypsin Deficiency\"[MeSH] OR \"alpha-1 antitrypsin\"[tiab] OR \"alpha1-antitrypsin\"[tiab] OR AATD[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "kystiques",
+   "label": "Maladies kystiques pulmonaires",
+   "query": "(\"cystic lung disease*\"[tiab] OR \"Birt-Hogg-Dube Syndrome\"[MeSH] OR \"Birt-Hogg-Dube\"[tiab] OR \"lymphoid interstitial pneumonia\"[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "hemorragie",
+   "label": "Hémorragies intra-alvéolaires",
+   "query": "(\"diffuse alveolar hemorrhage\"[tiab] OR \"diffuse alveolar haemorrhage\"[tiab] OR \"alveolar hemorrhage\"[tiab] OR \"alveolar haemorrhage\"[tiab]) AND (english[la] OR french[la])"
+  },
+  {
+   "pathology": "vascularites",
+   "label": "Vascularites à ANCA",
+   "query": "(\"Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis\"[MeSH] OR \"ANCA-associated vasculitis\"[tiab] OR \"granulomatosis with polyangiitis\"[tiab] OR \"eosinophilic granulomatosis with polyangiitis\"[tiab]) AND (english[la] OR french[la])"
+  }
+ ]
+}

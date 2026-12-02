@@ -1,0 +1,90 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { status, queriesDoc, sourcesConfig, rejected, runs, fmtDateTime, fmtDate } from "../lib/data";
+const sources = Object.entries(status.sources ?? {}).map(([id, s]: any) => ({ id, ...s }));
+const STATUS: Record<string, string> = { ok: "OK", erreur: "Échec", partiel: "Partiel", desactive: "Désactivée" };
+const RUN: Record<string, string> = { succes: "Succès", partiel: "Partielle", echec: "Échec" };
+const lastRun = status.last_run;
+---
+<Layout title="Sources et méthodologie" active="methodologie">
+  <h1>Sources et méthodologie</h1>
+
+  <h2>Règle de publication</h2>
+  <p>Un item n'est publié que s'il provient d'une source interrogée en direct et si une seconde interrogation indépendante confirme son existence et ses métadonnées :</p>
+  <ul>
+    <li><strong>Articles</strong> : PMID re-interrogé via NCBI esummary ; titre (similarité ≥ 0,95), premier auteur, revue et année comparés. Le DOI n'est affiché que s'il est confirmé par Crossref (titre concordant).</li>
+    <li><strong>Essais</strong> : identifiant NCT re-interrogé sur l'API ClinicalTrials.gov, titre comparé.</li>
+    <li><strong>Actualités institutionnelles</strong> : la page officielle est relue et son titre doit y figurer.</li>
+    <li><strong>Type de preuve</strong> : déduit des « Publication Types » attribués par la NLM (pas de classification par IA). Le niveau de preuve est affiché « non précisé » lorsque la source ne le fournit pas.</li>
+    <li><strong>Résumés</strong> : {status.llm ?? "désactivés"}. Lorsqu'ils sont activés, ils sont produits à partir de l'abstract seul puis contrôlés : tout nombre, sigle ou identifiant absent de l'abstract entraîne le rejet du résumé.</li>
+    <li>Un service de vérification indisponible n'entraîne aucun rejet : les nouveaux items sont mis en attente et re-vérifiés à la mise à jour suivante ; les items déjà publiés gardent leur date de dernière vérification.</li>
+    <li>Les items publiés depuis moins de 26 semaines sont re-vérifiés chaque semaine (détection des rétractations incluse).</li>
+  </ul>
+
+  <h2 id="execution">Dernière exécution</h2>
+  {lastRun ? (
+    <p>
+      {RUN[lastRun.status] ?? lastRun.status} — terminée le {fmtDateTime(lastRun.finished)} ({lastRun.scheduled ? "exécution planifiée" : "exécution manuelle"}).
+      {lastRun.collected} références collectées, {lastRun.published_new} nouvelles publiées, {lastRun.rejected} rejetées,
+      {lastRun.pending} en attente de vérification, {lastRun.reverified} re-vérifiées.
+    </p>
+  ) : <p class="empty">Aucune exécution enregistrée.</p>}
+
+  <h2 id="sources">État des sources</h2>
+  {sources.length === 0 ? <p class="empty">Les sources seront listées après la première exécution.</p> : (
+    <div class="table-wrap"><table>
+      <thead><tr><th>Source</th><th>Statut</th><th>Items</th><th>Dernière réussite</th><th>Message</th></tr></thead>
+      <tbody>{sources.map((s: any) => (
+        <tr>
+          <td>{s.name}</td>
+          <td><span class={`st st-${s.status}`}>{STATUS[s.status] ?? s.status}</span></td>
+          <td>{s.count ?? ""}</td>
+          <td>{s.last_success ? fmtDateTime(s.last_success) : "—"}</td>
+          <td><small>{s.message}</small></td>
+        </tr>
+      ))}</tbody>
+    </table></div>
+  )}
+
+  <h2>Flux configurés</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Flux</th><th>Catégorie</th><th>Origine de l'adresse</th><th>Filtrage respiratoire</th></tr></thead>
+    <tbody>{sourcesConfig.feeds.map((f: any) => (
+      <tr><td><a href={f.url}>{f.name}</a></td><td>{f.category}</td><td>{f.url_origin}</td><td>{f.filter_keywords ? "oui (mots-clés)" : "non"}</td></tr>
+    ))}</tbody>
+  </table></div>
+
+  <h2 id="requetes">Requêtes PubMed</h2>
+  <p class="note">Fenêtre : {queriesDoc.window_days} jours, champ de date : {queriesDoc.date_field}. Requêtes modifiables dans <code>config/pathologies.yaml</code>.</p>
+  {queriesDoc.queries.map((q: any) => (
+    <details>
+      <summary>{q.label}</summary>
+      <pre class="query">{q.query}</pre>
+      <p class="note"><a href={`https://pubmed.ncbi.nlm.nih.gov/?term=${encodeURIComponent(q.query)}&sort=date`} rel="noopener">Ouvrir dans PubMed</a></p>
+    </details>
+  ))}
+
+  <h2 id="rejets">Items rejetés (200 derniers)</h2>
+  {rejected.length === 0 ? <p class="empty">Aucun rejet enregistré.</p> : (
+    <div class="table-wrap"><table>
+      <thead><tr><th>Date</th><th>Item</th><th>Motif</th></tr></thead>
+      <tbody>{[...rejected].reverse().map((r: any) => (
+        <tr><td>{fmtDate(r.date)}</td><td>{r.url ? <a href={r.url}>{r.title ?? r.id}</a> : (r.title ?? r.id)}<br /><small>{r.id}</small></td>
+          <td>{r.reason}{r.details && Array.isArray(r.details) && <><br /><small>{r.details.join(" ; ")}</small></>}</td></tr>
+      ))}</tbody>
+    </table></div>
+  )}
+
+  <h2 id="historique">Historique des exécutions</h2>
+  {runs.length === 0 ? <p class="empty">Aucune exécution enregistrée.</p> : (
+    <div class="table-wrap"><table>
+      <thead><tr><th>Fin</th><th>Type</th><th>Statut</th><th>Collectés</th><th>Publiés</th><th>Rejetés</th><th>En attente</th></tr></thead>
+      <tbody>{[...runs].reverse().map((r: any) => (
+        <tr><td>{fmtDateTime(r.finished)}</td><td>{r.scheduled ? "Planifiée" : "Manuelle"}</td>
+          <td><span class={`st st-${r.status === "succes" ? "ok" : r.status === "partiel" ? "partiel" : "erreur"}`}>{RUN[r.status] ?? r.status}</span></td>
+          <td>{r.collected}</td><td>{r.published_new}</td><td>{r.rejected}</td><td>{r.pending}</td></tr>
+      ))}</tbody>
+    </table></div>
+  )}
+  <p id="surveillance" class="note">Pages officielles surveillées (empreinte du contenu) : {sourcesConfig.page_watch.map((p: any) => p.name).join(" ; ")}, ainsi que la page de chaque recommandation du tableau.</p>
+</Layout>

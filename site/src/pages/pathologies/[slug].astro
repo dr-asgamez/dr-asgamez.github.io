@@ -1,0 +1,14 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import TopicPage from "../../components/TopicPage.astro";
+import { frequentSlugs, label } from "../../lib/data";
+
+export function getStaticPaths() {
+  return frequentSlugs.map((slug) => ({ params: { slug } }));
+}
+const { slug } = Astro.params;
+---
+<Layout title={label(slug!)} active="pathologies">
+  <p><a href="/pathologies/">Toutes les pathologies fréquentes</a></p>
+  <TopicPage slug={slug!} />
+</Layout>

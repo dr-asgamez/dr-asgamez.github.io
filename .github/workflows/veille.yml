@@ -1,0 +1,115 @@
+name: Veille — mise à jour et publication
+
+# Mercredi 6h30 à Paris = 04:30 UTC (heure d'été) / 05:30 UTC (heure d'hiver).
+# Les deux déclencheurs existent ; la « garde horaire » ne laisse passer que celui qui tombe
+# entre 6h00 et 7h59 heure de Paris, et un fichier témoin empêche une double exécution.
+# Une modification du dépôt (config, code) déclenche aussi une mise à jour complète.
+on:
+  schedule:
+    - cron: "30 4 * * 3"
+    - cron: "30 5 * * 3"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["config/**", "pipeline/**", "site/**", ".github/workflows/veille.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    outputs:
+      run: ${{ steps.guard.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Dépendances Python
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Garde horaire (Europe/Paris)
+        id: guard
+        working-directory: pipeline
+        run: python -m veille.guard --event "${{ github.event_name }}"
+
+      - name: Collecte, vérification, résumé de la semaine
+        if: steps.guard.outputs.run == 'true'
+        working-directory: pipeline
+        env:
+          NCBI_API_KEY: ${{ secrets.NCBI_API_KEY }}
+          NCBI_EMAIL: ${{ secrets.NCBI_EMAIL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m veille.run ${{ github.event_name == 'schedule' && '--scheduled' || '' }}
+
+      - name: Enregistrement des données
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git add data logs
+          if git diff --cached --quiet; then
+            echo "Aucune modification des données."
+          else
+            git commit -m "Mise à jour de la veille — $(TZ=Europe/Paris date '+%Y-%m-%d %H:%M')"
+            git pull --rebase
+            git push
+          fi
+
+      - uses: actions/setup-node@v4
+        if: steps.guard.outputs.run == 'true'
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Construction du site
+        if: steps.guard.outputs.run == 'true'
+        working-directory: site
+        run: |
+          npm ci
+          npm run build
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.guard.outputs.run == 'true'
+        with:
+          path: site/dist
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  status:
+    needs: [update, deploy]
+    if: needs.update.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install PyYAML
+      - name: Statut final (échec = email de notification GitHub)
+        working-directory: pipeline
+        run: python -m veille.check_status

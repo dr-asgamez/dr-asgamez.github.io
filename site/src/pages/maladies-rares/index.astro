@@ -1,0 +1,40 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import ItemCard from "../../components/ItemCard.astro";
+import { pathologies, rareSlugs, items, societiesDoc, fmtDate, guidelinesDoc } from "../../lib/data";
+const rareItems = items.filter((i) => i.rare);
+const regulatory = rareItems.filter((i) => i.source === "feed").slice(0, 20);
+const trials = rareItems.filter((i) => i.source === "clinicaltrials");
+const pnds = guidelinesDoc.guidelines.filter((g: any) => rareSlugs.includes(g.pathology));
+---
+<Layout title="Maladies rares" active="rares">
+  <h1>Maladies respiratoires rares</h1>
+  <p class="muted">Sources : PubMed (toutes revues), ClinicalTrials.gov, flux EMA (désignations orphelines, nouveaux médicaments), HAS (avis, accès précoces), ANSM. Réseaux de référence ci-dessous.</p>
+
+  <div class="table-wrap"><table>
+    <thead><tr><th>Maladie</th><th>Publications</th><th>Essais</th><th>Actualités réglementaires</th></tr></thead>
+    <tbody>{rareSlugs.map((s) => (
+      <tr>
+        <td><a href={`/maladies-rares/${s}/`}>{pathologies[s].label}</a></td>
+        <td>{rareItems.filter((i) => i.source === "pubmed" && i.pathologies.includes(s)).length}</td>
+        <td>{trials.filter((i) => i.pathologies.includes(s)).length}</td>
+        <td>{rareItems.filter((i) => i.source === "feed" && i.pathologies.includes(s)).length}</td>
+      </tr>
+    ))}</tbody>
+  </table></div>
+
+  <h2>Nouveaux traitements, AMM et accès précoces</h2>
+  {regulatory.length ? <ul class="items">{regulatory.map((i) => <ItemCard item={i} />)}</ul>
+    : <p class="empty">Aucune actualité réglementaire rattachée à une maladie rare dans les données actuelles.</p>}
+
+  <h2>PNDS et recommandations</h2>
+  {pnds.length ? <ul>{pnds.map((g: any) => <li><a href={g.url}>{g.org} — {g.title}</a> ({g.year}, {g.status})</li>)}</ul>
+    : <p class="empty">Aucun PNDS vérifié n'est encore renseigné. La page HAS listant les PNDS est surveillée chaque semaine (voir <a href="/methodologie/#surveillance">surveillance des pages</a>).</p>}
+
+  <h2>Réseaux et filières</h2>
+  <ul>
+    {societiesDoc.rare_networks.map((n: any) => (
+      <li><a href={n.url} rel="noopener">{n.name}</a> <small>({n.country}{n.link && <>, lien {n.link.status === "ok" ? "accessible" : "inaccessible"} au {fmtDate(n.link.checked)}</>})</small></li>
+    ))}
+  </ul>
+</Layout>

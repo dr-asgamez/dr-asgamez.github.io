@@ -1,0 +1,168 @@
+# Thématiques du site et requêtes associées. FICHIER MODIFIABLE.
+#
+# Pour chaque thématique :
+#   label          : nom affiché
+#   group          : frequent | rare
+#   pubmed         : requête PubMed (syntaxe PubMed standard). La fenêtre de dates, le filtre de langue
+#                    et le filtre de revues sont ajoutés automatiquement par le pipeline.
+#   journal_sets   : ensembles de revues (cf. journals.yaml). "any" = pas de restriction de revue.
+#   trials         : (optionnel) termes ClinicalTrials.gov (champ "condition").
+#   keywords       : mots-clés (minuscules, sans accents) pour rattacher les actualités des flux
+#                    (HAS, ANSM, EMA, sociétés savantes) à la thématique.
+#
+# Tester une requête : la copier dans https://pubmed.ncbi.nlm.nih.gov/ avant de l'enregistrer.
+
+frequent:
+  bpco:
+    label: "BPCO"
+    pubmed: '"Pulmonary Disease, Chronic Obstructive"[MeSH] OR COPD[tiab] OR "chronic obstructive pulmonary"[tiab]'
+    journal_sets: [core]
+    trials: ["COPD"]
+    keywords: ["bpco", "copd", "bronchopneumopathie chronique obstructive", "chronic obstructive"]
+  asthme:
+    label: "Asthme (dont asthme sévère et biothérapies)"
+    pubmed: '"Asthma"[MeSH] OR asthma*[tiab]'
+    journal_sets: [core, allergy]
+    trials: ["Severe Asthma"]
+    keywords: ["asthme", "asthma", "mepolizumab", "benralizumab", "dupilumab", "tezepelumab", "omalizumab", "reslizumab", "depemokimab"]
+  pid:
+    label: "PID / fibroses pulmonaires"
+    pubmed: '"Lung Diseases, Interstitial"[MeSH] OR "interstitial lung disease*"[tiab] OR "Idiopathic Pulmonary Fibrosis"[MeSH] OR "pulmonary fibrosis"[tiab] OR "progressive pulmonary fibrosis"[tiab]'
+    journal_sets: [core]
+    trials: ["Idiopathic Pulmonary Fibrosis", "Progressive Pulmonary Fibrosis"]
+    keywords: ["fibrose pulmonaire", "pneumopathie interstitielle", "pulmonary fibrosis", "interstitial lung", "nintedanib", "pirfenidone", "nerandomilast"]
+  sommeil:
+    label: "SAOS / médecine du sommeil"
+    pubmed: '"Sleep Apnea Syndromes"[MeSH] OR "sleep apnea"[tiab] OR "sleep apnoea"[tiab] OR polysomnograph*[tiab] OR "positive airway pressure"[tiab] OR CPAP[tiab] OR "Sleep Wake Disorders"[MeSH]'
+    journal_sets: [core, sleep]
+    trials: ["Obstructive Sleep Apnea"]
+    keywords: ["apnee", "sommeil", "sleep apnea", "sleep apnoea", "ppc", "cpap", "polysomnographie", "polygraphie", "tirzepatide"]
+  ventilation:
+    label: "Insuffisance respiratoire / ventilation / oxygénothérapie"
+    pubmed: '"Respiratory Insufficiency"[MeSH] OR "respiratory failure"[tiab] OR "Noninvasive Ventilation"[MeSH] OR "noninvasive ventilation"[tiab] OR "non-invasive ventilation"[tiab] OR "Oxygen Inhalation Therapy"[MeSH] OR "long-term oxygen"[tiab] OR "high-flow nasal"[tiab]'
+    journal_sets: [core]
+    keywords: ["insuffisance respiratoire", "ventilation non invasive", "vni", "oxygenotherapie", "oxygene", "respiratory failure"]
+  cancer:
+    label: "Cancers bronchiques (volet pneumologique)"
+    pubmed: '"Lung Neoplasms"[MeSH] OR "lung cancer"[tiab] OR "pulmonary nodule*"[tiab] OR "lung nodule*"[tiab] OR "lung cancer screening"[tiab]'
+    journal_sets: [core, oncology]
+    keywords: ["cancer bronchique", "cancer du poumon", "lung cancer", "nodule pulmonaire", "depistage du cancer du poumon"]
+  infections:
+    label: "Pneumopathies / infections / bronchiectasies"
+    pubmed: '"Pneumonia"[MeSH] OR pneumonia[tiab] OR "Tuberculosis, Pulmonary"[MeSH] OR "Bronchiectasis"[MeSH] OR bronchiectasis[tiab] OR "nontuberculous mycobacteri*"[tiab] OR "Respiratory Syncytial Virus Infections"[MeSH]'
+    journal_sets: [core]
+    trials: ["Bronchiectasis"]
+    keywords: ["pneumonie", "pneumopathie", "tuberculose", "bronchiectasie", "dilatation des bronches", "vrs", "rsv", "grippe", "pneumocoque", "mycobacterie", "brensocatib"]
+  vasculaire:
+    label: "Maladie thromboembolique / EP / HTP"
+    pubmed: '"Pulmonary Embolism"[MeSH] OR "pulmonary embolism"[tiab] OR "Venous Thromboembolism"[MeSH] OR "venous thromboembolism"[tiab] OR "Hypertension, Pulmonary"[MeSH] OR "pulmonary hypertension"[tiab]'
+    journal_sets: [core, vascular]
+    keywords: ["embolie pulmonaire", "thromboembolique", "thrombose veineuse", "hypertension pulmonaire", "pulmonary embolism", "anticoagul"]
+  tabac:
+    label: "Tabagisme / sevrage"
+    pubmed: '"Tobacco Use Cessation"[MeSH] OR "smoking cessation"[tiab] OR "Tobacco Use Disorder"[MeSH] OR "electronic cigarette*"[tiab] OR "e-cigarette*"[tiab] OR varenicline[tiab] OR cytisin*[tiab]'
+    journal_sets: [core]
+    keywords: ["tabac", "sevrage tabagique", "cigarette electronique", "vapotage", "varenicline", "cytisine", "smoking cessation"]
+  efr:
+    label: "Explorations fonctionnelles respiratoires"
+    pubmed: '"Respiratory Function Tests"[MeSH] OR spirometr*[tiab] OR "pulmonary function test*"[tiab] OR "lung function test*"[tiab] OR "diffusing capacity"[tiab] OR oscillometry[tiab]'
+    journal_sets: [core]
+    keywords: ["spirometrie", "explorations fonctionnelles", "efr", "spirometry", "lung function"]
+  plevre:
+    label: "Pathologies pleurales"
+    pubmed: '"Pleural Diseases"[MeSH] OR "pleural effusion"[tiab] OR pneumothorax[tiab] OR "Pneumothorax"[MeSH] OR mesothelioma[tiab]'
+    journal_sets: [core]
+    keywords: ["plevre", "pleural", "pneumothorax", "mesotheliome", "epanchement pleural"]
+  allergie:
+    label: "Allergies respiratoires"
+    pubmed: '"Respiratory Hypersensitivity"[MeSH] OR "Rhinitis, Allergic"[MeSH] OR "allergic rhinitis"[tiab] OR "allergen immunotherapy"[tiab] OR "Desensitization, Immunologic"[MeSH]'
+    journal_sets: [core, allergy]
+    keywords: ["allergie", "rhinite allergique", "pollen", "immunotherapie allergenique", "desensibilisation", "allergen"]
+
+rare:
+  sarcoidose:
+    label: "Sarcoïdose"
+    pubmed: '"Sarcoidosis, Pulmonary"[MeSH] OR "Sarcoidosis"[MeSH] OR sarcoidosis[tiab]'
+    journal_sets: [any]
+    trials: ["Sarcoidosis"]
+    keywords: ["sarcoidose", "sarcoidosis"]
+  pid_systemiques:
+    label: "PID des maladies systémiques"
+    pubmed: '"connective tissue disease-associated interstitial lung disease"[tiab] OR "CTD-ILD"[tiab] OR ("Scleroderma, Systemic"[MeSH] AND "Lung Diseases, Interstitial"[MeSH]) OR "myositis-associated interstitial"[tiab] OR "rheumatoid arthritis-associated interstitial"[tiab]'
+    journal_sets: [any]
+    trials: ["Systemic Sclerosis Interstitial Lung Disease"]
+    keywords: ["sclerodermie", "connectivite", "myosite", "polyarthrite rhumatoide"]
+  php:
+    label: "Pneumopathie d'hypersensibilité"
+    pubmed: '"Alveolitis, Extrinsic Allergic"[MeSH] OR "hypersensitivity pneumonitis"[tiab]'
+    journal_sets: [any]
+    trials: ["Hypersensitivity Pneumonitis"]
+    keywords: ["pneumopathie d'hypersensibilite", "hypersensitivity pneumonitis"]
+  pap:
+    label: "Protéinose alvéolaire"
+    pubmed: '"Pulmonary Alveolar Proteinosis"[MeSH] OR "alveolar proteinosis"[tiab]'
+    journal_sets: [any]
+    trials: ["Pulmonary Alveolar Proteinosis"]
+    keywords: ["proteinose alveolaire", "alveolar proteinosis", "molgramostim"]
+  lam:
+    label: "Lymphangioléiomyomatose (LAM)"
+    pubmed: '"Lymphangioleiomyomatosis"[MeSH] OR lymphangioleiomyomatosis[tiab]'
+    journal_sets: [any]
+    trials: ["Lymphangioleiomyomatosis"]
+    keywords: ["lymphangioleiomyomatose", "lymphangioleiomyomatosis", "sirolimus"]
+  hcl:
+    label: "Histiocytose langerhansienne pulmonaire"
+    pubmed: '"Histiocytosis, Langerhans-Cell"[MeSH] OR "Langerhans cell histiocytosis"[tiab]'
+    journal_sets: [any]
+    trials: ["Langerhans Cell Histiocytosis"]
+    keywords: ["histiocytose langerhansienne", "langerhans"]
+  fibroses_familiales:
+    label: "Fibroses pulmonaires familiales / télomères"
+    pubmed: '("Pulmonary Fibrosis"[MeSH] OR "pulmonary fibrosis"[tiab]) AND (familial[tiab] OR telomer*[tiab] OR "Telomere"[MeSH] OR SFTPC[tiab] OR MUC5B[tiab])'
+    journal_sets: [any]
+    keywords: ["fibrose familiale", "telomere"]
+  pneumopathies_med:
+    label: "Pneumopathies médicamenteuses"
+    pubmed: '("drug-induced"[tiab] OR "drug induced"[tiab] OR "checkpoint inhibitor pneumonitis"[tiab] OR "immune-related pneumonitis"[tiab]) AND (pneumonitis[tiab] OR "interstitial lung disease"[tiab] OR "Lung Diseases, Interstitial"[MeSH])'
+    journal_sets: [any]
+    keywords: ["pneumopathie medicamenteuse", "pneumopathie interstitielle", "pneumonitis"]
+  htap:
+    label: "HTAP / HTP-TEC"
+    pubmed: '"Pulmonary Arterial Hypertension"[MeSH] OR "pulmonary arterial hypertension"[tiab] OR "chronic thromboembolic pulmonary hypertension"[tiab] OR CTEPH[tiab]'
+    journal_sets: [any]
+    trials: ["Pulmonary Arterial Hypertension", "Chronic Thromboembolic Pulmonary Hypertension"]
+    keywords: ["hypertension arterielle pulmonaire", "htap", "sotatercept", "pulmonary arterial hypertension", "cteph"]
+  muco:
+    label: "Mucoviscidose"
+    pubmed: '"Cystic Fibrosis"[MeSH] OR "cystic fibrosis"[tiab]'
+    journal_sets: [any]
+    trials: ["Cystic Fibrosis"]
+    keywords: ["mucoviscidose", "cystic fibrosis", "cftr", "elexacaftor", "vanzacaftor"]
+  dcp:
+    label: "Dyskinésie ciliaire primitive"
+    pubmed: '"Ciliary Motility Disorders"[MeSH] OR "primary ciliary dyskinesia"[tiab] OR "Kartagener Syndrome"[MeSH]'
+    journal_sets: [any]
+    trials: ["Primary Ciliary Dyskinesia"]
+    keywords: ["dyskinesie ciliaire", "ciliary dyskinesia"]
+  aat:
+    label: "Déficit en alpha-1 antitrypsine"
+    pubmed: '"alpha 1-Antitrypsin Deficiency"[MeSH] OR "alpha-1 antitrypsin"[tiab] OR "alpha1-antitrypsin"[tiab] OR AATD[tiab]'
+    journal_sets: [any]
+    trials: ["Alpha 1-Antitrypsin Deficiency"]
+    keywords: ["alpha-1 antitrypsine", "alpha 1 antitrypsine", "antitrypsin"]
+  kystiques:
+    label: "Maladies kystiques pulmonaires"
+    pubmed: '"cystic lung disease*"[tiab] OR "Birt-Hogg-Dube Syndrome"[MeSH] OR "Birt-Hogg-Dube"[tiab] OR "lymphoid interstitial pneumonia"[tiab]'
+    journal_sets: [any]
+    keywords: ["kystique", "birt-hogg-dube"]
+  hemorragie:
+    label: "Hémorragies intra-alvéolaires"
+    pubmed: '"diffuse alveolar hemorrhage"[tiab] OR "diffuse alveolar haemorrhage"[tiab] OR "alveolar hemorrhage"[tiab] OR "alveolar haemorrhage"[tiab]'
+    journal_sets: [any]
+    keywords: ["hemorragie intra-alveolaire", "alveolar hemorrhage"]
+  vascularites:
+    label: "Vascularites à ANCA"
+    pubmed: '"Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis"[MeSH] OR "ANCA-associated vasculitis"[tiab] OR "granulomatosis with polyangiitis"[tiab] OR "eosinophilic granulomatosis with polyangiitis"[tiab]'
+    journal_sets: [any]
+    trials: ["ANCA Associated Vasculitis", "Eosinophilic Granulomatosis with Polyangiitis"]
+    keywords: ["vascularite", "granulomatose avec polyangeite", "egpa", "anca", "avacopan"]

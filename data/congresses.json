@@ -1,0 +1,132 @@
+{
+ "congresses": [
+  {
+   "id": "sommeil-2026",
+   "name": "Congrès du Sommeil® 2026 (SFRMS / SPLF)",
+   "org": "SFRMS – SPLF",
+   "start": "2026-11-25",
+   "end": null,
+   "city": "Lyon",
+   "country": "France",
+   "url": "https://www.sfrms-sommeil.org/",
+   "confirmed": true,
+   "verified_on": "2026-11-18",
+   "verified_source": "Programme officiel SFRMS des formations précongrès 2026 (ouverture du congrès au Centre des Congrès de Lyon le 25/11/2026)",
+   "notes": "Date de fin non relevée sur une source officielle.",
+   "abstract_deadline": null,
+   "highlights": [],
+   "link": null
+  },
+  {
+   "id": "cplf-2027",
+   "name": "CPLF 2027 — Congrès de Pneumologie de Langue Française",
+   "org": "SPLF",
+   "start": "2027-01-29",
+   "end": "2027-01-31",
+   "city": "Lille",
+   "country": "France",
+   "url": "https://splf.fr/",
+   "confirmed": false,
+   "verified_on": "2026-11-18",
+   "verified_source": "Annuaire d'événements non officiel (tradefest.io)",
+   "notes": "Dates à confirmer sur le site officiel SPLF / CPLF.",
+   "abstract_deadline": null,
+   "highlights": [],
+   "link": null
+  },
+  {
+   "id": "ats-2027",
+   "name": "ATS 2027 International Conference",
+   "org": "ATS",
+   "start": "2027-05-14",
+   "end": "2027-05-19",
+   "city": "New Orleans",
+   "country": "États-Unis",
+   "url": "https://site.thoracic.org/conference",
+   "confirmed": false,
+   "verified_on": "2026-11-18",
+   "verified_source": "Sources secondaires concordantes (healthmanagement.org, conferenceinc.net) — page officielle non lue",
+   "notes": "Dates à confirmer sur le site officiel ATS.",
+   "abstract_deadline": null,
+   "highlights": [],
+   "link": null
+  },
+  {
+   "id": "eaaci-2027",
+   "name": "EAACI Congress 2027",
+   "org": "EAACI",
+   "start": "2027-06-11",
+   "end": "2027-06-14",
+   "city": "Helsinki",
+   "country": "Finlande",
+   "url": "https://eaaci.org/eaaci-congress-2027/",
+   "confirmed": true,
+   "verified_on": "2026-11-18",
+   "verified_source": "https://eaaci.org/eaaci-congress-2027/",
+   "abstract_deadline": null,
+   "highlights": [],
+   "link": null
+  },
+  {
+   "id": "esc-2027",
+   "name": "ESC Congress 2027",
+   "org": "ESC",
+   "start": "2027-08-27",
+   "end": "2027-08-30",
+   "city": "Milan",
+   "country": "Italie",
+   "url": "https://www.escardio.org/events/congresses/esc-congress",
+   "confirmed": true,
+   "verified_on": "2026-11-18",
+   "verified_source": "https://www.escardio.org/events/congresses/esc-congress",
+   "abstract_deadline": null,
+   "highlights": [],
+   "link": null
+  },
+  {
+   "id": "ers-2027",
+   "name": "ERS Congress 2027",
+   "org": "ERS",
+   "start": "2027-09-11",
+   "end": "2027-09-14",
+   "city": "Milan (Allianz MiCo)",
+   "country": "Italie",
+   "url": "https://www.ersnet.org/congress-and-events/congress",
+   "confirmed": true,
+   "verified_on": "2026-11-18",
+   "verified_source": "https://www.ersnet.org/congress-and-events/congress",
+   "abstract_deadline": null,
+   "notes": "Date limite des abstracts : non relevée sur la page officielle (à compléter).",
+   "highlights": [],
+   "link": null
+  },
+  {
+   "id": "chest-2027",
+   "name": "CHEST 2027 Annual Meeting",
+   "org": "ACCP (CHEST)",
+   "start": "2027-10-24",
+   "end": "2027-10-27",
+   "city": "Vancouver",
+   "country": "Canada",
+   "url": "https://www.chestnet.org/Learning-and-Events/Events/CHEST-Annual-Meeting",
+   "confirmed": true,
+   "verified_on": "2026-11-18",
+   "verified_source": "https://www.chestnet.org/Learning-and-Events/Events/CHEST-Annual-Meeting",
+   "abstract_deadline": null,
+   "highlights": [],
+   "link": null
+  }
+ ],
+ "to_complete": [
+  {
+   "name": "ESRS — Sleep Europe",
+   "org": "ESRS",
+   "url": "https://esrs.eu/"
+  },
+  {
+   "name": "Journées / congrès des filières RespiFIL",
+   "org": "RespiFIL",
+   "url": "https://respifil.fr/"
+  }
+ ]
+}

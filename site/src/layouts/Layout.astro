@@ -1,0 +1,99 @@
+---
+import "../styles.css";
+import { status, alerts, failingSources, fmtDateTime, fmtDate } from "../lib/data";
+
+interface Props { title: string; active?: string; description?: string }
+const { title, active = "", description = "Veille scientifique personnelle en pneumologie" } = Astro.props;
+
+const tabs = [
+  { href: "/", key: "nouveautes", label: "Nouveautés" },
+  { href: "/pathologies/", key: "pathologies", label: "Pathologies fréquentes" },
+  { href: "/recommandations/", key: "recommandations", label: "Recommandations" },
+  { href: "/publications/", key: "publications", label: "Publications" },
+  { href: "/congres/", key: "congres", label: "Congrès" },
+  { href: "/societes/", key: "societes", label: "Sociétés savantes" },
+  { href: "/maladies-rares/", key: "rares", label: "Maladies rares" },
+  { href: "/methodologie/", key: "methodologie", label: "Sources et méthodologie" },
+];
+const lastRun = status?.last_run;
+const visibleAlerts = alerts.slice(0, 5);
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content={description} />
+    <title>{title} — Veille Pneumologie</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <script is:inline>
+      try {
+        const t = localStorage.getItem("theme") ||
+          (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="masthead">
+      <div class="wrap">
+        <div class="masthead-top">
+          <a class="brand" href="/">Veille Pneumologie</a>
+          <div class="tools">
+            <a class="btn" href="/recherche/">Rechercher</a>
+            <a class="btn" href="/favoris/">Favoris</a>
+            <button class="btn" type="button" id="reading-toggle" aria-pressed="false">Mode lecture</button>
+            <button class="btn" type="button" id="theme-toggle" aria-label="Basculer le thème clair / sombre">Thème</button>
+          </div>
+        </div>
+        <p class="updated">
+          {lastRun
+            ? <>Dernière mise à jour : {fmtDateTime(lastRun.finished)}{lastRun.status !== "succes" && <> (exécution {lastRun.status === "partiel" ? "partielle" : "en échec"} — voir <a href="/methodologie/#sources">sources</a>)</>}</>
+            : <>Aucune mise à jour automatique n'a encore été exécutée.</>}
+        </p>
+        <nav class="tabs" aria-label="Rubriques">
+          <ul>
+            {tabs.map((t) => (
+              <li><a href={t.href} aria-current={active === t.key ? "page" : undefined}>{t.label}</a></li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <div class="wrap">
+      {visibleAlerts.length > 0 && (
+        <section class="banner banner-alert" aria-label="Alertes">
+          <p><strong>Alertes récentes</strong></p>
+          <ul>
+            {visibleAlerts.map((a) => (
+              <li><a href={a.url}>{a.title}</a> <small>({fmtDate(a.date)})</small>{a.type === "page_modifiee" && <small> — {a.message}</small>}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {failingSources.length > 0 && (
+        <section class="banner banner-warn" aria-label="Sources indisponibles">
+          <p><strong>Sources indisponibles lors de la dernière mise à jour.</strong> Les données précédentes de ces sources sont conservées ; rien n'a été complété par supposition.</p>
+          <ul>
+            {failingSources.map((s) => (
+              <li>{s.name} — {s.status === "partiel" ? "partiellement" : "non"} interrogée{s.last_success ? <>, dernière réussite le {fmtDateTime(s.last_success)}</> : <>, aucune réussite enregistrée</>}.</li>
+            ))}
+          </ul>
+        </section>
+      )}
+      <main id="contenu" data-pagefind-body>
+        <slot />
+      </main>
+    </div>
+
+    <footer class="site">
+      <div class="wrap">
+        <p>Toute référence affichée provient d'une source interrogée en direct et a été confirmée par une seconde interrogation indépendante (PubMed, Crossref, ClinicalTrials.gov, page officielle). Les items non vérifiés ne sont pas publiés. <a href="/methodologie/">Méthodologie et journal des vérifications</a>.</p>
+      </div>
+    </footer>
+    <script is:inline src="/app.js" defer></script>
+  </body>
+</html>

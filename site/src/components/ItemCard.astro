@@ -1,0 +1,100 @@
+---
+import { type Item, label, fmtDate, pathologies } from "../lib/data";
+
+interface Props { item: Item; showThemes?: boolean }
+const { item: i, showThemes = true } = Astro.props;
+
+const authors = i.authors ?? [];
+const authorText = authors.length > 3 ? `${authors.slice(0, 3).join(", ")} et al.` : authors.join(", ");
+const journal = i.journal_ta || i.journal || "";
+const cite = {
+  id: i.id, title: i.title, authors, journal: i.journal || journal, journal_abbr: journal, year: i.year,
+  pmid: i.pmid, doi: i.doi_display, url: i.url, type: i.source,
+};
+const days = i.pub_date ?? "";
+const hasText = Boolean(i.summary?.text || i.abstract || i.summary_text || i.brief_summary);
+---
+<li
+  id={"i-" + i.id.replace(/[^a-zA-Z0-9]/g, "-")}
+  class="item"
+  style={`--ev: var(--ev-${i.evidence})`}
+  data-id={i.id}
+  data-patho={(i.pathologies ?? []).join(" ")}
+  data-evidence={i.evidence}
+  data-journal={journal}
+  data-date={days}
+  data-source={i.source}
+  data-text={`${i.title} ${authorText} ${journal}`.toLowerCase()}
+  data-cite={JSON.stringify(cite)}
+>
+  <div class="item-head">
+    <div>
+      <span class="ev-label">{i.evidence_label}</span>
+      {i.evidence_level && i.evidence_level !== "non applicable" && <small>, niveau de preuve : {i.evidence_level}</small>}
+      {i.retracted && <> <span class="retracted">Article rétracté</span></>}
+    </div>
+    <button class="fav" type="button" aria-pressed="false" aria-label="Ajouter aux favoris" data-fav={i.id}>☆</button>
+  </div>
+
+  <h3><a href={i.url} rel="noopener">{i.title}</a></h3>
+
+  {i.source === "pubmed" && (
+    <p class="meta">{authorText && <>{authorText.replace(/\.$/, "")}. </>}<span class="j">{journal}</span>{i.year && <>, {i.year}</>}.</p>
+  )}
+  {i.source === "clinicaltrials" && (
+    <p class="meta">
+      Statut : {i.status ?? "non précisé"}
+      {i.phases && i.phases.length > 0 && <>. Phase : {i.phases.join(", ")}</>}
+      {i.sponsor && <>. Promoteur : {i.sponsor}</>}
+      {i.interventions && i.interventions.length > 0 && <>. Intervention : {i.interventions.slice(0, 3).join(", ")}</>}.
+    </p>
+  )}
+  {i.source === "feed" && <p class="meta">{i.source_name}</p>}
+
+  <div class="ids">
+    {i.pmid && <a href={`https://pubmed.ncbi.nlm.nih.gov/${i.pmid}/`} rel="noopener">PMID {i.pmid}</a>}
+    {i.doi_display && <a href={`https://doi.org/${i.doi_display}`} rel="noopener">DOI {i.doi_display}</a>}
+    {i.nct_id && <a href={`https://clinicaltrials.gov/study/${i.nct_id}`} rel="noopener">{i.nct_id}</a>}
+    {i.source === "feed" && <a href={i.url} rel="noopener">Page officielle</a>}
+  </div>
+
+  {showThemes && i.pathologies?.length > 0 && (
+    <ul class="tags" aria-label="Thématiques">
+      {i.pathologies.map((p) => <li class={pathologies[p]?.group === "rare" ? "rare" : undefined}>{label(p)}</li>)}
+    </ul>
+  )}
+
+  {hasText && (
+    <details class="abs">
+      {i.summary?.text ? (
+        <>
+          <summary>Résumé (généré à partir de l'abstract)</summary>
+          <p class="text">{i.summary.text}</p>
+          <p class="basis">Résumé basé sur l'abstract uniquement, généré automatiquement ({i.summary.model}) et contrôlé : aucun chiffre ni sigle absent de l'abstract.</p>
+          {i.abstract && <details class="abs"><summary>Abstract d'origine</summary><p class="text">{i.abstract}</p></details>}
+        </>
+      ) : i.abstract ? (
+        <>
+          <summary>Abstract (texte d'origine)</summary>
+          <p class="text">{i.abstract}</p>
+        </>
+      ) : i.brief_summary ? (
+        <>
+          <summary>Description (ClinicalTrials.gov)</summary>
+          <p class="text">{i.brief_summary}</p>
+        </>
+      ) : (
+        <>
+          <summary>Extrait de la source</summary>
+          <p class="text">{i.summary_text}</p>
+        </>
+      )}
+    </details>
+  )}
+  {!hasText && i.source === "pubmed" && <p class="dates">Pas d'abstract disponible dans PubMed.</p>}
+
+  <p class="dates">
+    Publication : {fmtDate(i.pub_date)}. Dernière vérification : {fmtDate(i.last_verified)}{i.verification?.method && <> ({i.verification.method})</>}.
+    {i.publication_types && i.publication_types.length > 0 && <> Types PubMed : {i.publication_types.join(", ")}.</>}
+  </p>
+</li>
