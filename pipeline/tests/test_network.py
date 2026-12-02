@@ -16,8 +16,8 @@ from veille.sources import clinicaltrials, crossref
 from veille.sources.pubmed import PubMed
 from veille.verify import verify_pubmed
 
-pytestmark = pytest.mark.skipif(os.environ.get("VEILLE_NETWORK_TESTS") != "1",
-                                reason="VEILLE_NETWORK_TESTS=1 requis")
+pytestmark = [pytest.mark.network, pytest.mark.skipif(os.environ.get("VEILLE_NETWORK_TESTS") != "1",
+                                reason="VEILLE_NETWORK_TESTS=1 requis")]
 
 EMAIL = os.environ.get("NCBI_EMAIL", "")
 

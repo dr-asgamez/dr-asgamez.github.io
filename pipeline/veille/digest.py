@@ -45,14 +45,34 @@ def build_structured(new_items: list[dict[str, Any]], alerts: list[dict[str, Any
         lines.append(_line(f"{i.get('org', '')} — {i['title']}", [i["id"]], i.get("category", "actualite")))
 
     major = {j.lower() for j in major_journals}
+    def eligible(i: dict[str, Any]) -> bool:
+        # Fait marquant = haut niveau de preuve, ou étude observationnelle d'une revue majeure ;
+        # les cas cliniques isolés sont exclus du résumé (ils restent dans les listes).
+        ev = i.get("evidence")
+        if ev not in PRIORITY or "Case Reports" in (i.get("publication_types") or []):
+            return False
+        if ev == "observational":
+            return (i.get("journal_ta") or "").lower() in major
+        return True
+
     ranked = sorted(
-        (i for i in pubs if i.get("evidence") in PRIORITY),
+        (i for i in pubs if eligible(i)),
         key=lambda i: (PRIORITY[i["evidence"]],
                        0 if (i.get("journal_ta") or "").lower() in major else 1,
                        i.get("pub_date") or ""),
     )
+    # Complément : articles des revues majeures pas encore typés par la NLM (indexation récente),
+    # hors cas cliniques et travaux précliniques — leur étiquette de preuve reste celle de la source.
+    chosen = {i["id"] for i in ranked}
+    fallback = sorted(
+        (i for i in pubs if i["id"] not in chosen
+         and (i.get("journal_ta") or "").lower() in major
+         and i.get("evidence") not in ("preclinical",)
+         and "Case Reports" not in (i.get("publication_types") or [])),
+        key=lambda i: i.get("pub_date") or "", reverse=True,
+    )
     budget = max_lines - len(lines) - 2
-    for i in ranked[:max(budget, 0)]:
+    for i in (ranked + fallback)[:max(budget, 0)]:
         themes = ", ".join(pathology_label(p) for p in i.get("pathologies", [])[:2])
         lines.append(_line(
             f"[{evidence_label(i['evidence'])}] {i.get('journal_ta') or i.get('journal')} — {i['title']}"
