@@ -2,147 +2,146 @@
  "guideline:gold-2026": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:27:59+00:00"
+  "checked": "2026-12-02T13:38:21+00:00"
  },
  "guideline:gina-2026": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:27:59+00:00"
+  "checked": "2026-12-02T13:38:21+00:00"
  },
  "congress:sommeil-2026": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:01+00:00"
+  "checked": "2026-12-02T13:38:24+00:00"
  },
  "congress:cplf-2027": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:02+00:00"
+  "checked": "2026-12-02T13:38:25+00:00"
  },
  "congress:ats-2027": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:02+00:00"
+  "checked": "2026-12-02T13:38:26+00:00"
  },
  "congress:eaaci-2027": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:03+00:00"
+  "checked": "2026-12-02T13:38:27+00:00"
  },
  "congress:esc-2027": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:03+00:00"
+  "checked": "2026-12-02T13:38:28+00:00"
  },
  "congress:ers-2027": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:04+00:00"
+  "checked": "2026-12-02T13:38:30+00:00"
  },
  "congress:chest-2027": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:05+00:00"
+  "checked": "2026-12-02T13:38:30+00:00"
  },
  "society:splf": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:05+00:00"
+  "checked": "2026-12-02T13:38:30+00:00"
  },
  "society:ers": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:05+00:00"
+  "checked": "2026-12-02T13:38:31+00:00"
  },
  "society:ats": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:05+00:00"
+  "checked": "2026-12-02T13:38:31+00:00"
  },
  "society:gina": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:05+00:00"
+  "checked": "2026-12-02T13:38:31+00:00"
  },
  "society:gold": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:07+00:00"
+  "checked": "2026-12-02T13:38:33+00:00"
  },
  "society:chest": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:07+00:00"
+  "checked": "2026-12-02T13:38:33+00:00"
  },
  "society:esc": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:07+00:00"
+  "checked": "2026-12-02T13:38:34+00:00"
  },
  "society:eaaci": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:07+00:00"
+  "checked": "2026-12-02T13:38:34+00:00"
  },
  "society:sfrms": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:09+00:00"
+  "checked": "2026-12-02T13:38:36+00:00"
  },
  "society:esrs": {
   "status": "erreur",
   "code": 403,
-  "checked": "2026-12-02T13:28:09+00:00"
+  "checked": "2026-12-02T13:38:36+00:00"
  },
  "society:sfar": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:10+00:00"
+  "checked": "2026-12-02T13:38:37+00:00"
  },
  "society:has": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:10+00:00"
+  "checked": "2026-12-02T13:38:38+00:00"
  },
  "society:ansm": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:11+00:00"
+  "checked": "2026-12-02T13:38:39+00:00"
  },
  "society:ema": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:11+00:00"
+  "checked": "2026-12-02T13:38:39+00:00"
  },
  "society:respifil": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:12+00:00"
+  "checked": "2026-12-02T13:38:40+00:00"
  },
  "society:muco-cftr": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:28:14+00:00"
+  "checked": "2026-12-02T13:38:40+00:00"
  },
  "society:ern-lung": {
-  "status": "erreur",
-  "code": null,
-  "message": "GET https://ern-lung.eu/ — ConnectTimeout: timed out",
-  "checked": "2026-12-02T13:29:52+00:00"
+  "status": "ok",
+  "code": 200,
+  "checked": "2026-12-02T13:38:41+00:00"
  },
  "society:orphanet": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:29:53+00:00"
+  "checked": "2026-12-02T13:38:42+00:00"
  },
  "society:ctgov": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:29:53+00:00"
+  "checked": "2026-12-02T13:38:42+00:00"
  },
  "society:has-pnds": {
   "status": "ok",
   "code": 200,
-  "checked": "2026-12-02T13:29:53+00:00"
+  "checked": "2026-12-02T13:38:43+00:00"
  }
 }

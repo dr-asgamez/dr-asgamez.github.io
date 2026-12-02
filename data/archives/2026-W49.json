@@ -419,11 +419,12 @@
  ],
  "runs": [
   "2026-12-02T13:20:22+00:00",
-  "2026-12-02T13:26:52+00:00"
+  "2026-12-02T13:26:52+00:00",
+  "2026-12-02T13:36:59+00:00"
  ],
  "digest": {
   "week": "2026-W49",
-  "generated_at": "2026-12-02T13:29:53+00:00",
+  "generated_at": "2026-12-02T13:38:43+00:00",
   "mode": "structure",
   "lines": [
    {
@@ -467,7 +468,7 @@
     "kind": "publication"
    },
    {
-    "text": "[Avis d'expert / éditorial / revue narrative] Lancet Respir Med — Lung ultrasonography has moved beyond an emerging technology in rheumatoid arthritis-associated interstitial lung disease screening. (PID / fibroses pulmonaires, PID des maladies systémiques)",
+    "text": "[Éditorial / lettre / revue narrative (avis d'expert)] Lancet Respir Med — Lung ultrasonography has moved beyond an emerging technology in rheumatoid arthritis-associated interstitial lung disease screening. (PID / fibroses pulmonaires, PID des maladies systémiques)",
     "item_ids": [
      "pmid:43118948"
     ],
@@ -502,9 +503,16 @@
     "kind": "publication"
    },
    {
-    "text": "[Avis d'expert / éditorial / revue narrative] Lancet — COPD as a life-course disorder: possibilities and practicalities. (BPCO)",
+    "text": "[Éditorial / lettre / revue narrative (avis d'expert)] Lancet — COPD as a life-course disorder: possibilities and practicalities. (BPCO)",
     "item_ids": [
      "pmid:43098140"
+    ],
+    "kind": "publication"
+   },
+   {
+    "text": "[Type non précisé] Chest — Delayed oxygen saturation recovery after the 6-minute walk test: Prognostic implications for COPD patients. (BPCO)",
+    "item_ids": [
+     "pmid:43098350"
     ],
     "kind": "publication"
    },
@@ -563,7 +571,7 @@
    "id": "pmid:43116583",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -654,7 +662,7 @@
    "id": "pmid:43116059",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -753,7 +761,7 @@
    "id": "pmid:43110255",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -830,7 +838,7 @@
    "id": "pmid:43098140",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -920,7 +928,7 @@
    "id": "pmid:43098350",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1007,7 +1015,7 @@
    "id": "pmid:43078087",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1098,7 +1106,7 @@
    "id": "pmid:43081039",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1189,7 +1197,7 @@
    "id": "pmid:43081036",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1275,7 +1283,7 @@
    "id": "pmid:43081030",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1367,7 +1375,7 @@
    "id": "pmid:43081027",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1469,7 +1477,7 @@
    "id": "pmid:43080691",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1554,7 +1562,7 @@
    "id": "pmid:43080683",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1668,7 +1676,7 @@
    "id": "pmid:43120597",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1809,7 +1817,7 @@
    "id": "pmid:43086877",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1919,7 +1927,7 @@
    "id": "pmid:43116575",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -1996,7 +2004,7 @@
    "id": "pmid:43116071",
    "doi_verified": false,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary",
@@ -2109,7 +2117,7 @@
    "id": "pmid:43112970",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -2205,7 +2213,7 @@
    "id": "pmid:43106081",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -2301,7 +2309,7 @@
    "id": "pmid:43103598",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -2394,7 +2402,7 @@
    "id": "pmid:43103597",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -2489,7 +2497,7 @@
    "id": "pmid:43098847",
    "doi_verified": false,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary",
@@ -2573,7 +2581,7 @@
    "id": "pmid:43098566",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -2665,7 +2673,7 @@
    "id": "pmid:43098300",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -2766,7 +2774,7 @@
    "id": "pmid:43098163",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -2846,7 +2854,7 @@
    "id": "pmid:43098159",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -2953,7 +2961,7 @@
    "id": "pmid:43085699",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -3032,7 +3040,7 @@
    "id": "pmid:43083525",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -3145,7 +3153,7 @@
    "id": "pmid:43079529",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -3251,7 +3259,7 @@
    "id": "pmid:43078526",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -3340,7 +3348,7 @@
    "id": "pmid:43078233",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -3426,7 +3434,7 @@
    "id": "pmid:43081041",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -3533,7 +3541,7 @@
    "id": "pmid:43080674",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -3623,7 +3631,7 @@
    "id": "pmid:43080665",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -3709,7 +3717,7 @@
    "id": "pmid:43118948",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -3825,7 +3833,7 @@
    "id": "pmid:43080149",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -3932,7 +3940,7 @@
    "id": "pmid:43113349",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -4043,7 +4051,7 @@
    "id": "pmid:43112883",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -4145,7 +4153,7 @@
    "id": "pmid:43108698",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -4224,7 +4232,7 @@
    "id": "pmid:43108801",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -4321,7 +4329,7 @@
    "id": "pmid:43108798",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -4401,7 +4409,7 @@
    "id": "pmid:43098162",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -4507,7 +4515,7 @@
    "id": "pmid:43098160",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -4630,7 +4638,7 @@
    "id": "pmid:43114330",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -4741,7 +4749,7 @@
    "id": "pmid:43073914",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -4842,7 +4850,7 @@
    "id": "pmid:43113925",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -4934,7 +4942,7 @@
    "id": "pmid:43118757",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5023,7 +5031,7 @@
    "id": "pmid:43103370",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5131,7 +5139,7 @@
    "id": "pmid:43085574",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5216,7 +5224,7 @@
    "id": "pmid:43084859",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5310,7 +5318,7 @@
    "id": "pmid:43077981",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5402,7 +5410,7 @@
    "id": "pmid:43085176",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5494,7 +5502,7 @@
    "id": "pmid:43077980",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5596,7 +5604,7 @@
    "id": "pmid:43111047",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5694,7 +5702,7 @@
    "id": "pmid:43118790",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5776,7 +5784,7 @@
    "sources": [],
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5883,7 +5891,7 @@
    "id": "pmid:43074417",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -5997,7 +6005,7 @@
    "id": "pmid:43120546",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -6098,7 +6106,7 @@
    "id": "pmid:43112958",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -6195,7 +6203,7 @@
    "id": "pmid:43110406",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -6272,7 +6280,7 @@
    "id": "pmid:43079778",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -6351,7 +6359,7 @@
    "id": "pmid:43074202",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -6462,7 +6470,7 @@
    "id": "pmid:43120545",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -6568,7 +6576,7 @@
    "id": "pmid:43114460",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -6675,7 +6683,7 @@
    "id": "pmid:43086889",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -6781,7 +6789,7 @@
    "id": "pmid:43099636",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -6884,7 +6892,7 @@
    "id": "pmid:43104508",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -6963,7 +6971,7 @@
    "id": "pmid:43116047",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -7055,7 +7063,7 @@
    "id": "pmid:43098848",
    "doi_verified": false,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary",
@@ -7136,7 +7144,7 @@
    "id": "pmid:43076047",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -7233,7 +7241,7 @@
    "id": "pmid:43080667",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -7312,7 +7320,7 @@
    "id": "pmid:43116576",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -7403,7 +7411,7 @@
    "id": "pmid:43115008",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -7492,7 +7500,7 @@
    "id": "pmid:43116067",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -7581,7 +7589,7 @@
    "id": "pmid:43113352",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -7673,7 +7681,7 @@
    "id": "pmid:43105926",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -7752,7 +7760,7 @@
    "id": "pmid:43105906",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -7853,7 +7861,7 @@
    "id": "pmid:43105582",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -7932,7 +7940,7 @@
    "id": "pmid:43084791",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8022,7 +8030,7 @@
    "id": "pmid:43095430",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8125,7 +8133,7 @@
    "id": "pmid:43085573",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8226,7 +8234,7 @@
    "id": "pmid:43080187",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8316,7 +8324,7 @@
    "id": "pmid:43080824",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8415,7 +8423,7 @@
    "id": "pmid:43080668",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8525,7 +8533,7 @@
    "id": "pmid:43073905",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8606,7 +8614,7 @@
    "id": "pmid:43111804",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8684,7 +8692,7 @@
    "sources": [],
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8774,7 +8782,7 @@
    "id": "pmid:43080705",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8856,7 +8864,7 @@
    "id": "pmid:43074423",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -8969,7 +8977,7 @@
    "id": "pmid:43114488",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9078,7 +9086,7 @@
    "id": "pmid:43078519",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9172,7 +9180,7 @@
    "id": "pmid:43094128",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9265,7 +9273,7 @@
    "id": "pmid:43117700",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9376,7 +9384,7 @@
    "id": "pmid:43116875",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9456,7 +9464,7 @@
    "id": "pmid:43116543",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9540,7 +9548,7 @@
    "id": "pmid:43116507",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9629,7 +9637,7 @@
    "id": "pmid:43114053",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9710,7 +9718,7 @@
    "id": "pmid:43080148",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9797,7 +9805,7 @@
    "id": "pmid:43113208",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9883,7 +9891,7 @@
    "id": "pmid:43108760",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -9990,7 +9998,7 @@
    "id": "pmid:43103589",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -10081,7 +10089,7 @@
    "id": "pmid:43102433",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -10167,7 +10175,7 @@
    "id": "pmid:43108826",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -10249,7 +10257,7 @@
    "id": "pmid:43096679",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -10344,7 +10352,7 @@
    "id": "pmid:43096490",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -10435,7 +10443,7 @@
    "id": "pmid:43096138",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -10527,7 +10535,7 @@
    "id": "pmid:43077004",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -10634,7 +10642,7 @@
    "id": "pmid:43074581",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -10719,7 +10727,7 @@
    "id": "pmid:43088934",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -10813,7 +10821,7 @@
    "id": "pmid:43090896",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -10903,7 +10911,7 @@
    "id": "pmid:43102459",
    "doi_verified": false,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary",
@@ -10995,7 +11003,7 @@
    "id": "pmid:43081497",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -11090,7 +11098,7 @@
    "id": "pmid:43091515",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -11181,7 +11189,7 @@
    "id": "pmid:43095607",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -11270,7 +11278,7 @@
    "id": "pmid:43075563",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -11358,7 +11366,7 @@
    "id": "pmid:43075299",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -11449,7 +11457,7 @@
    "id": "pmid:43096889",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -11555,7 +11563,7 @@
    "id": "pmid:43120428",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -11655,7 +11663,7 @@
    "id": "pmid:43114223",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -11753,7 +11761,7 @@
    "id": "pmid:43104356",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -11864,7 +11872,7 @@
    "id": "pmid:43099244",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -11952,7 +11960,7 @@
    "id": "pmid:43098826",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -12039,7 +12047,7 @@
    "id": "pmid:43086501",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -12161,7 +12169,7 @@
    "id": "pmid:43091869",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -12263,7 +12271,7 @@
    "id": "pmid:43105210",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -12342,7 +12350,7 @@
    "id": "pmid:43081888",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -12433,7 +12441,7 @@
    "id": "pmid:43106853",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -12541,7 +12549,7 @@
    "id": "pmid:43106458",
    "doi_verified": false,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary",
@@ -12649,7 +12657,7 @@
    "id": "pmid:43074167",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -12736,7 +12744,7 @@
    "id": "pmid:43078267",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -12831,7 +12839,7 @@
    "id": "pmid:43115637",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -12910,7 +12918,7 @@
    "id": "pmid:43109374",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -13021,7 +13029,7 @@
    "id": "pmid:43086827",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -13130,7 +13138,7 @@
    "id": "pmid:43079395",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -13235,7 +13243,7 @@
    "id": "pmid:43087143",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -13317,7 +13325,7 @@
    "id": "pmid:43121215",
    "doi_verified": false,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary",
@@ -13397,7 +13405,7 @@
    "id": "pmid:43108772",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -13492,7 +13500,7 @@
    "id": "pmid:43073979",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -13581,7 +13589,7 @@
    "id": "pmid:43076458",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -13671,7 +13679,7 @@
    "id": "pmid:43100281",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -13772,7 +13780,7 @@
    "id": "pmid:43105519",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -13872,7 +13880,7 @@
    "id": "pmid:43087754",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -13955,7 +13963,7 @@
    "id": "pmid:43119015",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -14041,7 +14049,7 @@
    "id": "pmid:43106703",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -14148,7 +14156,7 @@
    "id": "pmid:43094155",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -14254,7 +14262,7 @@
    "id": "pmid:43092122",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -14346,7 +14354,7 @@
    "id": "pmid:43108971",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -14453,7 +14461,7 @@
    "id": "pmid:43106442",
    "doi_verified": false,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary",
@@ -14559,7 +14567,7 @@
    "id": "pmid:43121214",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -14650,7 +14658,7 @@
    "id": "pmid:43105508",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -14743,7 +14751,7 @@
    "id": "pmid:43099908",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -14832,7 +14840,7 @@
    "id": "pmid:43097707",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -14919,7 +14927,7 @@
    "id": "pmid:43087103",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15005,7 +15013,7 @@
    "id": "pmid:43081715",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15108,7 +15116,7 @@
    "id": "pmid:43114298",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15204,7 +15212,7 @@
    "id": "pmid:43115732",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15316,7 +15324,7 @@
    "id": "pmid:43117741",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15407,7 +15415,7 @@
    "id": "pmid:43116103",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15506,7 +15514,7 @@
    "id": "pmid:43116037",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15609,7 +15617,7 @@
    "id": "pmid:43114790",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15715,7 +15723,7 @@
    "id": "pmid:43073239",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15800,7 +15808,7 @@
    "id": "pmid:43115695",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15894,7 +15902,7 @@
    "id": "pmid:43115459",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -15982,7 +15990,7 @@
    "id": "pmid:43112291",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16066,7 +16074,7 @@
    "id": "pmid:43110256",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16159,7 +16167,7 @@
    "id": "pmid:43108759",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16252,7 +16260,7 @@
    "id": "pmid:43105915",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16343,7 +16351,7 @@
    "id": "pmid:43103519",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16432,7 +16440,7 @@
    "id": "pmid:43103067",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16527,7 +16535,7 @@
    "id": "pmid:43103056",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16619,7 +16627,7 @@
    "id": "pmid:43098797",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16715,7 +16723,7 @@
    "id": "pmid:43097278",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16803,7 +16811,7 @@
    "id": "pmid:43102461",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16892,7 +16900,7 @@
    "id": "pmid:43084889",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -16979,7 +16987,7 @@
    "id": "pmid:43080168",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -17083,7 +17091,7 @@
    "id": "pmid:43078531",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -17176,7 +17184,7 @@
    "id": "pmid:43080874",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -17283,7 +17291,7 @@
    "id": "pmid:43089474",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -17383,7 +17391,7 @@
    "id": "pmid:43088984",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -17479,7 +17487,7 @@
    "id": "pmid:43083119",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -17570,7 +17578,7 @@
    "id": "pmid:43087643",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -17664,7 +17672,7 @@
    "id": "pmid:43091068",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -17758,7 +17766,7 @@
    "id": "pmid:43088883",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -17855,7 +17863,7 @@
    "id": "pmid:43090966",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -17945,7 +17953,7 @@
    "id": "pmid:43095279",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18031,7 +18039,7 @@
    "id": "pmid:43094737",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18120,7 +18128,7 @@
    "id": "pmid:43088701",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18219,7 +18227,7 @@
    "id": "pmid:43080412",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18323,7 +18331,7 @@
    "id": "pmid:43103932",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18411,7 +18419,7 @@
    "id": "pmid:43087809",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18500,7 +18508,7 @@
    "id": "pmid:43083069",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18592,7 +18600,7 @@
    "id": "pmid:43101269",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18698,7 +18706,7 @@
    "id": "pmid:43091477",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18803,7 +18811,7 @@
    "id": "pmid:43087048",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18896,7 +18904,7 @@
    "id": "pmid:43103769",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -18995,7 +19003,7 @@
    "id": "pmid:43107715",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -19090,7 +19098,7 @@
    "id": "pmid:43113887",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -19180,7 +19188,7 @@
    "id": "pmid:43121132",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -19263,7 +19271,7 @@
    "id": "pmid:43117896",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -19357,7 +19365,7 @@
    "id": "pmid:43117143",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -19437,7 +19445,7 @@
    "id": "pmid:43113091",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -19543,7 +19551,7 @@
    "id": "pmid:43109903",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -19628,7 +19636,7 @@
    "id": "pmid:43108630",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -19737,7 +19745,7 @@
    "id": "pmid:43099813",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -19838,7 +19846,7 @@
    "id": "pmid:43086558",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -19943,7 +19951,7 @@
    "id": "pmid:43081652",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -20038,7 +20046,7 @@
    "id": "pmid:43113436",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -20122,7 +20130,7 @@
    "id": "pmid:43113132",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -20207,7 +20215,7 @@
    "id": "pmid:43110407",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -20307,7 +20315,7 @@
    "id": "pmid:43109830",
    "doi_verified": false,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary",
@@ -20399,7 +20407,7 @@
    "id": "pmid:43109658",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -20495,7 +20503,7 @@
    "id": "pmid:43109633",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -20581,7 +20589,7 @@
    "id": "pmid:43108866",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -20663,7 +20671,7 @@
    "id": "pmid:43106512",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -20758,7 +20766,7 @@
    "id": "pmid:43106188",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -20839,7 +20847,7 @@
    "id": "pmid:43104180",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -20938,7 +20946,7 @@
    "id": "pmid:43103467",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21028,7 +21036,7 @@
    "id": "pmid:43101918",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21147,7 +21155,7 @@
    "id": "pmid:43099241",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21250,7 +21258,7 @@
    "id": "pmid:43098161",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21347,7 +21355,7 @@
    "id": "pmid:43076801",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21435,7 +21443,7 @@
    "id": "pmid:43085472",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21522,7 +21530,7 @@
    "id": "pmid:43085470",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21597,7 +21605,7 @@
    "id": "pmid:43081718",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21687,7 +21695,7 @@
    "id": "pmid:43094869",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21775,7 +21783,7 @@
    "id": "pmid:43078212",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21857,7 +21865,7 @@
    "id": "pmid:43077520",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -21956,7 +21964,7 @@
    "id": "pmid:43095900",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -22045,7 +22053,7 @@
    "id": "pmid:43080688",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -22139,7 +22147,7 @@
    "id": "pmid:43077677",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -22236,7 +22244,7 @@
    "id": "pmid:43082608",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -22324,7 +22332,7 @@
    "id": "pmid:43115984",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -22424,7 +22432,7 @@
    "id": "pmid:43091919",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -22528,7 +22536,7 @@
    "id": "pmid:43092922",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -22609,7 +22617,7 @@
    "id": "pmid:43085128",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -22706,7 +22714,7 @@
    "id": "pmid:43100722",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -22797,7 +22805,7 @@
    "id": "pmid:43095637",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -22885,7 +22893,7 @@
    "id": "pmid:43116033",
    "doi_verified": false,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary",
@@ -22975,7 +22983,7 @@
    "id": "pmid:43081281",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -23072,7 +23080,7 @@
    "id": "pmid:43089386",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -23181,7 +23189,7 @@
    "id": "pmid:43111843",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -23271,7 +23279,7 @@
    "id": "pmid:43076223",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -23376,7 +23384,7 @@
    "id": "pmid:43075856",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -23495,7 +23503,7 @@
    "id": "pmid:43074459",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -23583,7 +23591,7 @@
    "id": "pmid:43081284",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -23676,7 +23684,7 @@
    "id": "pmid:43107228",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -23769,7 +23777,7 @@
    "id": "pmid:43093265",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -23872,7 +23880,7 @@
    "id": "pmid:43079386",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -23977,7 +23985,7 @@
    "id": "pmid:43079324",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24070,7 +24078,7 @@
    "id": "pmid:43107703",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24159,7 +24167,7 @@
    "id": "pmid:43101832",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24251,7 +24259,7 @@
    "id": "pmid:43089036",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24342,7 +24350,7 @@
    "id": "pmid:43121518",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24440,7 +24448,7 @@
    "id": "pmid:43119077",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24528,7 +24536,7 @@
    "id": "pmid:43115502",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24609,7 +24617,7 @@
    "id": "pmid:43113429",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24697,7 +24705,7 @@
    "id": "pmid:43096132",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24786,7 +24794,7 @@
    "id": "pmid:43078271",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24875,7 +24883,7 @@
    "id": "pmid:43077357",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -24983,7 +24991,7 @@
    "id": "pmid:43090064",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25084,7 +25092,7 @@
    "id": "pmid:43114420",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25170,7 +25178,7 @@
    "id": "pmid:43083864",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25264,7 +25272,7 @@
    "id": "pmid:43107186",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25354,7 +25362,7 @@
    "id": "pmid:43110688",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25453,7 +25461,7 @@
    "id": "pmid:43081153",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25543,7 +25551,7 @@
    "id": "pmid:43105024",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25637,7 +25645,7 @@
    "id": "pmid:43101532",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25730,7 +25738,7 @@
    "id": "pmid:43080812",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25824,7 +25832,7 @@
    "id": "pmid:43105269",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25911,7 +25919,7 @@
    "id": "pmid:43121590",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -25994,7 +26002,7 @@
    "id": "pmid:43111752",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26086,7 +26094,7 @@
    "id": "pmid:43109194",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26179,7 +26187,7 @@
    "id": "pmid:43103920",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26275,7 +26283,7 @@
    "id": "pmid:43100145",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26364,7 +26372,7 @@
    "id": "pmid:43108841",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26453,7 +26461,7 @@
    "id": "pmid:43095233",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26536,7 +26544,7 @@
    "id": "pmid:43108988",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26627,7 +26635,7 @@
    "id": "pmid:43121382",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26719,7 +26727,7 @@
    "id": "pmid:43088876",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26810,7 +26818,7 @@
    "id": "pmid:43090946",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26907,7 +26915,7 @@
    "id": "pmid:43081293",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -26991,7 +26999,7 @@
    "id": "pmid:43081873",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -27082,7 +27090,7 @@
    "id": "pmid:43081465",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -27163,7 +27171,7 @@
    "id": "pmid:43081880",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -27250,7 +27258,7 @@
    "id": "pmid:43088483",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -27356,7 +27364,7 @@
    "id": "pmid:43091517",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -27461,7 +27469,7 @@
    "id": "pmid:43095643",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -27558,7 +27566,7 @@
    "id": "pmid:43116619",
    "doi_verified": true,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary + Crossref",
@@ -27648,7 +27656,7 @@
    "id": "pmid:43116325",
    "doi_verified": false,
    "retracted": false,
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "NCBI esummary",
@@ -27730,7 +27738,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07708337",
-   "last_verified": "2026-12-02T13:27:21+00:00",
+   "last_verified": "2026-12-02T13:37:30+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -27788,7 +27796,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07914010",
-   "last_verified": "2026-12-02T13:27:45+00:00",
+   "last_verified": "2026-12-02T13:37:53+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -27845,7 +27853,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07185178",
-   "last_verified": "2026-12-02T13:27:22+00:00",
+   "last_verified": "2026-12-02T13:37:30+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -27901,7 +27909,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07587658",
-   "last_verified": "2026-12-02T13:27:45+00:00",
+   "last_verified": "2026-12-02T13:37:53+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -27958,7 +27966,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07780656",
-   "last_verified": "2026-12-02T13:27:22+00:00",
+   "last_verified": "2026-12-02T13:37:30+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28051,7 +28059,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05878769",
-   "last_verified": "2026-12-02T13:27:35+00:00",
+   "last_verified": "2026-12-02T13:37:43+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28124,7 +28132,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07759245",
-   "last_verified": "2026-12-02T13:27:39+00:00",
+   "last_verified": "2026-12-02T13:37:48+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28180,7 +28188,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07747805",
-   "last_verified": "2026-12-02T13:27:35+00:00",
+   "last_verified": "2026-12-02T13:37:43+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28237,7 +28245,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07610395",
-   "last_verified": "2026-12-02T13:27:45+00:00",
+   "last_verified": "2026-12-02T13:37:54+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28293,7 +28301,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06524856",
-   "last_verified": "2026-12-02T13:27:28+00:00",
+   "last_verified": "2026-12-02T13:37:36+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28364,7 +28372,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07907991",
-   "last_verified": "2026-12-02T13:27:46+00:00",
+   "last_verified": "2026-12-02T13:37:54+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28421,7 +28429,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06114667",
-   "last_verified": "2026-12-02T13:27:40+00:00",
+   "last_verified": "2026-12-02T13:37:48+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28497,7 +28505,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07053423",
-   "last_verified": "2026-12-02T13:27:46+00:00",
+   "last_verified": "2026-12-02T13:37:54+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28550,7 +28558,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07951944",
-   "last_verified": "2026-12-02T13:27:40+00:00",
+   "last_verified": "2026-12-02T13:37:48+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28604,7 +28612,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07957716",
-   "last_verified": "2026-12-02T13:27:46+00:00",
+   "last_verified": "2026-12-02T13:37:54+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28659,7 +28667,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06980142",
-   "last_verified": "2026-12-02T13:27:36+00:00",
+   "last_verified": "2026-12-02T13:37:44+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28717,7 +28725,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07780669",
-   "last_verified": "2026-12-02T13:27:28+00:00",
+   "last_verified": "2026-12-02T13:37:36+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28807,7 +28815,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06283966",
-   "last_verified": "2026-12-02T13:27:22+00:00",
+   "last_verified": "2026-12-02T13:37:31+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28861,7 +28869,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07568379",
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28911,7 +28919,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07160322",
-   "last_verified": "2026-12-02T13:27:47+00:00",
+   "last_verified": "2026-12-02T13:37:55+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -28969,7 +28977,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07915791",
-   "last_verified": "2026-12-02T13:27:23+00:00",
+   "last_verified": "2026-12-02T13:37:31+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29072,7 +29080,7 @@
    "first_seen": "2026-12-02",
    "id": "nct:NCT05635266",
    "sources": [],
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:25+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29148,7 +29156,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07363694",
-   "last_verified": "2026-12-02T13:27:36+00:00",
+   "last_verified": "2026-12-02T13:37:44+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29201,7 +29209,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT01969344",
-   "last_verified": "2026-12-02T13:27:47+00:00",
+   "last_verified": "2026-12-02T13:37:55+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29258,7 +29266,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07059637",
-   "last_verified": "2026-12-02T13:27:36+00:00",
+   "last_verified": "2026-12-02T13:37:44+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29314,7 +29322,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07328035",
-   "last_verified": "2026-12-02T13:27:47+00:00",
+   "last_verified": "2026-12-02T13:37:55+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29376,7 +29384,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07746687",
-   "last_verified": "2026-12-02T13:27:23+00:00",
+   "last_verified": "2026-12-02T13:37:31+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29433,7 +29441,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07772921",
-   "last_verified": "2026-12-02T13:27:40+00:00",
+   "last_verified": "2026-12-02T13:37:48+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29494,7 +29502,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06572228",
-   "last_verified": "2026-12-02T13:27:28+00:00",
+   "last_verified": "2026-12-02T13:37:37+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29561,7 +29569,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07219173",
-   "last_verified": "2026-12-02T13:27:48+00:00",
+   "last_verified": "2026-12-02T13:37:56+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29616,7 +29624,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT03733535",
-   "last_verified": "2026-12-02T13:27:29+00:00",
+   "last_verified": "2026-12-02T13:37:37+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29678,7 +29686,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07532265",
-   "last_verified": "2026-12-02T13:27:23+00:00",
+   "last_verified": "2026-12-02T13:37:32+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29733,7 +29741,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07011524",
-   "last_verified": "2026-12-02T13:27:48+00:00",
+   "last_verified": "2026-12-02T13:37:56+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29809,7 +29817,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06052267",
-   "last_verified": "2026-12-02T13:27:36+00:00",
+   "last_verified": "2026-12-02T13:37:45+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29878,7 +29886,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06977581",
-   "last_verified": "2026-12-02T13:27:41+00:00",
+   "last_verified": "2026-12-02T13:37:49+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29933,7 +29941,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07951814",
-   "last_verified": "2026-12-02T13:27:37+00:00",
+   "last_verified": "2026-12-02T13:37:45+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -29985,7 +29993,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07966842",
-   "last_verified": "2026-12-02T13:27:23+00:00",
+   "last_verified": "2026-12-02T13:37:32+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30042,7 +30050,7 @@
    "first_seen": "2026-12-02",
    "id": "nct:NCT07520110",
    "sources": [],
-   "last_verified": "2026-12-02T13:27:48+00:00",
+   "last_verified": "2026-12-02T13:37:56+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30118,7 +30126,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07284459",
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:26+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30173,7 +30181,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07862634",
-   "last_verified": "2026-12-02T13:27:37+00:00",
+   "last_verified": "2026-12-02T13:37:45+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30252,7 +30260,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07652658",
-   "last_verified": "2026-12-02T13:27:41+00:00",
+   "last_verified": "2026-12-02T13:37:49+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30316,7 +30324,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07926321",
-   "last_verified": "2026-12-02T13:27:37+00:00",
+   "last_verified": "2026-12-02T13:37:45+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30375,7 +30383,7 @@
    "first_seen": "2026-12-02",
    "id": "nct:NCT02417740",
    "sources": [],
-   "last_verified": "2026-12-02T13:27:29+00:00",
+   "last_verified": "2026-12-02T13:37:37+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30430,7 +30438,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07869147",
-   "last_verified": "2026-12-02T13:27:17+00:00",
+   "last_verified": "2026-12-02T13:37:26+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30494,7 +30502,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07036523",
-   "last_verified": "2026-12-02T13:27:48+00:00",
+   "last_verified": "2026-12-02T13:37:57+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30551,7 +30559,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07805785",
-   "last_verified": "2026-12-02T13:27:24+00:00",
+   "last_verified": "2026-12-02T13:37:32+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30603,7 +30611,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT04457154",
-   "last_verified": "2026-12-02T13:27:24+00:00",
+   "last_verified": "2026-12-02T13:37:33+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30653,7 +30661,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05052216",
-   "last_verified": "2026-12-02T13:27:29+00:00",
+   "last_verified": "2026-12-02T13:37:38+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30709,7 +30717,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07969715",
-   "last_verified": "2026-12-02T13:27:18+00:00",
+   "last_verified": "2026-12-02T13:37:26+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30761,7 +30769,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07113288",
-   "last_verified": "2026-12-02T13:27:38+00:00",
+   "last_verified": "2026-12-02T13:37:46+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30815,7 +30823,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06150352",
-   "last_verified": "2026-12-02T13:27:29+00:00",
+   "last_verified": "2026-12-02T13:37:38+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30870,7 +30878,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06851338",
-   "last_verified": "2026-12-02T13:27:30+00:00",
+   "last_verified": "2026-12-02T13:37:38+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30930,7 +30938,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06872593",
-   "last_verified": "2026-12-02T13:27:38+00:00",
+   "last_verified": "2026-12-02T13:37:46+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -30997,7 +31005,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07369011",
-   "last_verified": "2026-12-02T13:27:24+00:00",
+   "last_verified": "2026-12-02T13:37:33+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31047,7 +31055,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT03924817",
-   "last_verified": "2026-12-02T13:27:25+00:00",
+   "last_verified": "2026-12-02T13:37:33+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31100,7 +31108,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07376343",
-   "last_verified": "2026-12-02T13:27:49+00:00",
+   "last_verified": "2026-12-02T13:38:01+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31154,7 +31162,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06089096",
-   "last_verified": "2026-12-02T13:27:30+00:00",
+   "last_verified": "2026-12-02T13:37:39+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31210,7 +31218,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05911646",
-   "last_verified": "2026-12-02T13:27:41+00:00",
+   "last_verified": "2026-12-02T13:37:49+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31266,7 +31274,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05558501",
-   "last_verified": "2026-12-02T13:27:42+00:00",
+   "last_verified": "2026-12-02T13:37:50+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31326,7 +31334,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07902908",
-   "last_verified": "2026-12-02T13:27:18+00:00",
+   "last_verified": "2026-12-02T13:37:27+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31381,7 +31389,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07921329",
-   "last_verified": "2026-12-02T13:27:49+00:00",
+   "last_verified": "2026-12-02T13:38:01+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31440,7 +31448,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06971796",
-   "last_verified": "2026-12-02T13:27:25+00:00",
+   "last_verified": "2026-12-02T13:37:33+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31540,7 +31548,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06872892",
-   "last_verified": "2026-12-02T13:27:30+00:00",
+   "last_verified": "2026-12-02T13:37:39+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31610,7 +31618,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07201051",
-   "last_verified": "2026-12-02T13:27:25+00:00",
+   "last_verified": "2026-12-02T13:37:34+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31665,7 +31673,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07443124",
-   "last_verified": "2026-12-02T13:27:49+00:00",
+   "last_verified": "2026-12-02T13:38:01+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31723,7 +31731,7 @@
    "first_seen": "2026-12-02",
    "id": "nct:NCT00943514",
    "sources": [],
-   "last_verified": "2026-12-02T13:27:31+00:00",
+   "last_verified": "2026-12-02T13:37:39+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31784,7 +31792,7 @@
    "first_seen": "2026-12-02",
    "id": "nct:NCT06559150",
    "sources": [],
-   "last_verified": "2026-12-02T13:27:50+00:00",
+   "last_verified": "2026-12-02T13:38:01+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31880,7 +31888,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07915219",
-   "last_verified": "2026-12-02T13:27:31+00:00",
+   "last_verified": "2026-12-02T13:37:39+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31932,7 +31940,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07964411",
-   "last_verified": "2026-12-02T13:27:31+00:00",
+   "last_verified": "2026-12-02T13:37:40+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -31987,7 +31995,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07680166",
-   "last_verified": "2026-12-02T13:27:50+00:00",
+   "last_verified": "2026-12-02T13:38:02+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32037,7 +32045,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05819385",
-   "last_verified": "2026-12-02T13:27:32+00:00",
+   "last_verified": "2026-12-02T13:37:40+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32094,7 +32102,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06195072",
-   "last_verified": "2026-12-02T13:27:50+00:00",
+   "last_verified": "2026-12-02T13:38:02+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32160,7 +32168,7 @@
    "first_seen": "2026-12-02",
    "id": "nct:NCT06350110",
    "sources": [],
-   "last_verified": "2026-12-02T13:27:18+00:00",
+   "last_verified": "2026-12-02T13:37:27+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32217,7 +32225,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT01799538",
-   "last_verified": "2026-12-02T13:27:32+00:00",
+   "last_verified": "2026-12-02T13:37:40+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32270,7 +32278,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT02432560",
-   "last_verified": "2026-12-02T13:27:42+00:00",
+   "last_verified": "2026-12-02T13:37:50+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32369,7 +32377,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT03213652",
-   "last_verified": "2026-12-02T13:27:51+00:00",
+   "last_verified": "2026-12-02T13:38:02+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32460,7 +32468,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT03698994",
-   "last_verified": "2026-12-02T13:27:51+00:00",
+   "last_verified": "2026-12-02T13:38:02+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32514,7 +32522,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07959822",
-   "last_verified": "2026-12-02T13:27:42+00:00",
+   "last_verified": "2026-12-02T13:37:50+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32609,7 +32617,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT04284774",
-   "last_verified": "2026-12-02T13:27:51+00:00",
+   "last_verified": "2026-12-02T13:38:03+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32697,7 +32705,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT04195555",
-   "last_verified": "2026-12-02T13:27:51+00:00",
+   "last_verified": "2026-12-02T13:38:03+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32793,7 +32801,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT03210714",
-   "last_verified": "2026-12-02T13:27:52+00:00",
+   "last_verified": "2026-12-02T13:38:03+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32918,7 +32926,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT03155620",
-   "last_verified": "2026-12-02T13:27:52+00:00",
+   "last_verified": "2026-12-02T13:38:04+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -32968,7 +32976,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05277272",
-   "last_verified": "2026-12-02T13:27:38+00:00",
+   "last_verified": "2026-12-02T13:37:46+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33018,7 +33026,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT00344331",
-   "last_verified": "2026-12-02T13:27:32+00:00",
+   "last_verified": "2026-12-02T13:37:41+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33116,7 +33124,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT04320888",
-   "last_verified": "2026-12-02T13:27:52+00:00",
+   "last_verified": "2026-12-02T13:38:04+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33214,7 +33222,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06712810",
-   "last_verified": "2026-12-02T13:27:19+00:00",
+   "last_verified": "2026-12-02T13:37:27+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33278,7 +33286,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07961343",
-   "last_verified": "2026-12-02T13:27:39+00:00",
+   "last_verified": "2026-12-02T13:37:47+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33333,7 +33341,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07761572",
-   "last_verified": "2026-12-02T13:27:53+00:00",
+   "last_verified": "2026-12-02T13:38:04+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33392,7 +33400,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07161869",
-   "last_verified": "2026-12-02T13:27:53+00:00",
+   "last_verified": "2026-12-02T13:38:05+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33450,7 +33458,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07962617",
-   "last_verified": "2026-12-02T13:27:39+00:00",
+   "last_verified": "2026-12-02T13:37:47+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33520,7 +33528,7 @@
    "first_seen": "2026-12-02",
    "id": "nct:NCT05179876",
    "sources": [],
-   "last_verified": "2026-12-02T13:27:26+00:00",
+   "last_verified": "2026-12-02T13:37:34+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33579,7 +33587,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07793253",
-   "last_verified": "2026-12-02T13:27:26+00:00",
+   "last_verified": "2026-12-02T13:37:34+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33632,7 +33640,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05584722",
-   "last_verified": "2026-12-02T13:27:19+00:00",
+   "last_verified": "2026-12-02T13:37:27+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33684,7 +33692,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07899905",
-   "last_verified": "2026-12-02T13:27:53+00:00",
+   "last_verified": "2026-12-02T13:38:05+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33742,7 +33750,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07965828",
-   "last_verified": "2026-12-02T13:27:26+00:00",
+   "last_verified": "2026-12-02T13:37:35+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33793,7 +33801,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT01730092",
-   "last_verified": "2026-12-02T13:27:33+00:00",
+   "last_verified": "2026-12-02T13:37:41+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33846,7 +33854,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07964710",
-   "last_verified": "2026-12-02T13:27:33+00:00",
+   "last_verified": "2026-12-02T13:37:41+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33921,7 +33929,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06649110",
-   "last_verified": "2026-12-02T13:27:33+00:00",
+   "last_verified": "2026-12-02T13:37:42+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -33978,7 +33986,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06911632",
-   "last_verified": "2026-12-02T13:27:19+00:00",
+   "last_verified": "2026-12-02T13:37:28+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34032,7 +34040,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07954752",
-   "last_verified": "2026-12-02T13:27:54+00:00",
+   "last_verified": "2026-12-02T13:38:05+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34082,7 +34090,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07890285",
-   "last_verified": "2026-12-02T13:27:26+00:00",
+   "last_verified": "2026-12-02T13:37:35+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34142,7 +34150,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07816185",
-   "last_verified": "2026-12-02T13:27:39+00:00",
+   "last_verified": "2026-12-02T13:37:47+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34196,7 +34204,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05678062",
-   "last_verified": "2026-12-02T13:27:20+00:00",
+   "last_verified": "2026-12-02T13:37:28+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34250,7 +34258,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07570667",
-   "last_verified": "2026-12-02T13:27:42+00:00",
+   "last_verified": "2026-12-02T13:37:51+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34305,7 +34313,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05798923",
-   "last_verified": "2026-12-02T13:27:43+00:00",
+   "last_verified": "2026-12-02T13:37:51+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34355,7 +34363,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT00081523",
-   "last_verified": "2026-12-02T13:27:43+00:00",
+   "last_verified": "2026-12-02T13:37:51+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34409,7 +34417,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07700303",
-   "last_verified": "2026-12-02T13:27:20+00:00",
+   "last_verified": "2026-12-02T13:37:28+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34465,7 +34473,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06958094",
-   "last_verified": "2026-12-02T13:27:34+00:00",
+   "last_verified": "2026-12-02T13:37:42+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34518,7 +34526,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06057714",
-   "last_verified": "2026-12-02T13:27:20+00:00",
+   "last_verified": "2026-12-02T13:37:29+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34575,7 +34583,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07450547",
-   "last_verified": "2026-12-02T13:27:43+00:00",
+   "last_verified": "2026-12-02T13:37:51+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34644,7 +34652,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05331183",
-   "last_verified": "2026-12-02T13:27:54+00:00",
+   "last_verified": "2026-12-02T13:38:05+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34699,7 +34707,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06364176",
-   "last_verified": "2026-12-02T13:27:44+00:00",
+   "last_verified": "2026-12-02T13:37:52+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34751,7 +34759,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06066723",
-   "last_verified": "2026-12-02T13:27:20+00:00",
+   "last_verified": "2026-12-02T13:37:29+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34808,7 +34816,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07956741",
-   "last_verified": "2026-12-02T13:27:54+00:00",
+   "last_verified": "2026-12-02T13:38:06+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34863,7 +34871,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07780344",
-   "last_verified": "2026-12-02T13:27:21+00:00",
+   "last_verified": "2026-12-02T13:37:29+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34912,7 +34920,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07963696",
-   "last_verified": "2026-12-02T13:27:34+00:00",
+   "last_verified": "2026-12-02T13:37:42+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -34975,7 +34983,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05422222",
-   "last_verified": "2026-12-02T13:27:34+00:00",
+   "last_verified": "2026-12-02T13:37:42+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -35031,7 +35039,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06654752",
-   "last_verified": "2026-12-02T13:27:54+00:00",
+   "last_verified": "2026-12-02T13:38:06+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -35107,7 +35115,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT05444257",
-   "last_verified": "2026-12-02T13:27:44+00:00",
+   "last_verified": "2026-12-02T13:37:52+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -35160,7 +35168,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT04700358",
-   "last_verified": "2026-12-02T13:27:27+00:00",
+   "last_verified": "2026-12-02T13:37:35+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -35215,7 +35223,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07569419",
-   "last_verified": "2026-12-02T13:27:44+00:00",
+   "last_verified": "2026-12-02T13:37:52+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -35273,7 +35281,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07531277",
-   "last_verified": "2026-12-02T13:27:21+00:00",
+   "last_verified": "2026-12-02T13:37:30+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -35335,7 +35343,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT06072482",
-   "last_verified": "2026-12-02T13:27:27+00:00",
+   "last_verified": "2026-12-02T13:37:36+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -35396,7 +35404,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07932262",
-   "last_verified": "2026-12-02T13:27:35+00:00",
+   "last_verified": "2026-12-02T13:37:43+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -35455,7 +35463,7 @@
    "evidence_level": "non applicable",
    "first_seen": "2026-12-02",
    "id": "nct:NCT07958457",
-   "last_verified": "2026-12-02T13:27:45+00:00",
+   "last_verified": "2026-12-02T13:37:53+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -35509,7 +35517,7 @@
    "first_seen": "2026-12-02",
    "id": "nct:NCT06298448",
    "sources": [],
-   "last_verified": "2026-12-02T13:27:27+00:00",
+   "last_verified": "2026-12-02T13:37:36+00:00",
    "verification": {
     "status": "verified",
     "method": "ClinicalTrials.gov API v2 (/studies/{nct})",
@@ -35546,7 +35554,7 @@
    "first_seen": "2026-12-02",
    "year": 2026,
    "id": "url:2afa116f8bb6a7c2",
-   "last_verified": "2026-12-02T13:27:55+00:00",
+   "last_verified": "2026-12-02T13:38:06+00:00",
    "verification": {
     "status": "verified",
     "method": "Lecture de la page officielle",

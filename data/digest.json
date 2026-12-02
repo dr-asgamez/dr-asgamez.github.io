@@ -1,6 +1,6 @@
 {
  "week": "2026-W49",
- "generated_at": "2026-12-02T13:29:53+00:00",
+ "generated_at": "2026-12-02T13:38:43+00:00",
  "mode": "structure",
  "lines": [
   {
@@ -44,7 +44,7 @@
    "kind": "publication"
   },
   {
-   "text": "[Avis d'expert / éditorial / revue narrative] Lancet Respir Med — Lung ultrasonography has moved beyond an emerging technology in rheumatoid arthritis-associated interstitial lung disease screening. (PID / fibroses pulmonaires, PID des maladies systémiques)",
+   "text": "[Éditorial / lettre / revue narrative (avis d'expert)] Lancet Respir Med — Lung ultrasonography has moved beyond an emerging technology in rheumatoid arthritis-associated interstitial lung disease screening. (PID / fibroses pulmonaires, PID des maladies systémiques)",
    "item_ids": [
     "pmid:43118948"
    ],
@@ -79,9 +79,16 @@
    "kind": "publication"
   },
   {
-   "text": "[Avis d'expert / éditorial / revue narrative] Lancet — COPD as a life-course disorder: possibilities and practicalities. (BPCO)",
+   "text": "[Éditorial / lettre / revue narrative (avis d'expert)] Lancet — COPD as a life-course disorder: possibilities and practicalities. (BPCO)",
    "item_ids": [
     "pmid:43098140"
+   ],
+   "kind": "publication"
+  },
+  {
+   "text": "[Type non précisé] Chest — Delayed oxygen saturation recovery after the 6-minute walk test: Prognostic implications for COPD patients. (BPCO)",
+   "item_ids": [
+    "pmid:43098350"
    ],
    "kind": "publication"
   },
