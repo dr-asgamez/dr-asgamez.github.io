@@ -1,94 +1,94 @@
 {
- "week": "2026-W49",
- "generated_at": "2026-12-02T13:38:43+00:00",
+ "week": "2026-W50",
+ "generated_at": "2026-12-09T06:06:12+00:00",
  "mode": "structure",
  "lines": [
   {
-   "text": "288 nouvelle(s) publication(s) vérifiée(s) — dont 1 RCT, 3 méta-analyse(s)/revue(s) systématique(s), 0 recommandation(s) ; 126 essai(s) enregistré(s) nouveau(x) ou mis à jour ; 1 actualité(s) institutionnelle(s).",
+   "text": "178 nouvelle(s) publication(s) vérifiée(s) — dont 2 RCT, 3 méta-analyse(s)/revue(s) systématique(s), 0 recommandation(s) ; 57 essai(s) enregistré(s) nouveau(x) ou mis à jour ; 1 actualité(s) institutionnelle(s).",
    "item_ids": [],
    "kind": "stats"
   },
   {
-   "text": "[Méta-analyse / revue systématique] BMC Pulm Med — Risk prediction models for immune-related adverse events in patients with non-small cell lung cancer: a systematic review and meta-analysis. (Pneumopathies médicamenteuses)",
+   "text": "Page officielle modifiée : HAS — Liste des PNDS",
    "item_ids": [
-    "pmid:43114298"
+    "has_pnds"
+   ],
+   "kind": "alerte"
+  },
+  {
+   "text": "[Méta-analyse / revue systématique] Arthritis Res Ther — Diagnostic accuracy of lung ultrasound for the detection of interstitial lung disease in rheumatoid arthritis: a systematic review and meta-analysis. (PID des maladies systémiques)",
+   "item_ids": [
+    "pmid:43145474"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Méta-analyse / revue systématique] BMC Pulm Med — Comparative efficacy and durability of DPP-1 Inhibitors, macrolides, and inhaled antibiotics for exacerbation prevention in bronchiectasis: a network meta-analysis. (Mucoviscidose)",
+   "text": "[Méta-analyse / revue systématique] Eur Respir Rev — Reporting quality and application of exercise training principles in randomised controlled trials in COPD: a systematic review. (BPCO)",
    "item_ids": [
-    "pmid:43079386"
+    "pmid:43126513"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Méta-analyse / revue systématique] Front Immunol — Prognostic role of nailfold videocapillaroscopy in predicting progression in systemic sclerosis-associated interstitial lung disease: a systematic review and narrative synthesis. (PID des maladies systémiques)",
+   "text": "[Méta-analyse / revue systématique] Eur Respir Rev — Artificial intelligence and machine learning models for COPD exacerbation prediction: a systematic literature review and gap analysis. (BPCO)",
    "item_ids": [
-    "pmid:43105210"
+    "pmid:43126512"
    ],
    "kind": "publication"
   },
   {
-   "text": "[RCT] Respir Res — Higher versus lower PEEP during non-invasive ventilation to stabilize preterm infants within their SpO2 target: a prospective real-life randomized cross-over trial. (Insuffisance respiratoire / ventilation / oxygénothérapie)",
+   "text": "[RCT] J Clin Sleep Med — Efficacy and safety of oveporexton, an oral orexin receptor 2-selective agonist, in a phase 2 randomized controlled trial of adults with narcolepsy type 2. (SAOS / médecine du sommeil)",
    "item_ids": [
-    "pmid:43120546"
+    "pmid:43133070"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Type non précisé] Am J Respir Crit Care Med — Analysis of asthma outcomes across the lifespan uncovers link between airway type 2 inflammation and tissue-resident lymphocytes in older patients. (Asthme (dont asthme sévère et biothérapies))",
+   "text": "[RCT] Lung — Efficacy and Safety of Roflumilast in Bronchiectasis Patients: A Cross-Over, Double-Blinded Placebo-Controlled Trial. (Mucoviscidose)",
    "item_ids": [
-    "pmid:43116575"
+    "pmid:43147331"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Éditorial / lettre / revue narrative (avis d'expert)] Lancet Respir Med — Lung ultrasonography has moved beyond an emerging technology in rheumatoid arthritis-associated interstitial lung disease screening. (PID / fibroses pulmonaires, PID des maladies systémiques)",
+   "text": "[Type non précisé] Am J Respir Crit Care Med — Weaning-induced pulmonary edema: A narrative review. (BPCO)",
    "item_ids": [
-    "pmid:43118948"
+    "pmid:43152628"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Type non précisé] Lancet — Risvutatug rezetecan versus topotecan in patients with relapsed small-cell lung cancer in China (ARTEMIS-008): an open-label, multicentre, phase 3 randomised controlled trial. (PID / fibroses pulmonaires, Cancers bronchiques (volet pneumologique))",
+   "text": "[Type non précisé] Eur Respir J — Sex differences in asthma: a multi-omics study. (Asthme (dont asthme sévère et biothérapies), Allergies respiratoires)",
    "item_ids": [
-    "pmid:43112883"
+    "pmid:43149339"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Type non précisé] JAMA — Nicotine E-Cigarettes for Cessation of Cigarette Smoking-Reply. (Tabagisme / sevrage)",
+   "text": "[Type non précisé] Am J Respir Crit Care Med — Is a Traditional Lifestyle Approach Still the Foundation of Obesity Treatment in People with Obstructive Sleep Apnea? (SAOS / médecine du sommeil)",
    "item_ids": [
-    "pmid:43111804"
+    "pmid:43146795"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Type non précisé] JAMA — Nicotine E-Cigarettes for Cessation of Cigarette Smoking. (Tabagisme / sevrage)",
+   "text": "[Type non précisé] Eur Respir J — Multicentre Familial Concordance Study in Primary Ciliary Dyskinesia: Younger siblings are diagnosed earlier and demonstrate better lung function across life. (Dyskinésie ciliaire primitive)",
    "item_ids": [
-    "pmid:43111800"
+    "pmid:43132433"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Type non précisé] Chest — Development, external validation, and pilot implementation of an admission-based model for predicting in-hospital cardiovascular events during acute exacerbations of COPD (ACRONOS): a multicentre observational study. (BPCO)",
+   "text": "[Type non précisé] Chest — Incidental Pulmonary Nodule Lung Cancer Risk Prediction: A Large Cohort Analysis from Two Veterans Affairs Health Care Systems. (Cancers bronchiques (volet pneumologique))",
    "item_ids": [
-    "pmid:43110255"
+    "pmid:43143174"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Éditorial / lettre / revue narrative (avis d'expert)] Lancet — COPD as a life-course disorder: possibilities and practicalities. (BPCO)",
+   "text": "[Type non précisé] Chest — Integrating polygenic risk scores, quantitative CT metrics, and clinical risk factors for machine learning-based detection of chronic obstructive pulmonary disease. (BPCO)",
    "item_ids": [
-    "pmid:43098140"
-   ],
-   "kind": "publication"
-  },
-  {
-   "text": "[Type non précisé] Chest — Delayed oxygen saturation recovery after the 6-minute walk test: Prognostic implications for COPD patients. (BPCO)",
-   "item_ids": [
-    "pmid:43098350"
+    "pmid:43139271"
    ],
    "kind": "publication"
   },

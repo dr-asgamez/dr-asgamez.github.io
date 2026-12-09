@@ -7,3 +7,7 @@
 {"id": "pmid:43106442", "warning": "DOI non trouvé chez Crossref", "doi": "10.62438/tunismed.v104i07.6763", "date": "2026-12-02T13:24:32+00:00"}
 {"id": "pmid:43109830", "warning": "DOI non trouvé chez Crossref", "doi": "10.1016/j.jcf.2026.10.009", "date": "2026-12-02T13:24:32+00:00"}
 {"id": "pmid:43116325", "warning": "DOI non trouvé chez Crossref", "doi": "10.22034/rspr.2026.25.1.1431", "date": "2026-12-02T13:24:32+00:00"}
+{"id": "pmid:43137534", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.1016/j.jaccas.2026.111768", "similarite": 0.857, "date": "2026-12-09T06:06:12+00:00"}
+{"id": "pmid:43137522", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.1016/j.jacep.2026.10.012", "similarite": 0.777, "date": "2026-12-09T06:06:12+00:00"}
+{"id": "pmid:43142342", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.1016/j.jacasi.2026.10.022", "similarite": 0.44, "date": "2026-12-09T06:06:12+00:00"}
+{"id": "pmid:43137539", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.1016/j.jcjd.2026.11.001", "similarite": 0.79, "date": "2026-12-09T06:06:12+00:00"}

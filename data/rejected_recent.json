@@ -1,3 +1,84 @@
 {
- "rejected": []
+ "rejected": [
+  {
+   "id": "pmid:43085573",
+   "title": "DHEA-S in Pulmonary Hypertension: Insights from PVDOMICS.",
+   "source": "pubmed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085573/",
+   "reason": "Métadonnées incohérentes entre collecte et vérification",
+   "details": {
+    "titre": {
+     "ok": false,
+     "similarite": 0.821
+    },
+    "premier_auteur": {
+     "ok": true,
+     "collecte": "garry",
+     "controle": "garry"
+    },
+    "revue": {
+     "ok": true,
+     "collecte": [
+      "chest"
+     ],
+     "controle": [
+      "chest"
+     ]
+    },
+    "annee": {
+     "ok": true,
+     "collecte": [
+      2026
+     ],
+     "controle": [
+      2026
+     ]
+    },
+    "doi_pubmed": {
+     "ok": true
+    }
+   },
+   "date": "2026-12-09T06:03:24+00:00"
+  },
+  {
+   "id": "pmid:43085470",
+   "title": "Acute Pancreatitis Reporting Across CFTR Modulators: A Regimen-Specific Pharmacovigilance Analysis.",
+   "source": "pubmed",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43085470/",
+   "reason": "Métadonnées incohérentes entre collecte et vérification",
+   "details": {
+    "titre": {
+     "ok": false,
+     "similarite": 0.805
+    },
+    "premier_auteur": {
+     "ok": true,
+     "collecte": "dhali",
+     "controle": "dhali"
+    },
+    "revue": {
+     "ok": true,
+     "collecte": [
+      "gastroenterology"
+     ],
+     "controle": [
+      "gastroenterology"
+     ]
+    },
+    "annee": {
+     "ok": true,
+     "collecte": [
+      2026
+     ],
+     "controle": [
+      2026
+     ]
+    },
+    "doi_pubmed": {
+     "ok": true
+    }
+   },
+   "date": "2026-12-09T06:03:24+00:00"
+  }
+ ]
 }
