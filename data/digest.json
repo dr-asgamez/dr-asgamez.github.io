@@ -1,10 +1,10 @@
 {
- "week": "2026-W50",
- "generated_at": "2026-12-09T06:06:12+00:00",
+ "week": "2026-W51",
+ "generated_at": "2026-12-16T05:11:05+00:00",
  "mode": "structure",
  "lines": [
   {
-   "text": "178 nouvelle(s) publication(s) vérifiée(s) — dont 2 RCT, 3 méta-analyse(s)/revue(s) systématique(s), 0 recommandation(s) ; 57 essai(s) enregistré(s) nouveau(x) ou mis à jour ; 1 actualité(s) institutionnelle(s).",
+   "text": "281 nouvelle(s) publication(s) vérifiée(s) — dont 2 RCT, 2 méta-analyse(s)/revue(s) systématique(s), 1 recommandation(s) ; 76 essai(s) enregistré(s) nouveau(x) ou mis à jour ; 2 actualité(s) institutionnelle(s).",
    "item_ids": [],
    "kind": "stats"
   },
@@ -16,79 +16,79 @@
    "kind": "alerte"
   },
   {
-   "text": "[Méta-analyse / revue systématique] Arthritis Res Ther — Diagnostic accuracy of lung ultrasound for the detection of interstitial lung disease in rheumatoid arthritis: a systematic review and meta-analysis. (PID des maladies systémiques)",
+   "text": "HAS — Intérêts des techniques d’amplifications des acides nucléiques (TAAN) dans la prise en charge médicale des personnes migrantes",
    "item_ids": [
-    "pmid:43145474"
+    "url:eaaf8b77f540c6d1"
+   ],
+   "kind": "recommandation"
+  },
+  {
+   "text": "EMA — Orphan designation: Plerixafor Treatment of acute respiratory distress syndrome (ARDS), 19/02/2024 Positive",
+   "item_ids": [
+    "url:18c02214275f2c5d"
+   ],
+   "kind": "autorisation"
+  },
+  {
+   "text": "[Recommandation officielle] Respir Med Res — French expert consensus statement on diagnosis and management of lung disease in alpha-1 antitrypsin deficiency: 2026 update. (Déficit en alpha-1 antitrypsine)",
+   "item_ids": [
+    "pmid:43186484"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Méta-analyse / revue systématique] Eur Respir Rev — Reporting quality and application of exercise training principles in randomised controlled trials in COPD: a systematic review. (BPCO)",
+   "text": "[Méta-analyse / revue systématique] BMJ Open Respir Res — Pathogen viability in respiratory aerosols of chronic respiratory diseases: a systematic review and meta-analysis. (Mucoviscidose)",
    "item_ids": [
-    "pmid:43126513"
+    "pmid:43160789"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Méta-analyse / revue systématique] Eur Respir Rev — Artificial intelligence and machine learning models for COPD exacerbation prediction: a systematic literature review and gap analysis. (BPCO)",
+   "text": "[Méta-analyse / revue systématique] Clin Pharmacokinet — Pharmacokinetics of Tobramycin in Children and Adults with Cystic Fibrosis: Time to Move Towards Evidence-Based Dosing. (Mucoviscidose)",
    "item_ids": [
-    "pmid:43126512"
+    "pmid:43165129"
    ],
    "kind": "publication"
   },
   {
-   "text": "[RCT] J Clin Sleep Med — Efficacy and safety of oveporexton, an oral orexin receptor 2-selective agonist, in a phase 2 randomized controlled trial of adults with narcolepsy type 2. (SAOS / médecine du sommeil)",
+   "text": "[RCT] Respir Res — Chest physiotherapy guided by electrical impedance tomography in patients with pneumonia: a pilot randomized-controlled trial. (Pneumopathies / infections / bronchiectasies)",
    "item_ids": [
-    "pmid:43133070"
+    "pmid:43161853"
    ],
    "kind": "publication"
   },
   {
-   "text": "[RCT] Lung — Efficacy and Safety of Roflumilast in Bronchiectasis Patients: A Cross-Over, Double-Blinded Placebo-Controlled Trial. (Mucoviscidose)",
+   "text": "[RCT] Respir Res — Nebulized nintedanib (AP02) for idiopathic pulmonary fibrosis demonstrates favorable safety and lung lining fluid exposures: results from two phase I safety, tolerability, and pharmacokinetics studies. (PID / fibroses pulmonaires)",
    "item_ids": [
-    "pmid:43147331"
+    "pmid:43161860"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Type non précisé] Am J Respir Crit Care Med — Weaning-induced pulmonary edema: A narrative review. (BPCO)",
+   "text": "[Éditorial / lettre / revue narrative (avis d'expert)] Thorax — Trends in fatal, near-fatal asthma and uncontrolled asthma in children and young people in England: retrospective cohort study. (Asthme (dont asthme sévère et biothérapies))",
    "item_ids": [
-    "pmid:43152628"
+    "pmid:43193308"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Type non précisé] Eur Respir J — Sex differences in asthma: a multi-omics study. (Asthme (dont asthme sévère et biothérapies), Allergies respiratoires)",
+   "text": "[Type non précisé] Lancet — Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial. (Pneumopathies / infections / bronchiectasies)",
    "item_ids": [
-    "pmid:43149339"
+    "pmid:43192597"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Type non précisé] Am J Respir Crit Care Med — Is a Traditional Lifestyle Approach Still the Foundation of Obesity Treatment in People with Obstructive Sleep Apnea? (SAOS / médecine du sommeil)",
+   "text": "[Type non précisé] Lancet — Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing, international, multicentre, open-label, phase 1/2 trial. (Pneumopathies / infections / bronchiectasies)",
    "item_ids": [
-    "pmid:43146795"
+    "pmid:43192596"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Type non précisé] Eur Respir J — Multicentre Familial Concordance Study in Primary Ciliary Dyskinesia: Younger siblings are diagnosed earlier and demonstrate better lung function across life. (Dyskinésie ciliaire primitive)",
+   "text": "[Éditorial / lettre / revue narrative (avis d'expert)] Thorax — Beyond the airway: the signs have already begun. (BPCO)",
    "item_ids": [
-    "pmid:43132433"
-   ],
-   "kind": "publication"
-  },
-  {
-   "text": "[Type non précisé] Chest — Incidental Pulmonary Nodule Lung Cancer Risk Prediction: A Large Cohort Analysis from Two Veterans Affairs Health Care Systems. (Cancers bronchiques (volet pneumologique))",
-   "item_ids": [
-    "pmid:43143174"
-   ],
-   "kind": "publication"
-  },
-  {
-   "text": "[Type non précisé] Chest — Integrating polygenic risk scores, quantitative CT metrics, and clinical risk factors for machine learning-based detection of chronic obstructive pulmonary disease. (BPCO)",
-   "item_ids": [
-    "pmid:43139271"
+    "pmid:43187283"
    ],
    "kind": "publication"
   },

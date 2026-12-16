@@ -59,6 +59,21 @@
    "reverified": 413,
    "removed_on_recheck": 2,
    "llm_summaries": 0
+  },
+  {
+   "started": "2026-12-16T05:06:11+00:00",
+   "finished": "2026-12-16T05:11:05+00:00",
+   "status": "succes",
+   "scheduled": true,
+   "week": "2026-W51",
+   "collected": 435,
+   "new_candidates": 359,
+   "published_new": 359,
+   "rejected": 3,
+   "pending": 0,
+   "reverified": 646,
+   "removed_on_recheck": 3,
+   "llm_summaries": 0
   }
  ]
 }
