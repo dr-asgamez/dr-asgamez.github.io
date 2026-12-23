@@ -1,138 +1,138 @@
 {
  "last_run": {
-  "started": "2026-12-16T05:06:11+00:00",
-  "finished": "2026-12-16T05:11:05+00:00",
-  "status": "succes",
+  "started": "2026-12-23T05:15:28+00:00",
+  "finished": "2026-12-23T05:20:50+00:00",
+  "status": "partiel",
   "scheduled": true,
-  "week": "2026-W51",
-  "collected": 435,
-  "new_candidates": 359,
-  "published_new": 359,
-  "rejected": 3,
-  "pending": 0,
-  "reverified": 646,
-  "removed_on_recheck": 3,
+  "week": "2026-W52",
+  "collected": 392,
+  "new_candidates": 283,
+  "published_new": 282,
+  "rejected": 2,
+  "pending": 1,
+  "reverified": 1003,
+  "removed_on_recheck": 2,
   "llm_summaries": 0
  },
  "sources": {
   "pubmed": {
    "name": "PubMed",
    "status": "ok",
-   "count": 312,
-   "last_success": "2026-12-16T05:06:24+00:00",
-   "last_attempt": "2026-12-16T05:06:24+00:00",
+   "count": 288,
+   "last_success": "2026-12-23T05:15:41+00:00",
+   "last_attempt": "2026-12-23T05:15:41+00:00",
    "message": ""
   },
   "clinicaltrials": {
    "name": "ClinicalTrials.gov",
    "status": "ok",
-   "count": 121,
-   "last_success": "2026-12-16T05:06:30+00:00",
-   "last_attempt": "2026-12-16T05:06:30+00:00",
+   "count": 96,
+   "last_success": "2026-12-23T05:15:47+00:00",
+   "last_attempt": "2026-12-23T05:15:47+00:00",
    "message": ""
   },
   "feed:ansm_securite_pneumo": {
    "name": "ANSM — Informations de sécurité (pneumologie)",
    "status": "ok",
    "count": 0,
-   "last_success": "2026-12-16T05:06:30+00:00",
-   "last_attempt": "2026-12-16T05:06:30+00:00",
+   "last_success": "2026-12-23T05:15:48+00:00",
+   "last_attempt": "2026-12-23T05:15:48+00:00",
    "message": "0 entrée(s) dans la fenêtre, 0 retenue(s)"
   },
   "feed:ansm_securite_medicaments": {
    "name": "ANSM — Informations de sécurité (médicaments)",
    "status": "ok",
    "count": 0,
-   "last_success": "2026-12-16T05:06:31+00:00",
-   "last_attempt": "2026-12-16T05:06:31+00:00",
+   "last_success": "2026-12-23T05:15:48+00:00",
+   "last_attempt": "2026-12-23T05:15:48+00:00",
    "message": "0 entrée(s) dans la fenêtre, 0 retenue(s)"
   },
   "feed:has_recos": {
    "name": "HAS — Recommandations et guides",
    "status": "ok",
    "count": 1,
-   "last_success": "2026-12-16T05:06:31+00:00",
-   "last_attempt": "2026-12-16T05:06:31+00:00",
-   "message": "3 entrée(s) dans la fenêtre, 1 retenue(s)"
+   "last_success": "2026-12-23T05:15:48+00:00",
+   "last_attempt": "2026-12-23T05:15:48+00:00",
+   "message": "14 entrée(s) dans la fenêtre, 1 retenue(s)"
   },
   "feed:has_avis_medicaments": {
    "name": "HAS — Avis sur les médicaments",
    "status": "ok",
    "count": 0,
-   "last_success": "2026-12-16T05:06:31+00:00",
-   "last_attempt": "2026-12-16T05:06:31+00:00",
-   "message": "4 entrée(s) dans la fenêtre, 0 retenue(s)"
+   "last_success": "2026-12-23T05:15:48+00:00",
+   "last_attempt": "2026-12-23T05:15:48+00:00",
+   "message": "1 entrée(s) dans la fenêtre, 0 retenue(s)"
   },
   "feed:has_acces_precoces": {
    "name": "HAS — Décisions sur les accès précoces",
    "status": "ok",
    "count": 0,
-   "last_success": "2026-12-16T05:06:31+00:00",
-   "last_attempt": "2026-12-16T05:06:31+00:00",
-   "message": "0 entrée(s) dans la fenêtre, 0 retenue(s)"
+   "last_success": "2026-12-23T05:15:49+00:00",
+   "last_attempt": "2026-12-23T05:15:49+00:00",
+   "message": "1 entrée(s) dans la fenêtre, 0 retenue(s)"
   },
   "feed:has_avis_dm": {
    "name": "HAS — Avis sur les dispositifs médicaux",
    "status": "ok",
    "count": 0,
-   "last_success": "2026-12-16T05:06:32+00:00",
-   "last_attempt": "2026-12-16T05:06:32+00:00",
-   "message": "12 entrée(s) dans la fenêtre, 0 retenue(s)"
+   "last_success": "2026-12-23T05:15:49+00:00",
+   "last_attempt": "2026-12-23T05:15:49+00:00",
+   "message": "11 entrée(s) dans la fenêtre, 0 retenue(s)"
   },
   "feed:ema_news": {
    "name": "EMA — News and press releases",
    "status": "ok",
    "count": 0,
-   "last_success": "2026-12-16T05:06:32+00:00",
-   "last_attempt": "2026-12-16T05:06:32+00:00",
-   "message": "7 entrée(s) dans la fenêtre, 0 retenue(s)"
+   "last_success": "2026-12-23T05:15:50+00:00",
+   "last_attempt": "2026-12-23T05:15:50+00:00",
+   "message": "5 entrée(s) dans la fenêtre, 0 retenue(s)"
   },
   "feed:ema_new_medicines": {
    "name": "EMA — New medicines and opinions (human)",
    "status": "ok",
    "count": 0,
-   "last_success": "2026-12-16T05:06:32+00:00",
-   "last_attempt": "2026-12-16T05:06:32+00:00",
-   "message": "9 entrée(s) dans la fenêtre, 0 retenue(s)"
+   "last_success": "2026-12-23T05:15:50+00:00",
+   "last_attempt": "2026-12-23T05:15:50+00:00",
+   "message": "0 entrée(s) dans la fenêtre, 0 retenue(s)"
   },
   "feed:ema_orphan": {
    "name": "EMA — Orphan designations",
    "status": "ok",
-   "count": 1,
-   "last_success": "2026-12-16T05:06:33+00:00",
-   "last_attempt": "2026-12-16T05:06:33+00:00",
-   "message": "11 entrée(s) dans la fenêtre, 1 retenue(s)"
+   "count": 6,
+   "last_success": "2026-12-23T05:15:50+00:00",
+   "last_attempt": "2026-12-23T05:15:50+00:00",
+   "message": "62 entrée(s) dans la fenêtre, 6 retenue(s)"
   },
   "feed:gina_news": {
    "name": "GINA — News",
    "status": "ok",
-   "count": 0,
-   "last_success": "2026-12-16T05:06:33+00:00",
-   "last_attempt": "2026-12-16T05:06:33+00:00",
-   "message": "0 entrée(s) dans la fenêtre, 0 retenue(s)"
+   "count": 1,
+   "last_success": "2026-12-23T05:15:50+00:00",
+   "last_attempt": "2026-12-23T05:15:50+00:00",
+   "message": "1 entrée(s) dans la fenêtre, 1 retenue(s)"
   },
   "feed:gold_news": {
    "name": "GOLD — News",
    "status": "ok",
    "count": 0,
-   "last_success": "2026-12-16T05:06:34+00:00",
-   "last_attempt": "2026-12-16T05:06:34+00:00",
+   "last_success": "2026-12-23T05:15:52+00:00",
+   "last_attempt": "2026-12-23T05:15:52+00:00",
    "message": "0 entrée(s) dans la fenêtre, 0 retenue(s)"
   },
   "verification": {
    "name": "Vérification des références",
-   "status": "ok",
-   "count": 359,
-   "last_success": "2026-12-16T05:08:57+00:00",
-   "last_attempt": "2026-12-16T05:08:57+00:00",
-   "message": ""
+   "status": "partiel",
+   "count": 282,
+   "last_success": "2026-12-23T05:18:37+00:00",
+   "last_attempt": "2026-12-23T05:18:37+00:00",
+   "message": "1 item(s) non vérifiable(s) (service indisponible) — non publiés / date inchangée"
   },
   "page_watch": {
    "name": "Surveillance des pages officielles",
    "status": "ok",
    "count": 3,
-   "last_success": "2026-12-16T05:09:11+00:00",
-   "last_attempt": "2026-12-16T05:09:11+00:00",
+   "last_success": "2026-12-23T05:18:49+00:00",
+   "last_attempt": "2026-12-23T05:18:49+00:00",
    "message": ""
   }
  },

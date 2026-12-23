@@ -36,3 +36,10 @@
 {"id": "pmid:43163910", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.25100/cm.v57i2.7143", "similarite": 0.6, "date": "2026-12-16T05:11:05+00:00"}
 {"id": "pmid:43184322", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.1002/alz71966_009041", "similarite": 0.23, "date": "2026-12-16T05:11:05+00:00"}
 {"id": "pmid:43191245", "warning": "DOI non trouvé chez Crossref", "doi": "10.36141/svdld.2026.18912", "date": "2026-12-16T05:11:05+00:00"}
+{"id": "pmid:43199317", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.1016/j.rmr.2026.09.012", "similarite": 0.51, "date": "2026-12-23T05:20:50+00:00"}
+{"id": "pmid:43199001", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.1016/j.rmr.2026.11.005", "similarite": 0.37, "date": "2026-12-23T05:20:50+00:00"}
+{"id": "pmid:43223529", "warning": "DOI non trouvé chez Crossref", "doi": "10.5326/JAAHA-MS-7567", "date": "2026-12-23T05:20:50+00:00"}
+{"id": "pmid:43219848", "warning": "DOI non trouvé chez Crossref", "doi": "10.14670/HH-25-190", "date": "2026-12-23T05:20:50+00:00"}
+{"id": "pmid:43211310", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.1016/j.jacadv.2026.103665", "similarite": 0.699, "date": "2026-12-23T05:20:50+00:00"}
+{"id": "pmid:43224647", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.1097/01.JAA.0000000000000448", "similarite": 0.68, "date": "2026-12-23T05:20:50+00:00"}
+{"id": "pmid:43223734", "warning": "Titre Crossref discordant — lien DOI masqué", "doi": "10.1016/j.ancard.2026.102142", "similarite": 0.506, "date": "2026-12-23T05:20:50+00:00"}

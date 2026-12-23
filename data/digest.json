@@ -1,10 +1,10 @@
 {
- "week": "2026-W51",
- "generated_at": "2026-12-16T05:11:05+00:00",
+ "week": "2026-W52",
+ "generated_at": "2026-12-23T05:20:50+00:00",
  "mode": "structure",
  "lines": [
   {
-   "text": "281 nouvelle(s) publication(s) vérifiée(s) — dont 2 RCT, 2 méta-analyse(s)/revue(s) systématique(s), 1 recommandation(s) ; 76 essai(s) enregistré(s) nouveau(x) ou mis à jour ; 2 actualité(s) institutionnelle(s).",
+   "text": "234 nouvelle(s) publication(s) vérifiée(s) — dont 1 RCT, 4 méta-analyse(s)/revue(s) systématique(s), 0 recommandation(s) ; 42 essai(s) enregistré(s) nouveau(x) ou mis à jour ; 6 actualité(s) institutionnelle(s).",
    "item_ids": [],
    "kind": "stats"
   },
@@ -16,79 +16,79 @@
    "kind": "alerte"
   },
   {
-   "text": "HAS — Intérêts des techniques d’amplifications des acides nucléiques (TAAN) dans la prise en charge médicale des personnes migrantes",
+   "text": "Page officielle modifiée : GINA 2026 — Global Strategy for Asthma Management and Prevention — 2026 update",
    "item_ids": [
-    "url:eaaf8b77f540c6d1"
+    "guideline:gina-2026"
+   ],
+   "kind": "alerte"
+  },
+  {
+   "text": "HAS — Endomicroscopie confocale par aiguille de ponction pour la caractérisation des tumeurs kystiques pancréatiques",
+   "item_ids": [
+    "url:b42fd580c295a11e"
    ],
    "kind": "recommandation"
   },
   {
-   "text": "EMA — Orphan designation: Plerixafor Treatment of acute respiratory distress syndrome (ARDS), 19/02/2024 Positive",
+   "text": "EMA — Orphan designation: (2S)-4-[2-methoxyethyl-[4-(5,6,7,8-tetrahydro-1,8-naphthyridin-2-yl)butyl]amino]-2-(quinazolin-4-ylamino)butanoic acid Treatment of idiopathic pulmonary fibrosis, 09/12/2022 Withdrawn",
    "item_ids": [
-    "url:18c02214275f2c5d"
+    "url:206fd76923f33c9e"
    ],
    "kind": "autorisation"
   },
   {
-   "text": "[Recommandation officielle] Respir Med Res — French expert consensus statement on diagnosis and management of lung disease in alpha-1 antitrypsin deficiency: 2026 update. (Déficit en alpha-1 antitrypsine)",
+   "text": "EMA — Orphan designation: sirolimus Treatment of Marfan syndrome, 13/11/2026 Positive",
    "item_ids": [
-    "pmid:43186484"
+    "url:b065e0172aea90ab"
+   ],
+   "kind": "autorisation"
+  },
+  {
+   "text": "[Méta-analyse / revue systématique] Nat Commun — Trans-ancestry genome-wide association meta-analysis of gallstone disease. (Déficit en alpha-1 antitrypsine)",
+   "item_ids": [
+    "pmid:43206400"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Méta-analyse / revue systématique] BMJ Open Respir Res — Pathogen viability in respiratory aerosols of chronic respiratory diseases: a systematic review and meta-analysis. (Mucoviscidose)",
+   "text": "[Méta-analyse / revue systématique] Eur Respir Rev — Fractional exhaled nitric oxide (F ENO) and induced airway reactivity: a systematic review and meta-analysis. (Asthme (dont asthme sévère et biothérapies), Explorations fonctionnelles respiratoires)",
    "item_ids": [
-    "pmid:43160789"
+    "pmid:43198976"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Méta-analyse / revue systématique] Clin Pharmacokinet — Pharmacokinetics of Tobramycin in Children and Adults with Cystic Fibrosis: Time to Move Towards Evidence-Based Dosing. (Mucoviscidose)",
+   "text": "[Méta-analyse / revue systématique] Eur Respir Rev — Treatment effects of biologic therapies compared with placebo on clinical remission in asthma: a systematic review and meta-analysis. (Asthme (dont asthme sévère et biothérapies), Allergies respiratoires)",
    "item_ids": [
-    "pmid:43165129"
+    "pmid:43198971"
    ],
    "kind": "publication"
   },
   {
-   "text": "[RCT] Respir Res — Chest physiotherapy guided by electrical impedance tomography in patients with pneumonia: a pilot randomized-controlled trial. (Pneumopathies / infections / bronchiectasies)",
+   "text": "[Méta-analyse / revue systématique] Medicine (Baltimore) — Case-based evidence of interstitial lung disease in rheumatoid arthritis: A systematic review of published case reports and case series. (Pneumopathies médicamenteuses)",
    "item_ids": [
-    "pmid:43161853"
+    "pmid:43210625"
    ],
    "kind": "publication"
   },
   {
-   "text": "[RCT] Respir Res — Nebulized nintedanib (AP02) for idiopathic pulmonary fibrosis demonstrates favorable safety and lung lining fluid exposures: results from two phase I safety, tolerability, and pharmacokinetics studies. (PID / fibroses pulmonaires)",
+   "text": "[RCT] BMC Med — Ameliorating effects and mechanisms of transcutaneous auricular vagus nerve stimulation on constipation in Parkinson's disease patients: a randomized, double-blind clinical trial. (Déficit en alpha-1 antitrypsine)",
    "item_ids": [
-    "pmid:43161860"
+    "pmid:43194047"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Éditorial / lettre / revue narrative (avis d'expert)] Thorax — Trends in fatal, near-fatal asthma and uncontrolled asthma in children and young people in England: retrospective cohort study. (Asthme (dont asthme sévère et biothérapies))",
+   "text": "[Essai clinique (non randomisé ou randomisation non précisée)] N Engl J Med — Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer. (Cancers bronchiques (volet pneumologique))",
    "item_ids": [
-    "pmid:43193308"
+    "pmid:43198042"
    ],
    "kind": "publication"
   },
   {
-   "text": "[Type non précisé] Lancet — Mosunetuzumab plus lenalidomide versus rituximab plus lenalidomide for relapsed or refractory follicular lymphoma (CELESTIMO): primary results of a global, open-label, randomised, phase 3 trial. (Pneumopathies / infections / bronchiectasies)",
+   "text": "[Essai clinique (non randomisé ou randomisation non précisée)] Pediatr Pulmonol — Effects of an Individualized Nutritional Intervention on Gut Microbiota Composition and Nutritional Status in Children With Cystic Fibrosis. (Mucoviscidose)",
    "item_ids": [
-    "pmid:43192597"
-   ],
-   "kind": "publication"
-  },
-  {
-   "text": "[Type non précisé] Lancet — Tacabrutideg, a novel Bruton tyrosine kinase degrader, in B-cell malignancies (CaDAnCe-101): phase 1 results from an ongoing, international, multicentre, open-label, phase 1/2 trial. (Pneumopathies / infections / bronchiectasies)",
-   "item_ids": [
-    "pmid:43192596"
-   ],
-   "kind": "publication"
-  },
-  {
-   "text": "[Éditorial / lettre / revue narrative (avis d'expert)] Thorax — Beyond the airway: the signs have already begun. (BPCO)",
-   "item_ids": [
-    "pmid:43187283"
+    "pmid:43218937"
    ],
    "kind": "publication"
   },

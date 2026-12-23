@@ -1,3 +1,26 @@
 {
- "items": []
+ "items": [
+  {
+   "title": "Orphan designation: doruxapapogene ralaplasmid Treatment of recurrent respiratory papillomatosis, 22/05/2023 Positive",
+   "url": "https://www.ema.europa.eu/en/medicines/human/orphan-designations/eu-3-23-2785",
+   "pub_date": "2026-12-18",
+   "summary_text": "Orphan designation: doruxapapogene ralaplasmid Treatment of recurrent respiratory papillomatosis, 22/05/2023 Positive",
+   "source": "feed",
+   "source_name": "EMA — Orphan designations",
+   "org": "EMA",
+   "feed_id": "ema_orphan",
+   "category": "autorisation",
+   "evidence": "communique",
+   "evidence_level": "non précisé",
+   "pathologies": [],
+   "query_ids": [
+    "feed:ema_orphan"
+   ],
+   "rare": false,
+   "alert": false,
+   "first_seen": "2026-12-23",
+   "year": 2026,
+   "id": "url:5ad7eb29c776ab32"
+  }
+ ]
 }
